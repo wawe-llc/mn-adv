@@ -34,7 +34,17 @@ TEXT_EXTENSIONS = {
     ".rs", ".toml", ".md", ".txt", ".json", ".yml", ".yaml", ".js", ".css",
     ".html", ".py", ".kt", ".kts", ".swift", ".h", ".plist", ".xml", ".mnadv",
     ".storekit", ".entitlements", ".xcprivacy", ".storyboard", ".properties",
+    ".c", ".cpp", ".hpp", ".s", ".cmake", ".ld", ".cnf", ".sh", ".ps1", ".specs",
 }
+FORBIDDEN_BINARY_EXTENSIONS = {
+    ".elf", ".dol", ".z64", ".o", ".d", ".map", ".pbp", ".sfo",
+    ".pyc", ".cdi", ".iso", ".gba", ".nds",
+}
+FORBIDDEN_PORT_PREFIXES = (
+    "ports/switch/",
+    "ports/ps5/",
+    "ports/xbox-console/",
+)
 
 # Build forbidden substrings dynamically so this script does not flag itself.
 FORBIDDEN_TERMS = [
@@ -64,6 +74,18 @@ FORBIDDEN_TERMS = [
     "sta" + "ge6",
     "mc" + "2_",
     "mc" + "2-",
+    "<n" + "n/",
+    "nn::" + "audio",
+    "nn::" + "hid",
+    "nn::" + "fs",
+    "nn::" + "account",
+    "trc " + "r5",
+    "xr-" + "0",
+    "trophy" + "2",
+    "xgame" + "save",
+    "xs" + "api",
+    "d3d12" + ".x",
+    "s.ff18" + ".com",
 ]
 
 MAX_FILE_BYTES = 25 * 1024 * 1024
@@ -122,11 +144,20 @@ def main() -> int:
             errors.append(f"Unapproved font file: {rel}")
 
         rel_lower = rel.lower()
+        for prefix in FORBIDDEN_PORT_PREFIXES:
+            if rel_lower.startswith(prefix):
+                errors.append(f"Forbidden commercial NDA port directory: {rel}")
+
+        if suffix in FORBIDDEN_BINARY_EXTENSIONS:
+            errors.append(f"Forbidden prebuilt binary extension: {rel}")
+        if rel_lower.startswith("ports/") and suffix == ".bin":
+            errors.append(f"Forbidden prebuilt .bin under ports/: {rel}")
+
         for term in FORBIDDEN_TERMS:
             if term in rel_lower:
                 errors.append(f"Forbidden term '{term}' in path: {rel}")
 
-        if suffix in TEXT_EXTENSIONS:
+        if suffix in TEXT_EXTENSIONS or path.name.lower() == "makefile":
             text = data.decode("utf-8", errors="ignore")
             text_lower = text.lower()
             for term in FORBIDDEN_TERMS:

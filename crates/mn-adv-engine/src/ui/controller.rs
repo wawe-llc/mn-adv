@@ -406,7 +406,7 @@ fn navigate(
         nav.lt_pressed = false;
     }
     let Some((_, pad, pad_name)) = nav.pad.and_then(|e| pads.get(e).ok()) else {
-        // Xbox XR-045 / XR-066: pause active gameplay when an actively used controller disconnects.
+        // Pause active gameplay when an actively used controller disconnects.
         if had_active_pad
             && nav.active
             && *state.get() == AppState::Playing

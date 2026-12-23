@@ -1,8 +1,8 @@
 //! Offline glyph rasterizer & Traditional Mongolian shaper for console ports.
 //!
 //! Produces a raw R8_UNORM bitmap atlas (`mn_adv_font_atlas.r8`) plus glyph UV/metric
-//! metadata and pre-shaped Traditional Mongolian vertical runs so PS5, Xbox, and
-//! Nintendo Switch shells only need to draw textured 2D quads (no FreeType/HarfBuzz
+//! metadata and pre-shaped Traditional Mongolian vertical runs so modern console
+//! and native C++ shells only need to draw textured 2D quads (no FreeType/HarfBuzz
 //! needed on console targets).
 
 use serde::Serialize;
@@ -221,7 +221,14 @@ fn rasterize_glyph(
 }
 
 fn load_first_existing(candidates: &[&str]) -> Option<Vec<u8>> {
+    let project_root = Path::new(crate::model::project_root_dev());
     for rel in candidates {
+        let project_path = project_root.join(rel);
+        if project_path.is_file() {
+            if let Ok(bytes) = std::fs::read(&project_path) {
+                return Some(bytes);
+            }
+        }
         let p = Path::new(rel);
         if p.is_file() {
             if let Ok(bytes) = std::fs::read(p) {

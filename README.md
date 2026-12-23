@@ -27,6 +27,7 @@ and **data-driven `.mnadv` scripts** — all in a single Rust + Bevy workspace.
 - **7-language UI & localization**: Simplified Chinese, Traditional Chinese, Japanese, English, Russian, Traditional Mongolian, and Cyrillic Mongolian.
 - **Full game-feel toolkit**: Auto-play, skip mode (read-only or all), backlog with rollback, manual + quick save slots, CG/music galleries, glossary (Tips), achievements, and controller navigation.
 - **Optional encrypted asset container (`mn-adv-asset-pack`)**: AES-256-GCM + zlib indexed archive reader.
+- **Console C++20 core & 10 pure-C retro ports (`ports/`)**: Platform-neutral C++20 core (`console-core/`) for integrating custom console hosts, plus open-SDK pure-C runtimes and offline packers for **Dreamcast, GBA, GameCube, N64, NDS, PC-FX, PS1, PS2, PSP, and Sharp X68000**.
 
 ---
 
@@ -47,6 +48,10 @@ mn-adv/
 │   ├── android/            # Kotlin GameActivity + Billing + Gamepad bridge
 │   ├── ios/                # XcodeGen Swift + StoreKit 2 + GameController bridge
 │   └── macos/              # XcodeGen macOS + StoreKit 2 + GameController bridge
+├── ports/
+│   ├── console-core/       # Platform-neutral C++20 runtime & PCM mixer (CMake)
+│   ├── dreamcast/ gba/ gc/ n64/ nds/ pcfx/ ps1/ ps2/ psp/ x68000/
+│   └── shared/sfx/         # CC0 UI click SFX used by retro packers
 └── tools/
     ├── generate_oss_ui_icons.py
     └── check_oss_policy.py # Enforces OFL font pinning, zero PUA, zero plugin assets
@@ -73,6 +78,15 @@ cargo check -p mn-adv-engine --bin mn-adv --target wasm32-unknown-unknown
 
 # Run the repository policy audit
 python3 tools/check_oss_policy.py
+
+# Export & test the platform-neutral C++20 console core
+cargo run -p mn-adv-engine --bin mn_adv_console_pack -- build/console-bundle/mn_adv_bundle.json
+cmake -S ports/console-core -B build/console-core-test
+cmake --build build/console-core-test
+./build/console-core-test/mn_adv_console_tests build/console-bundle/mn_adv_bundle.json
+
+# Export the compact retro demo graph (see ports/README.md for all 10 pure-C ports)
+cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 
 ### Point the Engine at Your Own Project
@@ -113,7 +127,8 @@ guide: Enjoy building your visual novel!
 
 | Path | License |
 | :--- | :--- |
-| `crates/`, `templates/`, `tools/`, `examples/minimal/` | **`MIT OR Apache-2.0`** ([`LICENSE-MIT`](LICENSE-MIT), [`LICENSE-APACHE`](LICENSE-APACHE)) |
+| `crates/`, `templates/`, `ports/` (excl. `shared/sfx/`), `tools/`, `examples/minimal/` | **`MIT OR Apache-2.0`** ([`LICENSE-MIT`](LICENSE-MIT), [`LICENSE-APACHE`](LICENSE-APACHE)) |
+| `ports/shared/sfx/` | **CC0 1.0 Public Domain** (Kenney UI SFX, see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)) |
 | `examples/mongolian-wind-demo/assets/ui/icons/` | **`MIT OR Apache-2.0`** (procedurally generated) |
 | `examples/mongolian-wind-demo/assets/fonts/` | **SIL Open Font License 1.1** (see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)) |
 | `examples/mongolian-wind-demo/` (story, art, audio) | **Proprietary — Copyright © 2026 WAWE LLC, All Rights Reserved** (see [`ASSETS_LICENSE.md`](examples/mongolian-wind-demo/ASSETS_LICENSE.md)) |

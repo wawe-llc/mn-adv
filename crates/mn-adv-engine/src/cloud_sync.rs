@@ -35,7 +35,7 @@ impl CloudConfig {
         }
     }
 
-    /// Xbox Connected Storage (XGameSave) uses container `"mn_adv-rust-v1"` with
+    /// Console connected cloud storage uses container `"mn_adv-rust-v1"` with
     /// clean per-key blob names (`preferences`, `quick`, `quick1..18`, `slot1..99`).
     /// Individual blobs are capped at 16 MiB and total title storage at 256 MiB.
     pub const fn xbox() -> Self {
@@ -371,7 +371,7 @@ mod tests {
     }
 
     #[test]
-    fn xbox_config_uses_valid_xgamesave_blob_names_and_16mib_limit() {
+    fn xbox_config_uses_valid_cloud_blob_names_and_16mib_limit() {
         let config = CloudConfig::xbox();
         assert_eq!(config.max_blob_bytes, 16 * 1024 * 1024);
         assert_eq!(config.max_total_bytes, Some(256 * 1024 * 1024));
@@ -381,7 +381,7 @@ mod tests {
             assert!(
                 name.bytes()
                     .all(|b| b.is_ascii_alphanumeric() || b == b'_' || b == b'-'),
-                "invalid XGameSave blob name: {name}"
+                "invalid cloud storage blob name: {name}"
             );
         }
         let oversized = "x".repeat(config.max_blob_bytes + 1);

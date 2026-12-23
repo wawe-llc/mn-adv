@@ -1,0 +1,77 @@
+# Console & Retro Ports (`ports/`)
+
+All files in `ports/` are dual-licensed under **`MIT OR Apache-2.0`** (except
+the CC0 1.0 Kenney UI click SFX under `ports/shared/sfx/`).
+
+> **NDA-free policy:** This repository intentionally excludes proprietary
+> commercial console SDK adapters (e.g., Nintendo Switch, PlayStation 5, and
+> Xbox GDK shells). Only the platform-neutral C++20 core (`console-core/`) and
+> homebrew open-SDK pure-C retro ports are included here.
+
+---
+
+## 1. Platform-Neutral C++20 Core (`console-core/`)
+
+Zero-dependency C++20 runtime (`mn_adv_console_core`) implementing the `.mnadv`
+script interpreter, expression evaluator, save/load JSON serialization, 2D draw
+list generation (horizontal CJK/Latin/Cyrillic + pre-shaped vertical Unicode
+Mongolian), platform button glyph mapping, 90% TV safe-zone helpers, and a
+48 kHz stereo PCM audio mixer.
+
+Commercial console teams can implement `mn_adv::PlatformHost` against their
+own licensed SDK without touching engine logic.
+
+### Export Bundle & Run Host Unit Tests
+
+```sh
+# 1. Export scripts, 7-language overlays, Tips, trophies & offline R8 font atlas
+cargo run -p mn-adv-engine --bin mn_adv_console_pack -- build/console-bundle/mn_adv_bundle.json
+
+# 2. Configure, build & execute C++20 test suite
+cmake -S ports/console-core -B build/console-core-test
+cmake --build build/console-core-test
+./build/console-core-test/mn_adv_console_tests build/console-bundle/mn_adv_bundle.json
+```
+
+---
+
+## 2. Pure-C Retro Console Ports (10 Platforms)
+
+Export the compact two-chapter demo graph (`Stage1` + `stage3`, `ja` + `zh-Hans`)
+once from Rust:
+
+```sh
+cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
+```
+
+Every `pack_<platform>.py` script reads `build/retro/free-demo.json` plus
+`MN_ADV_PROJECT_DIR` (defaults to `examples/mongolian-wind-demo`), uses the
+pinned SIL OFL fonts (`NotoSansSC-Regular.otf`, `LiberationSans.ttf`) and the
+CC0 UI SFX in `ports/shared/sfx/`, and outputs target-ready packed data under
+`build/<platform>/`. Override the QR card URL with `MN_ADV_PROJECT_URL`
+(default: `https://mc2.wawe.jp/`).
+
+| Platform | Directory | Homebrew SDK / Toolchain | Asset Packer |
+| :--- | :--- | :--- | :--- |
+| Sega Dreamcast | `ports/dreamcast/` | KallistiOS (`kos.h`), SH-4 GCC, `mkdcdisc` | `python3 ports/dreamcast/tools/pack_dreamcast.py` |
+| Game Boy Advance | `ports/gba/` | `arm-none-eabi-gcc` + bare-metal `crt0.s` + `gbafix.py` | `python3 ports/gba/tools/pack_gba.py` |
+| Nintendo GameCube | `ports/gc/` | devkitPPC / libogc + `build_gc_iso.py` | `python3 ports/gc/tools/pack_gc.py` |
+| Nintendo 64 | `ports/n64/` | libdragon (`mksprite`, `audioconv64`) | `python3 ports/n64/tools/pack_n64.py` |
+| Nintendo DS | `ports/nds/` | devkitARM / libnds | `python3 ports/nds/tools/pack_nds.py` |
+| NEC PC-FX | `ports/pcfx/` | V810 GCC + open IPL (`tools/open_ipl/`) | `python3 ports/pcfx/tools/pack_pcfx.py` |
+| PlayStation 1 | `ports/ps1/` | PSn00bSDK + CMake + `mkpsxiso` | `python3 ports/ps1/tools/pack_ps1.py` |
+| PlayStation 2 | `ports/ps2/` | PS2SDK + gsKit | `python3 ports/ps2/tools/pack_ps2.py` |
+| PlayStation Portable | `ports/psp/` | PSPSDK | `python3 ports/psp/tools/pack_psp.py` |
+| Sharp X68000 | `ports/x68000/` | `elf2x68k` (`m68k-xelf-gcc`) + `mk_hdf.py` | `python3 ports/x68000/tools/pack_x68000.py` |
+
+### Shared Assets
+
+- `ports/shared/sfx/`: Kenney UI SFX (`click1.ogg`, `mouseclick1.ogg`, CC0 1.0).
+- `ports/nds/icon.gif`: Procedural `mn-adv` 32×32 16-color icon (`MIT OR Apache-2.0`).
+
+### Python Packer Requirements
+
+```sh
+python3 -m pip install pillow numpy qrcode
+# ffmpeg must also be available on PATH for audio conversion
+```

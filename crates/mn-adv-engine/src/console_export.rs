@@ -1,4 +1,4 @@
-//! Platform-neutral offline exporter for modern console ports (PS5 / Xbox / Switch).
+//! Platform-neutral offline exporter for modern console and native C++20 ports.
 //!
 //! Compiles the validated `GameLibrary` (scripts, 7-language overlays, Tips,
 //! character/BGM display names, asset index, and achievement/trophy catalog)
@@ -225,7 +225,7 @@ pub fn build_console_bundle() -> ConsoleBundle {
     // First 5 high-tier (40G) milestones are Gold (90 pts each = 450),
     // remaining 5 high-tier (40G) milestones are Silver (30 pts each = 150),
     // and 20 standard (30G) achievements are Bronze (15 pts each = 300).
-    // Non-platinum total = 900 pts (1200 pts with Platinum), valid for PS5 Trophy2.
+    // Non-platinum total = 900 pts (1200 pts with Platinum), following a standard 1200-point trophy tier split.
     let mut trophies = Vec::with_capacity(ACHIEVEMENTS.len() + 1);
     trophies.push(ExportTrophy {
         trophy_id: 0,
@@ -351,4 +351,248 @@ pub fn export_console_bundle_to_path(path: &std::path::Path) -> Result<ConsoleBu
         .map_err(|err| format!("serialize bundle failed: {err}"))?;
     std::fs::write(path, json).map_err(|err| format!("write bundle failed: {err}"))?;
     Ok(bundle)
+}
+
+fn in_retro_demo(script: &str) -> bool {
+    script.eq_ignore_ascii_case("Stage1") || script.eq_ignore_ascii_case("stage3")
+}
+
+fn settle_retro(
+    s: &mut crate::model::Session,
+    lib: &GameLibrary,
+    advance: bool,
+) -> Result<(), String> {
+    if advance {
+        s.wait_remaining = 0.0;
+        s.advance(lib);
+    }
+    for _ in 0..500 {
+        if !in_retro_demo(&s.script_name)
+            || s.finished
+            || !s.choices.is_empty()
+            || !s.text.is_empty()
+        {
+            return Ok(());
+        }
+        s.wait_remaining = 0.0;
+        s.advance(lib);
+    }
+    Err(format!(
+        "Script never reached a visible state: {}:{}",
+        s.script_name, s.ip
+    ))
+}
+
+fn retro_state_key(s: &crate::model::Session) -> String {
+    serde_json::json!({
+        "ip": s.ip,
+        "script": s.script_name,
+        "vars": s.variables,
+        "if": s.if_stack,
+        "actors": s.actors,
+        "background": s.background,
+        "speaker": s.speaker,
+        "text": s.text,
+        "choices": s.choices,
+        "bgm": s.bgm,
+    })
+    .to_string()
+}
+
+fn retro_stage_actor_centers(actors: &[crate::model::ActorState]) -> Vec<f32> {
+    let is_prop = |actor: &crate::model::ActorState| actor.id.eq_ignore_ascii_case("guanggao");
+    let count = actors.iter().filter(|a| !is_prop(a)).count();
+    let slots: &[f32] = match count {
+        0 | 1 => &[50.0],
+        2 => &[29.0, 71.0],
+        _ => &[21.0, 50.0, 79.0],
+    };
+    let mut occupied: Vec<f32> = actors
+        .iter()
+        .filter(|a| !is_prop(a))
+        .filter_map(|a| a.position.map(|p| p[0]))
+        .collect();
+    actors
+        .iter()
+        .map(|actor| {
+            if let Some(position) = actor.position {
+                return position[0];
+            }
+            if is_prop(actor) {
+                return 50.0;
+            }
+            let mut best = slots[0];
+            let mut distance = -1.0_f32;
+            for &slot in slots {
+                let gap = occupied
+                    .iter()
+                    .map(|x| (slot - x).abs())
+                    .fold(f32::INFINITY, f32::min);
+                if gap >= 28.0 {
+                    best = slot;
+                    break;
+                }
+                if gap > distance {
+                    best = slot;
+                    distance = gap;
+                }
+            }
+            occupied.push(best);
+            best
+        })
+        .collect()
+}
+
+fn export_retro_locale(
+    lib: &GameLibrary,
+    locale: Locale,
+    default_name: &str,
+    terminal_msg: &str,
+) -> Result<(usize, serde_json::Value), String> {
+    use std::collections::{HashMap, VecDeque};
+
+    let mut first = crate::model::Session::new(locale, "Stage1");
+    first
+        .variables
+        .insert("name".into(), mn_adv_script::Value::Text(default_name.into()));
+    settle_retro(&mut first, lib, true)?;
+
+    let mut seen = HashMap::from([(retro_state_key(&first), 0usize)]);
+    let mut queue = VecDeque::from([(0usize, first)]);
+    let mut nodes: Vec<serde_json::Value> = Vec::new();
+
+    while let Some((id, mut s)) = queue.pop_front() {
+        if id >= 60_000 {
+            return Err("unexpectedly large Stage1+stage3 state graph".into());
+        }
+        s.history.clear();
+        s.saved_rollback.clear();
+        s.pending_tip_notifications.clear();
+
+        let terminal = !in_retro_demo(&s.script_name) || s.finished;
+        let centers = retro_stage_actor_centers(&s.actors);
+        let actors: Vec<serde_json::Value> = s
+            .actors
+            .iter()
+            .enumerate()
+            .map(|(i, a)| {
+                let path = lib.character_pose(&a.id, &a.appearance);
+                let baked_right = lib.character_baked_right.get(&a.id).copied().unwrap_or(false);
+                let flip = a.look_right.is_some_and(|right| right != baked_right);
+                let pos_x = centers[i];
+                let pos_y = a.position.map(|p| p[1]).unwrap_or(0.0);
+                serde_json::json!({
+                    "id": a.id,
+                    "path": path,
+                    "pos_x": pos_x,
+                    "pos_y": pos_y,
+                    "scale": a.scale,
+                    "flip": flip,
+                    "baked_right": baked_right,
+                })
+            })
+            .collect();
+
+        let bg_path = s.background.clone();
+        let bgm_path = s
+            .bgm
+            .as_deref()
+            .and_then(|bgm| lib.bgm_audio(bgm).or_else(|| lib.audio(bgm)));
+        let speaker = s
+            .speaker
+            .as_deref()
+            .map(|spk| lib.speaker_name_with_variables(locale, spk, &s.variables));
+
+        let mut edges = Vec::new();
+        if !terminal {
+            let count = s.choices.len().max(1);
+            for choice in 0..count {
+                let mut next = s.clone();
+                if s.choices.is_empty() {
+                    settle_retro(&mut next, lib, true)?;
+                } else {
+                    next.choose(choice, lib);
+                    settle_retro(&mut next, lib, false)?;
+                }
+                let k = retro_state_key(&next);
+                let next_id = match seen.get(&k) {
+                    Some(&n) => n,
+                    None => {
+                        let n = seen.len();
+                        seen.insert(k, n);
+                        queue.push_back((n, next));
+                        n
+                    }
+                };
+                edges.push(next_id);
+            }
+        }
+
+        if id != nodes.len() {
+            return Err("node queue ordering invariant violated".into());
+        }
+        nodes.push(serde_json::json!({
+            "id": id,
+            "script": s.script_name,
+            "ip": s.ip,
+            "background": bg_path,
+            "actors": actors,
+            "speaker": if terminal { None } else { speaker },
+            "text": if terminal { terminal_msg } else { &s.text },
+            "choices": if terminal {
+                Vec::<String>::new()
+            } else {
+                s.choices.iter().map(|c| c.text.clone()).collect::<Vec<_>>()
+            },
+            "edges": edges,
+            "terminal": terminal,
+            "bgm": bgm_path,
+        }));
+    }
+
+    let count = nodes.len();
+    Ok((
+        count,
+        serde_json::json!({
+            "entry": 0,
+            "node_count": count,
+            "nodes": nodes,
+        }),
+    ))
+}
+
+pub fn export_retro_demo_to_path(path: &std::path::Path) -> Result<(usize, usize), String> {
+    let lib = GameLibrary::default();
+
+    let (ja_count, ja) = export_retro_locale(
+        &lib,
+        Locale::Japanese,
+        "サラ",
+        "無料体験版（第1・2章）はここまでです。\nボタンを押して製品版のご案内へ進みます。",
+    )?;
+    let (zh_count, zh) = export_retro_locale(
+        &lib,
+        Locale::Chinese,
+        "萨拉",
+        "免费体验版（第1–2章）到此结束。\n按确认键查看完整版二维码指引。",
+    )?;
+
+    let result = serde_json::json!({
+        "format": 1,
+        "scope": "Stage1+stage3 (Demo Chapters 1-2)",
+        "locales": {
+            "ja": ja,
+            "zh-Hans": zh,
+        },
+        "sfx": lib.sfx,
+    });
+
+    if let Some(parent) = path.parent().filter(|p| !p.as_os_str().is_empty()) {
+        std::fs::create_dir_all(parent)
+            .map_err(|err| format!("create output dir failed: {err}"))?;
+    }
+    let bytes = serde_json::to_vec_pretty(&result)
+        .map_err(|err| format!("serialize retro demo failed: {err}"))?;
+    std::fs::write(path, bytes).map_err(|err| format!("write retro demo failed: {err}"))?;
+    Ok((ja_count, zh_count))
 }

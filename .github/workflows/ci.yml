@@ -20,9 +20,19 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            libasound2-dev libudev-dev libwayland-dev libxkbcommon-dev \
+            cmake libasound2-dev libudev-dev libwayland-dev libxkbcommon-dev \
             libx11-dev libxcursor-dev libxi-dev libxrandr-dev pkg-config
       - name: Run workspace tests
         run: cargo test --workspace
       - name: Check WebAssembly target
         run: cargo check -p mn-adv-engine --bin mn-adv --target wasm32-unknown-unknown
+      - name: Export console bundle & run C++20 console-core tests
+        run: |
+          cargo run -p mn-adv-engine --bin mn_adv_console_pack -- build/console-bundle/mn_adv_bundle.json
+          cmake -S ports/console-core -B build/console-core-test
+          cmake --build build/console-core-test
+          ./build/console-core-test/mn_adv_console_tests build/console-bundle/mn_adv_bundle.json
+      - name: Check retro demo exporter & packer syntax
+        run: |
+          cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
+          python3 -m py_compile ports/*/tools/*.py

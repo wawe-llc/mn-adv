@@ -41,3 +41,10 @@ Each is redistributed strictly under the **SIL Open Font License, Version 1.1**
 The 13 icons under `examples/mongolian-wind-demo/assets/ui/icons/` are generated
 procedurally by [`tools/generate_oss_ui_icons.py`](tools/generate_oss_ui_icons.py)
 and released under `MIT OR Apache-2.0` along with the engine.
+
+## Retro Port UI Sound Effects (CC0 1.0)
+
+`ports/shared/sfx/` includes `click1.ogg` and `mouseclick1.ogg` from the
+Kenney **UI SFX Set** by Kenney Vleugels (`https://kenney.nl`), dedicated to
+the public domain under **Creative Commons Zero (CC0 1.0)** (full notice in
+`ports/shared/sfx/LICENSE_CC0.txt`).
