@@ -39,6 +39,7 @@ TEXT_EXTENSIONS = {
 FORBIDDEN_BINARY_EXTENSIONS = {
     ".elf", ".dol", ".z64", ".o", ".d", ".map", ".pbp", ".sfo",
     ".pyc", ".cdi", ".iso", ".gba", ".nds",
+    ".3dsx", ".cia", ".vpk", ".self", ".velf", ".sfb", ".cue", ".a", ".smdh",
 }
 FORBIDDEN_PORT_PREFIXES = (
     "ports/switch/",

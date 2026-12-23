@@ -35,7 +35,7 @@ cmake --build build/console-core-test
 
 ---
 
-## 2. Pure-C Retro Console Ports (10 Platforms)
+## 2. Pure-C Retro Console Ports (14 Platforms)
 
 Export the compact two-chapter demo graph (`Stage1` + `stage3`, `ja` + `zh-Hans`)
 once from Rust:
@@ -54,20 +54,24 @@ CC0 UI SFX in `ports/shared/sfx/`, and outputs target-ready packed data under
 | Platform | Directory | Homebrew SDK / Toolchain | Asset Packer |
 | :--- | :--- | :--- | :--- |
 | Sega Dreamcast | `ports/dreamcast/` | KallistiOS (`kos.h`), SH-4 GCC, `mkdcdisc` | `python3 ports/dreamcast/tools/pack_dreamcast.py` |
+| Sega Saturn | `ports/saturn/` | libyaul (`sh2eb-elf-gcc`, pass `MAKE_ISO_XORRISOFS=/usr/bin/xorrisofs`) | `python3 ports/saturn/tools/pack_saturn.py` |
 | Game Boy Advance | `ports/gba/` | `arm-none-eabi-gcc` + bare-metal `crt0.s` + `gbafix.py` | `python3 ports/gba/tools/pack_gba.py` |
 | Nintendo GameCube | `ports/gc/` | devkitPPC / libogc + `build_gc_iso.py` | `python3 ports/gc/tools/pack_gc.py` |
+| Nintendo Wii | `ports/wii/` | devkitPPC / libogc (`wiiuse` + `fat` + `gx` + `asnd`) | `python3 ports/wii/tools/pack_wii.py` |
 | Nintendo 64 | `ports/n64/` | libdragon (`mksprite`, `audioconv64`) | `python3 ports/n64/tools/pack_n64.py` |
 | Nintendo DS | `ports/nds/` | devkitARM / libnds | `python3 ports/nds/tools/pack_nds.py` |
+| Nintendo 3DS | `ports/3ds/` | devkitARM / libctru (dual-screen + touch + NDSP) | `python3 ports/3ds/tools/pack_3ds.py` |
 | NEC PC-FX | `ports/pcfx/` | V810 GCC + open IPL (`tools/open_ipl/`) | `python3 ports/pcfx/tools/pack_pcfx.py` |
 | PlayStation 1 | `ports/ps1/` | PSn00bSDK + CMake + `mkpsxiso` | `python3 ports/ps1/tools/pack_ps1.py` |
 | PlayStation 2 | `ports/ps2/` | PS2SDK + gsKit | `python3 ports/ps2/tools/pack_ps2.py` |
 | PlayStation Portable | `ports/psp/` | PSPSDK | `python3 ports/psp/tools/pack_psp.py` |
+| PlayStation Vita | `ports/vita/` | VitaSDK (960×544 framebuffer + touch + `sceAudioOut`) | `python3 ports/vita/tools/pack_vita.py` |
 | Sharp X68000 | `ports/x68000/` | `elf2x68k` (`m68k-xelf-gcc`) + `mk_hdf.py` | `python3 ports/x68000/tools/pack_x68000.py` |
 
 ### Shared Assets
 
 - `ports/shared/sfx/`: Kenney UI SFX (`click1.ogg`, `mouseclick1.ogg`, CC0 1.0).
-- `ports/nds/icon.gif`: Procedural `mn-adv` 32×32 16-color icon (`MIT OR Apache-2.0`).
+- Procedural icons (`MIT OR Apache-2.0`): `ports/nds/icon.gif` (32×32), `ports/wii/icon.png` (128×48), `ports/3ds/icon.png` (48×48), `ports/vita/sce_sys/icon0.png` (128×128).
 
 ### Python Packer Requirements
 
