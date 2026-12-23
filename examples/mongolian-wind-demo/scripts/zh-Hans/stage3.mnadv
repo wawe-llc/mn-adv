@@ -1,0 +1,1206 @@
+@hideAll
+; 占位符：第二话章节封面"学堂二三事" - 见 CG需求_全篇汇总.md
+第二话 学堂二三事
+@back CG/classroom id:stage3
+随着新学期的钟声敲响，光线透过高窗洒入宽敞的教室，将一束束阳光绘在淡木色的地板上。
+新生们鱼贯而入，带着对未知的期待与忐忑，他们的目光不约而同地聚焦在了那位站立于讲台前的女教师身上。
+@unlock Tips/006
+@char heyuan
+一位身着和服的女老师的姿态端庄，她的目光扫过整个教室，那种深不可测的沉静让一些学生感到了不小的压力。
+heyuan: 同学们，欢迎大家来到崇正学堂。
+heyuan: 我叫河原操子。在这里，我们不仅学习知识，更要学会如何成为有责任感和自律的人。
+heyuan: 我是你们的老师，河原操子，来自日本长野。
+heyuan: 在我们正式开始课程之前，我需要和大家讲一下我们学堂的校规，请大家认真遵守。
+她清晰的声音打破了教室的寂静
+heyuan: 不以规矩，不能成方圆。上课期间请绝对遵守纪律，不允许随意发言或打断讲解。
+heyuan: 其次，迟到和早退将被严格记录并作相应的处罚。
+随着河原老师一条条严格的规定被阐述出来，希中和好像感到有些窒息，而周围的学生也开始低声交谈，情绪有些紧张。
+@hide heyuan
+; 发放手册：先完整展示递书画面，再显示旁白。
+@hidePrinter
+@back CG/book id:stage3 time:0.45 hold:2
+希中和和札奇斯钦交换了一个微妙的眼神，谁也没有说话。河原老师从讲台上拿起一叠小册子，并逐一将小册子发给在座各位学生。
+@back CG/classroom id:stage3 time:0.35
+@char heyuan
+heyuan: 每位学生都会收到这本校规手册。里面详细记录了所有校规，包括学年的安排，学期的划分，以及休息日的规定。
+heyuan: 请大家在今天回家后仔细阅读，并将其视为行为的指南。
+heyuan: 要是有问题或者不太适应，可以来找我。我们不都是来这儿学习的吗？
+@char heyuan.happy tint:white
+发完校规小册子之后，河原老师笑了一下。那笑容挺淡的，但看起来没之前那么吓人了。
+@camera offset:0,1.5 rotation:0 zoom:0.5 time:1
+我接过小册子，顺手翻了翻，还是忍不住偷偷瞄了她一眼。
+说实话，有点意外。刚开始还觉得她特别冷，结果现在突然冒出这么一句……还挺温和的。
+@camera offset:0,0 rotation:0 zoom:0 time:1
+她的语气倒也谈不上多热情，但不知怎么的，听起来像是认真的。扫了一圈周围，发现大家表情都比刚才放松了点。
+@hidechars
+@char xizhonghe.yhappy2 tint:white
+希中和居然还轻轻叹了口气，像是终于松了口气似的。
+@hide xizhonghe
+@char heyuan
+也许她其实没那么难接近？这个念头突然冒出来的时候，心里一下就没那么紧了。虽然我还是有点紧张，但好像也不至于那么怕她了。
+@tipUpdate 006 content:"河原操子|人物|来自日本长野的女教师。校规条例念得人人胆战心惊，但发完手册后居然笑了一下——虽然笑容很淡，却让人觉得她也许没那么难接近。她说'有问题可以来找我'，听起来像是认真的。"
+
+;做一个滚动形式的
+@hide heyuan
+@resetText
+@printer Fullscreen
+第一节 宗旨
+地理中国、外国
+第一条 发达知识，健全身体，养高尚之性情，立贤良之基础。
+第二节 学科学年期
+第二条原设寻常科，备年幼聪明者肄业;续设高等科，备卒业后升入;另设专修科，备年长有志者研求;特设补习科，备充补学力之不足。
+第三条 学科之分列如下：
+修身 课本、口授
+蒙文讲读、拼语、作文、文法
+汉文讲读、拼语、作文、文法
+@resetText 
+日文读本、会话、作文、文法历史
+中国、外国
+地理中国、 外国
+算术 珠算、笔算
+理科 博物、卫生、生理
+图画 自在画
+音乐 唱歌、洋琴
+体操 游戏、普通体操
+@resetText 
+第四条 学年每年二月十五日开学，至十一月十五日放学，是为一学年。
+第五条 每学年分为三学期，自二月十五日至五月十五日为第一学期;自五月十五日至八月十五日为第二学期;自八月十五日至十一月十五日为第三学期。
+第三节 时间
+第六条 每日五小时，自上午十时至下午四时，惟冬日自上午十一时至下午三时。
+第四节 考试
+第七条 考试分为二种，曰大考、曰小考。大考于每学年末行之，合式者升班以进;小考于每学期末行之，凭其优劣以定席次。
+@resetText 
+第五节 凭照
+第八条 卒业者授以卒业凭照，年长而品学兼优者，加给特别凭照，准其充当本堂副教习及其他小学堂教习。
+第六节 年限
+第九条寻常科四年，高等科四年，专修科三年，补习科二年。
+第七节 休息日
+@resetText 
+第十条定例如下
+一、星期日
+二、星期六 半日
+三、清明节
+四、家庙大祭日 四月初十日
+五、端午节
+六、王爷千秋五月初九日 七、皇上万岁六月廿六日
+八、鄂伦春 大祭日七月初三日
+@resetText 
+九、家庙大祭日 七月初十日
+十、福晋千秋 八月初六日
+十一、中秋节
+十二、皇太后万寿 十月初十日
+十三、家庙大祭日 十月初十日
+十四、学堂开办日十一月初十日
+十五、年假及冬假十一月十日起
+二月十四日止（日本国新年假三日：纪元节、天长节、地久节各放假一日）
+@resetText 
+第八节 服饰
+第十一条 一律蓝布长领，距袖口二寸。第一年生钉黑带一条，第二年生钉二条，余类推。着黑布快靴，夏戴草帽，冬戴暖帽，不得以华丽竞外观。
+第十二条 平日在学堂及途次，遇王爷、福晋、太福晋及王府尊贵，均行最敬鞠躬礼。
+第十三条 对堂中教习及办事人员亦行鞠躬礼。
+第十四条 对同辈亦行鞠躬礼。
+@resetText 
+第九节 学生必要
+第十五条 学生均须正心励行，平日均须厚礼让，重信义，坚守堂规及教习之教训。
+第十六条 宜节饮食，多运动。
+第十节 斥退及惩罚
+第十七条 犯堂规， 重者当众斥退，轻者罚如下:
+一、训诫
+二、申斥
+三、面壁立(轻者一个小时，重者两个小时)
+@resetText 
+四、立讲堂外(轻者两个小时，重者三个小时)
+第十一节 游览学堂必要
+第二十七条普通游览者，须先一日具名通报总理许可，领有凭签，即可由干事领观。
+第二十八条特别之游览人，先一时具名通知总理。
+第二十九条无论普通、特别游览人，参观后,
+无所疑问即退出，不得迟留。
+@resetText 
+@back CG/classroom id:stage3
+@printer Dialogue
+课间
+@char xizhonghe.yhaipa tint:white
+xizhonghe: 哎，你刚刚听见她说话了吗？那声音一出来我整个人都震住了，差点当场吓出尿。
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 你该不会是被她吓迷糊了吧？
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: 说真的，她转头冲我笑那一下，我差点以为要被点名劈了，结果那笑还挺温柔的……这反差有点上头。
+@char xizhonghe tint:grey
+萨仁: 你少来，别瞎说啊，要是她听见你在背后乱讲，小心开学第一天就挨批。
+@char zhaqi.ynormal tint:white
+zhaqi: 冷静点，她可没带刀。至少今天没看见。
+
+@char xizhonghe tint:grey
+@hide zhaqi
+@unlock Tips/020
+@char yang.ypa tint:white look:right
+胆小的学生: 可是她不是日本人吗？我家说日本老师特严，什么都得规矩规矩的……她以后要是天天盯着我们，那得多累啊。
+@char xizhonghe.yhappy2 tint:white
+@char yang tint:grey
+xizhonghe: 欸，我有一主意！咱们提前学点日语，她问问题的时候我们直接整一段日语回答，说不定她一高兴，作业就给过了！
+@hide yang
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: 我觉得还是把你歪门邪道的想法都收一收比较好。
+@char xizhonghe.yhaipa tint:white
+@char zhaqi tint:grey
+xizhonghe: 唔唔
+@hide xizhonghe
+@hide zhaqi
+@char yujieqing.yangry
+yujieqing: 你们听说过吗？河原老师如果真的发现谁不听话，不仅是严厉的处罚，更有可能把学生关进学校的柴房里。
+@char yujieqing tint:grey
+萨仁: 柴房？我们学校有那种地方吗？
+@char yujieqing.ynormal tint:white
+yujieqing: 不只是有，而且听说那柴房晚上会出现一些学堂里不存在的人。
+yujieqing: 傍晚时分，如果你路过那附近，可能会听到奇怪的声音，或是见到一个模糊的身影。
+@char yujieqing tint:grey
+@char yang.ypa tint:white
+胆小的学生: 那...那不是很可怕吗？真的有人被关进去过吗？
+@char yujieqing.ynormal tint:white
+@char yang tint:grey
+yujieqing: 这就不得而知了，但我的建议是，尽量不要惹河原老师生气，免得让我们学校再多出一个传说。
+@char yujieqing tint:grey
+@char yang.ypa tint:white
+胆小的学生: 这也太像鬼故事了吧，我还是觉得河原老师不会那么恐怖。
+@hidechars
+@char zhaqi tint:grey
+@char xizhonghe.yhappy  tint:white look:right
+xizhonghe: 哎，这么刺激的？你们在讲鬼故事吗？我倒想看看那个传说中的柴房长啥样。
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: 我的建议是你建议校长在校规上再加一条“密室逃脱”科目。
+@char zhaqi tint:grey
+@char xizhonghe.yangry  tint:white look:right
+xizhonghe: 言之有理……
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: ……
+@char zhaqi tint:grey
+@char xizhonghe.yangry  tint:white look:right
+xizhonghe: 书呆子，别看我这样，老爹可是请过先生教我念书识字的呢。
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: 噢？
+@char zhaqi tint:grey
+@char xizhonghe.yangry  tint:white look:right
+xizhonghe: 少瞧不起人！
+
+
+
+
+@hideAll
+@bgm 顽童恶作剧 fade:1.5
+@hidePrinter
+@sfx 笔尖摩擦 volume:0.5 delay:1.2
+@back CG/yesi id:stage3 time:0.45 hold:2 sfx:蜡烛点燃 volume:0.7
+; 夜书：点烛声随画面淡入，笔声在无框展示期间响起。
+夜晚，希中和在自己的房间里，等大人们都进入梦乡后，偷摸起床从枕头下拿出一根早已准备好的蜡烛点燃，借着烛光写信。一边写一边偷笑。
+@unlock Tips/038
+@printer Fullscreen
+信件内容：
+尊敬的校长大人：
+您好！我是崇正学堂的一名新（兴）生，今天冒昧给您写信，是因为我觉得学堂自创校后可以加入一些新活动，让学堂变得更好玩。传说学堂后面的神秘柴房，以前发生过一些奇怪的事情（我想您一定听说过吧），大家对此充满了好奇和害怕。为了让我们从小就能更好地直面恐惧，培养勇气和团队合作精神，我提议可以定期搞（高）一次“幽灵探险”活动。
+@resetText 
+以下是我个人的一些小小建议，希望您能考虑：
+幽灵探险活动
+活动名称：幽灵探险之夜
+活动时间：每月最后一个星期五的晚上7点至9点
+活动地点：学堂的“幽灵柴房”及其周边区域
+团队组成：
+学生们可以分成若干小组，每组2-4人。每组由一名老师带队，这样就可以保证我们的安全啦。
+@resetText 
+任务设置：
+在探险开始之前，每组将收到一个任务卡，任务卡上有需要完成的任务和线索。
+任务包括寻找隐藏在小黑屋中的特定物品、解答有关学堂历史的谜题以及完成一系列挑战。
+安全措施：
+每组配备一个急救包，所有学生需分发三根蜡烛以便在黑暗中识别。
+老师将随时待命，确保活动过程中学生的安全。
+@resetText 
+奖励机制：
+完成任务的团队将获得学堂提供的小小奖励，比如文具用品或额外的课外活动时间。
+然后把 “勇气勋章” 发给勇敢的小组，并进行全校表扬。
+活动意义：
+通过“幽灵探险”活动，学生们不仅能够在紧张刺激的氛围中锻炼勇气，还能培养团队合作和解决问题的能力。这将极大地增强大家的凝聚力和集体荣誉感，同时丰富我们的课外生活。
+希望校长大人能考虑这一建议，并尽快付诸实施。
+
+此致 敬礼
+一个关心学堂未来的小学一年级学生
+@resetText 
+@hideAll
+@back CG/stage2 id:stage2
+@printer Dialogue
+@char xizhonghe.yhappy pos:30,0
+第二天早晨
+@char xizhonghe pos:50,0
+@spawn ShakeCharacter params:xizhonghe,1,,,,,false,true
+希中和趁着混乱的人群，将信件偷偷放在校长办公室的信箱里，然后匆匆离开。
+xizhonghe: 搞定！
+@char xizhonghe pos:200,0
+@hide xizhonghe
+@char xiaozhang
+校长和什格巴图在办公桌前打开信件，看到匿名信中的建议，脸色逐渐变得严肃。
+@char xiaozhang.angry
+校长感到愤怒和困惑，认为这是对学校规矩的挑战，决定亲自到班上质问。
+@char heyuan.normal
+不一会河原操子也被校长叫到办公室，并安排了一次特别的班会，准备公开质问学生，找出写信的人。
+@char heyuan.yihuo
+@spawn ShakeCharacter params:heyuan,3,,,,,true,false
+准备公开质问学生，找出写信的人。
+@hideChars
+@back CG/classroom id:stage3
+校长带着怒气走进教室，全班学生立刻安静下来，感到一股紧张的气氛。
+@back CG/anonymous_letter id:stage3 clear:true time:0.35 hold:1.2 zoom:0
+xiaozhang: 谁能告诉我，这封匿名信是谁写的？
+xiaozhang: 还要老师带队随时待命？你们眼里还有没有校规校纪？！
+xiaozhang: 这是学校，不是游乐场！
+校长拿出信件，在学生面前晃动。学生们面面相觑，没人敢出声。
+@back CG/classroom id:stage3 clear:true time:0.35
+@char xizhonghe.ynormal tint:white look:Right
+@char zhaqi.ynormal tint:white look:Left
+希中和和札奇斯钦偷偷交换了一个眼神
+;交换眼神
+@char zhaqi.ybeishang tint:white
+@char xizhonghe.yhappy2 tint:white
+札奇斯钦显得有些惊讶，而希中和则试图隐藏自己的笑意。
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+@spawn ShakeCharacter params:xizhonghe,3,,,,,false,true
+xizhonghe: 诶嘿～
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: ……
+札奇斯钦看出了希中和的心思，意识到这可能是他干的，试图用眼神示意他保持沉默。
+@hideChars
+@char xiaozhang
+xiaozhang: 希中和，你知道这件事吗？
+然而，校长的目光突然锁定在还未来得及收住笑容的希中和身上，问道
+@hideChars
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,2,,,,,false,true
+xizhonghe: 校长，我…
+希中和深吸一口气，尽量装作无辜地说
+@char xizhonghe tint:grey
+@char xiaozhang.angry tint:white
+xiaozhang: 我就知道又是你！你不是第一次违反校规了！
+xiaozhang: 你还记得上次你父亲怎么说的吗？他说如果你再惹事，就主动申请退学处理。
+@char xizhonghe.yhaipa tint:white
+@char xiaozhang tint:grey
+xizhonghe: 不是，我…
+希中和额头渗出冷汗，双手在身后微微发抖。校长的目光如鹰隼般紧盯着他，教室里一片死寂。
+@choice "出声帮希中和辩解" goto:.帮辩
+@choice "保持沉默，观察局势" goto:.沉默
+@choice "悄悄提示札奇斯钦" goto:.提示
+@stop
+
+# 帮辩
+@set SarenRole="front"
+萨仁: 校长，请容我说一句。
+我鼓起勇气从座位上站了起来。教室里所有人的目光一下子转向了我。
+萨仁: 那封信里提到的活动，其实对大家的学业并无害处。希中和或许冒失了些，但他的出发点是好的。
+@char xiaozhang.angry tint:white
+xiaozhang: 哦？新来的学生倒是胆子不小。这件事还轮不到你来评判。
+校长冷冷扫了我一眼，随即又转向希中和
+萨仁: ……
+我低下头，心中有些懊悔，但并不后悔开了这个口。
+@hidechars
+@char zhaqi.yangry tint:white
+zhaqi: 校长，其实是我让希中和这样做的。
+
+@goto .分支1汇合
+
+# 沉默
+@set SarenRole="observer"
+我攥紧了课本的边角，心里翻涌着矛盾。站出来？可我初来乍到，贸然开口只怕帮不了忙，反而连累更多人。
+萨仁: (……不行，我不能冲动。先看看情况再说。)
+校长的训斥声越来越严厉，希中和的脸涨得通红，嘴唇微微颤抖。
+我正要忍不住开口时——
+@hidechars
+@char zhaqi.yangry tint:white
+zhaqi: 校长，其实是我让希中和这样做的。
+
+@goto .分支1汇合
+
+# 提示
+@set SarenRole="behind"
+我没有出声，而是悄悄将手伸到课桌下方，轻轻碰了碰身旁札奇斯钦的手臂。
+札奇斯钦微微侧头，与我对视了一瞬。他的眼神起初有些疑惑，随即明白了什么，轻轻点了一下头。
+萨仁: (拜托了……)
+札奇斯钦深吸一口气，忽然站了起来。
+@hidechars
+@char zhaqi.yangry tint:white
+zhaqi: 校长，其实是我让希中和这样做的。
+
+@goto .分支1汇合
+
+# 分支1汇合
+; 说道啥的感觉得改一下
+札奇斯钦突然挺身而出，说道
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: ？！
+@hideChars
+@char xiaozhang.angry tint:white
+xiaozhang: 札奇斯钦，这是你的主意？
+校长转向札奇斯钦，眉头紧皱，质问道
+@hide xiaozhang
+@char zhaqi.ybeishang tint:white
+zhaqi: 是的。
+@hide zhaqi
+@char xiaozhang
+xiaozhang: 札奇斯钦，你的父亲罗布桑车珠尔，他一直是一个严谨而有规矩的人。
+xiaozhang: 怎么就教出你这样的孩子，这是在挑战我们的校规和纪律，知道吗？
+校长严肃地看着札奇斯钦，语气中带着怀疑和不满
+@hide xiaozhang
+@char zhaqi
+zhaqi: 校长，我只是想通过这些活动让大家更好地学习，并不是有意挑战校规。我知道这看起来很荒唐…
+札奇斯钦依然保持冷静
+@hide zhaqi
+@char xiaozhang
+xiaozhang: 够了，你们两个去教室外，罚站两个小时！
+@hideChars
+@bgm 友情羁绊 fade:1.5
+@back CG/zoulang id:stage3
+@char xizhonghe.yhappy tint:white
+xizhonghe: ……欸，谢谢啊。真没想到你会帮我扛这个。
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: 别误会，我只是单纯不想看见有人当众被打屁股。
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: 我本来只是想开个玩笑，没想到会这么严重，对不起。
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 我是怕你再被打一次，上课一直哎呦哎呦的，听得人脑仁疼。
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: 你就承认吧，是不是觉得少了我，你的生活都少点乐趣了？
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 我确实是喜欢安静的课堂。不包括你。
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: 真看不出来啊，书呆子。你在关键时刻还挺讲义气的。
+@char xizhonghe tint:grey
+@char zhaqi.yhappy tint:white
+zhaqi: 朋友之间应该的。
+札奇斯钦抬起头，轻轻叹了口气
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+@spawn ShakeCharacter params:xizhonghe,1,,,,,false,true
+xizhonghe.yangry: 朋友？书呆…你承认我们是朋友了？！
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi.yangry: 不要得意忘形。
+札奇斯钦略带无奈地瞥了他一眼
+@tipUpdate 003 content:"札奇斯钦|人物|崇正学堂学生，罗布桑车珠尔之子。眼神坚定，手不离书，答应和希中和组成『崇正双杰』时嘴上冷淡内心柔和。在希中和闯祸被校长追究时挺身而出帮他顶罪，一起被罚站两小时。嘴上说『只是不想看见有人当众被打屁股』，走廊上却承认了『朋友之间应该的』。这个书呆子，比表面上要讲义气得多。"
+@tipUpdate 004 content:"希中和|人物|崇正学堂的淘气鬼，初次见面就朝萨仁扔泥弹丸，之后主动提出和札奇斯钦组成『崇正双杰』。偷偷写信给校长提议搞『幽灵探险』活动，结果引发风波差点被当众处罚。关键时刻札奇斯钦替他扛了下来，两人在走廊罚站时，他第一次听到札奇斯钦叫他『朋友』。"
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe.yhappy: 哦，那是不是等于说，我通过了你的“友谊考验”？
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi.ynormal: 也许吧，不过下次你最好别再弄出这么大的动静了。
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe.yhappy2: 放心，我保证下次动静更大。话说回来，既然我们都已经经历了这么一场“风波”，不如成立个“探险小队”，专门搞点刺激的？
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: 探险小队？你又想干什么？
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 听说柴房后面那块空地有东西埋着，被前几届学生说是禁地……我们去看看？
+xizhonghe: 再顺便找找有没有宝藏一类的！
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: 你就不能有点正经的想法吗？
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe.yangry: 正经？那可是我的致命弱点。
+xizhonghe.yhappy2: 不过，书呆子别忘了，我们刚才可是拯救了整个班级，现在是时候享受一下胜利的果实了。
+希中和摊开双手，耸耸肩
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 明明都是你捅出来的篓子，却让大家帮你背锅。
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: 别这么说嘛，朋友嘿嘿～
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: ……………
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 考虑考虑？
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 仅此一次。
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 好耶！
+@hidechars
+@char du tint:black
+神秘学生甲: “幽灵柴房”？“探险小队”？呵，这俩人倒挺会给自己找麻烦。喂，晚上准备一下，咱们跟上他们——看看这两个新来的，到底能翻出多大的天。
+@char yang tint:black
+神秘学生乙: 好…好的
+@hideAll
+@back CG/stage2 id:stage2
+放学后
+@back CG/chaifang id:stage3
+@sfx 风草原 volume:0.4
+傍晚，学校的幽灵柴房，太阳余晖透过窗户洒在地上，印出一片斑驳的树影，四周除了树叶沙沙声响和偶尔传来的一阵鸟鸣听不见任何声音。
+@char xizhonghe.ynormal tint:white
+@back CG/chaifang_inside id:stage3 time:0.6 sfx:木门嘎吱 volume:0.7
+希中和推开柴房的门，小心翼翼地走了进去，札奇斯钦跟在他后面，四周环顾，谨慎地观察着每一个角落。
+xizhonghe.yhaipa: 书呆子，这地方怎么感觉有点阴森森的。
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi.yangry: 现在知道怕了？
+札奇斯钦点点头，语气中带着一丝紧张
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe.yangry: 呵，怕？不存在的…
+@char xizhonghe tint:grey
+
+
+
+
+
+
+
+;吱吖～ 播放一个音效
+; audio
+某处传来一阵声响。
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,2,,,,,false,true
+xizhonghe: 呜哇！！
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: …不存在怕的？
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: 我是担心你被吓到，保…我这是在保护你。
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 但愿如此吧，希望探险家能找到你的宝物，而不是一堆什么破烂。
+札奇斯钦瞥了他一眼
+@hideChars
+@bgm 荒城の月 fade:1.5
+@back CG/chufang id:stage3
+@char xizhonghe.ynormal tint:white
+xizhonghe: 看，那边好像有个门，刚刚的声音就是从那儿传来的。
+两人小心翼翼地在柴房中穿行，希中和突然停下脚步，指着一个角落
+@hide xizhonghe
+@char zhaqi.ynormal pos:38,0 look:Right tint:white
+@back CG/chaifang_passage id:stage3 time:0.6 wait:false sfx:木门嘎吱 volume:0.48
+
+札奇斯钦走过去，轻轻推开那扇门
+门后是一个狭窄的通道，通道的尽头似乎有什么东西在微微发光。
+@back CG/hidden_door id:stage3 clear:true time:0.35 hold:1.2 zoom:0
+@hide xizhonghe
+@hide zhaqi
+xizhonghe: 走吧，书呆子，我们去看看。
+希中和眼中闪烁着兴奋的光芒
+@back CG/chaifang_passage id:stage3 clear:true time:0.35
+@hide xizhonghe
+@char zhaqi.ybeishang tint:white
+札奇斯钦犹豫了一下，但还是跟上了希中和的脚步。
+@char zhaqi pos:122,0
+@hideAll
+@back CG/stage2 id:stage2
+他们沿着通道走到尽头，发现了一间隐藏的密室，密室中摆放着一些古老的书籍和物品。
+@back CG/mishi id:stage3
+
+
+
+
+; audio 播放悉悉索索的声音
+
+
+
+
+
+正在他们专注那间密室时，背后传来一阵不易察觉的声响。
+@char xizhonghe.yyihuo tint:white
+xizhonghe: 这是什么？
+说着指向墙上一幅画问道。
+@hideChars
+@back CG/wall_poem id:stage3 clear:true time:0.35 hold:1.45 zoom:0
+zhaqi: 凤凰绝地云中战，血化瑰宝落荒村。千载难逢隐商客，一朝偶得震乾坤。
+zhaqi: 心蕴宝玉藏红光，刀工巧妙显匠心。邀遍众家来品鉴，高山流水韵无痕。
+@ach ACH_POEM_FOUND
+@unlock Tips/048
+@char xizhonghe.yhappy tint:white returnTo:CG/mishi
+@char zhaqi.ynormal tint:grey
+xizhonghe: 书呆子念叨什么呢。
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 不是你问的吗。
+他指着刚才那幅画上角落所题的一首诗。
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe:  这是什么意思？
+;有一张画要插入然后点击
+
+
+
+
+
+
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 是一首诗，但似乎又是在暗示什么。
+札奇斯钦认真地读了一遍，若有所思地说
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: 暗示什么？
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 每一句诗可能都在指向某个线索或者物品。
+zhaqi: 这两句，“凤凰绝地云中战，血化瑰宝落荒村。千载难逢隐商客，一朝偶得震乾坤’，似乎描述了一场战斗后，凤凰的血变成了一颗宝石，隐秘商人千年难遇，一朝得宝。”
+札奇斯钦沉吟片刻，解释道
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: 你的意思是暗示我们找到这颗宝石？
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 看样子是这样的。
+@hideChars
+@char xizhonghe.ynormal tint:white
+希中和掀开这幅画企图在画背后找到一些线索时，发现画后墙上出现一个凹槽。
+凹槽里放着一个红色木盒，盒子打不开，一个狼图腾的形状的锁上少了两个眼睛。
+xizhonghe.yyihuo: 怎么打不开呢。
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 看样子我们需要解开这首诗的谜题找到这两个眼睛钥匙。
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe.yyihuo: 你是说我们得先找到那两个眼睛钥匙才能打开箱子？
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 很有可能。我们先在柴房里找找看吧。
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: 什么宝贝要这么费功夫。
+@hideChars
+“凤凰绝地云中战，血化瑰宝落荒村。千载难逢隐商客，一朝偶得震乾坤。”
+@choice 检查柴房的木箱 goto:.木箱
+@choice 检查柴房的墙壁 goto:.墙壁
+@choice 搜索柴房的地板 goto:.地板
+@stop
+# 木箱
+@char xizhonghe.yhappy tint:white
+希中和在柴房的左边找到一个精致的雕花红木盒，他兴奋地拿起来。
+xizhonghe: 札奇斯钦，看，是这个吗！
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 虽然是红色的，但这不是我们要找的钥匙。
+札奇斯钦打开木盒，发现里面空无一物
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: 唉，还以为找到了宝物呢。再试试别的地方吧。
+@hideChars
+“凤凰绝地云中战，血化瑰宝落荒村。千载难逢隐商客，一朝偶得震乾坤。”
+@choice 检查柴房的墙壁 goto:.墙壁
+@choice 搜索柴房的地板 goto:.地板2
+@stop
+# 地板
+@char xizhonghe.yhappy tint:white
+希中和在地板的一角发现了一块松动的木板，下面藏着一个木盒，打开木盒后里面有一件红色的丝绸衣物。
+xizhonghe: 札奇斯钦，看，这儿有一件红色衣服！
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 这件衣物看起来很贵重，但它似乎与商人和钥匙无关。我怀疑你脖子上长的是不是脑子，明显它不是我们要找的钥匙。
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: 嗯，脖子好痒，感觉是要长出脑子了。
+@hideChars
+“凤凰绝地云中战，血化瑰宝落荒村。千载难逢隐商客，一朝偶得震乾坤。”
+@choice 检查柴房的木箱 goto:.木箱2
+@choice 检查柴房的墙壁 goto:.墙壁
+@stop
+; TODO: 地板2和地板1内容重复，需要差异化对话
+# 地板2
+@char xizhonghe.yhappy  tint:white
+希中和在地板的一角发现了一块松动的木板，下面藏着一个木盒，打开木盒后里面有一件红色的丝绸衣物。
+xizhonghe: 札奇斯钦，看，这儿有一件红色衣服！
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 这件衣物看起来很贵重，但它似乎与商人和钥匙无关。我怀疑你脖子上长的是不是脑子，明显它不是我们要找的钥匙。
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: 嗯，脖子好痒，感觉是要长出脑子了。
+@hideChars
+“凤凰绝地云中战，血化瑰宝落荒村。千载难逢隐商客，一朝偶得震乾坤。”
+@choice 检查柴房的墙壁 goto:.墙壁
+@stop
+; TODO: 木箱2和木箱1内容重复，需要差异化对话
+# 木箱2
+@char xizhonghe.yhappy tint:white
+希中和在柴房的左边找到一个精致的雕花红木盒，他兴奋地拿起来。
+xizhonghe: 札奇斯钦，看，是这个吗！
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 虽然是红色的，但这不是我们要找的钥匙。
+札奇斯钦打开木盒，发现里面空无一物
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: 唉，还以为找到了宝物呢。再试试别的地方吧。
+@hideChars
+“凤凰绝地云中战，血化瑰宝落荒村。千载难逢隐商客，一朝偶得震乾坤。”
+@choice 检查柴房的墙壁 goto:.墙壁
+@stop
+# 墙壁
+@char zhaqi.yyihuo tint:white
+札奇斯钦仔细检查墙壁，发现一幅画，掀开后墙上出现一个凹槽，里面放着一个商人的账本。
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: 札奇斯钦，这里有一本账本！
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+札奇斯钦打开账本，发现账本里面有一个被人为挖开的凹槽，里面放着一颗幽幽绿光的宝石。
+@char zhaqi tint:grey
+@char xizhonghe.yyihuo tint:white
+xizhonghe: 这个宝石一样的东西居然就是钥匙？！
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: 是啊，没错，然后你是不是还想用它卖个好价钱，最好能换一堆黄金？
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: 我觉得咱们用不了多久，就会学业有成，名震赤峰，从此‘崇正双杰’走上人生巅峰，想想还有点小激动！
+希中和捧着宝石，眼中闪着光
+@char zhaqi.ybeishang tint:white
+@char xizhonghe tint:grey
+zhaqi: 你可真是会做梦。那接下来我们是不是还要找个隐居的商人，让他帮我们把宝物卖个好价钱？
+@char zhaqi tint:grey
+@char xizhonghe.ynormal tint:white
+xizhonghe: 什么都瞒不过你。
+@hideChars
+“心蕴宝玉藏红光，刀工巧妙显匠心。邀遍众家来品鉴，高山流水韵无痕。”
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe: 我们还差一把钥匙呢。
+希中和和札奇斯钦仔细看着诗句，开始思考每一句诗所暗示的含义。
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: “心蕴宝玉藏红光，刀工巧妙显匠心。邀遍众家来品鉴，高山流水韵无痕”。这些句子可能在提示我们下一步需要做什么。
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: 书呆子，下一步是什么你倒是快说。
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 嗯……
+就在这时，身后传来悉悉索索的声音，吓了希中和一大跳，札奇斯钦也露出紧张的神色。
+@hideChars
+xizhonghe.yhaipa: 啊！！！
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+@hide xizhonghe
+@char du tint:black
+@spawn ShakeCharacter params:du,3,,0.5,,,true,true
+黑影甲: 啊啊啊！！！
+
+@hide du
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+xizhonghe: 啊啊啊啊！！！
+@hide xizhonghe
+@char yang tint:black
+@spawn ShakeCharacter params:yang,3,,0.5,,,true,true
+黑影乙: 啊啊啊啊啊啊啊！！！
+我跟在笃多博身后，看着他们吓成这样，忍不住捂住嘴偷笑。这两个胆小鬼，竟然都被吓得一惊一乍的。
+我轻轻地拉了拉笃多博的衣袖，示意他别再装神弄鬼，免得真的把他们吓坏了。
+@hide yang
+@char du.ynormal tint:white
+@spawn ShakeCharacter params:du,1,,0.5,,,true,true
+@hide xizhonghe
+@char zhaqi.yangry tint:white
+zhaqi: 小心！
+札奇斯钦定睛一看，这两个人似乎似曾相识。
+zhaqi.ynormal: 等等，他们好像是我们同学。
+@char du.yangry tint:white
+黑影甲: 居然连本王都不知道。
+@hide zhaqi
+@char du tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: 说什么呢？
+@char du.ynormal tint:white
+@char xizhonghe tint:grey
+黑影甲: 没什么，本王叫笃多博，是贡桑诺尔布的儿子。
+黑影乙: 我…我叫杨德新…
+@char du tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: 吓死我了，我还以为有鬼呢。不过话说回来，你们怎么在这里？
+@char xizhonghe tint:grey
+萨仁: 是我拉着笃多博打听来着。
+萨仁: 他在你们在罚站的时候嘀嘀咕咕，说傍晚要来探险，所以让我也跟着来了，免得你们两个真的出什么乱子。
+
+du: 要不是萨仁非拉着本王，才不会来这种狗都不进的地方。
+@hideChars
+@hidePrinter
+@back CG/classroom.CircleReveal id:stage3 time:2 
+@char yang.ypa tint:white pos:75,0 look:Right
+@char du tint:grey  look:Right
+萨仁: 他们刚刚是不是说要去幽灵柴房？那地方该不会真的有鬼...。
+坐在窗边的我正听见希中和和札奇斯钦的对话时，听见前排的两人似乎在说
+@char yang tint:grey
+@char du.yaojiao tint:white
+高傲的男孩: 哼，本王倒是觉得他们应该是发现了什么秘密。既然他们要去探险，我们为什么不跟着去凑个热闹？
+萨仁: 怎么，你们两个还真信有鬼啊？这么胆小，不如就别跟了。
+高傲的男孩: 谁说本王怕了？倒是你，胆子不小。
+高傲男孩翻了个白眼，反驳道
+萨仁: 胆子不大还敢跟你们一起吗？再说了，要是真有什么好东西，难道你们想让他们俩独吞？
+我耸耸肩，带着一丝挑衅的笑意
+@char yang.ypa tint:white
+@char du tint:grey
+胆小的男孩: 可...可是...如果被发现了怎么办？
+胆小的男孩有些犹豫
+@char yang tint:grey
+@char du.yangry tint:white
+高傲的男孩: 你怕什么？有本王在，他们不敢把我们怎么样。
+萨仁: 那就这么说定了。
+@hideChars
+@hidePrinter
+@back CG/mishi.Pixelate id:stage3 time:2 wait:false
+yang: 事...事情就是这样的。
+@char yang.ypa tint:white
+yang: 事...事情就是这样的。
+yang: 所以...你们是找到什么了吗？我们站得有点远，没听清楚…
+@hide yang
+@char du.yaojiao tint:white
+du: 咳咳。
+@hide du
+@char yang.ypa tint:white
+@spawn ShakeCharacter params:yang,2,,0.5,,,true,true
+yang: 唔。
+
+@hide yang
+@char xizhonghe.yhappy tint:white
+xizhonghe: 刚刚不还挺神气的，怎么现在不说话了？
+@char xizhonghe tint:grey
+@char du.yangry tint:white
+du: 胡说什么。
+@hideChars
+@char zhaqi.ynormal tint:white
+zhaqi: 我们刚找到一把钥匙，是一颗绿色的狼眼。不过这盒子需要两把钥匙才能打开。
+zhaqi: 看样子还得解开后面两句诗的内容。
+@hide zhaqi
+@char du.ynormal tint:white
+du: 噢？意思就是说你们还没找到第二把钥匙？
+@char du tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: 说的跟你知道一样。
+@hide zhaqi
+@char du.yaojiao tint:white
+du: 说来听听。
+@char du tint:grey
+@char xizhonghe.ynormal tint:white
+xizhonghe: 喏，这不是写着有吗，“心蕴宝玉藏红光，刀工巧妙显匠心。邀遍众家来品鉴，高山流水韵无痕。”
+@char du.yyihuo tint:white
+du: 心蕴宝玉藏红光…这提示也太抽象了吧。
+@hideChars
+@char yang.yyihuo tint:white
+yang: 那个…“高山流水”会不会和这间屋子某个地方有关呢？
+@char yang tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 言之有理。
+@char zhaqi tint:grey
+萨仁: 我倒是觉得，这句诗可能不单单指屋子里的摆设，而是暗指一种声音…
+萨仁: “高山流水”，也许跟什么乐器或者音律有关系？
+@hideChars
+@char xizhonghe.yhappy tint:white
+@char du tint:grey
+xizhonghe: 看不出小姑娘挺有想法嘛！
+希中和意外地看了萨仁一眼，挑眉笑道
+@char xizhonghe tint:grey
+萨仁: 如果是音律的话，那我们不妨试试找找这个房间里会发声的东西，也许钥匙藏在里面。
+我不急不慢地继续道
+@hidechars
+@char zhaqi.ynormal tint:white
+zhaqi: 萨仁说得有道理。
+@char zhaqi tint:grey
+@char yang.ynormal tint:white
+yang: 那我们一起找找吧，看看有没有什么东西跟声音有关的。
+
+@hideChars
+在柴房里找到与“高山流水”相关的线索。
+@choice 检查柴房的天花板 goto:.天花板
+@choice 检查柴房的窗户 goto:.窗户
+@choice 检查柴房的角落 goto:.角落
+@stop
+#天花板
+;@camera offset:4,-6 rotation:0 zoom:0.5 time:2
+@char xizhonghe.yangry tint:white
+希中和仰起头，看向天花板。天花板上布满了蜘蛛网和尘土，看起来没有什么特别之处。
+xizhonghe: 这里什么都没有，只有一堆蜘蛛网。
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: 看来东西不在这儿，我们再看看别的地方。
+@hideChars
+@char yang.ypa tint:white
+yang: 还好，没有什么恐怖的东西。
+@char yang tint:grey
+@char du.yaojiao tint:white
+du: 你就知道怕。
+@hideChars
+在柴房里找到与‘高山流水’相关的线索。
+@choice 检查柴房的窗户 goto:.窗户2
+@choice 检查柴房的角落 goto:.角落
+@stop
+#窗户
+@char yang.yyihuo tint:white
+杨德新走向窗户，小心翼翼地擦拭布满灰尘的玻璃。窗户外面的景象映入眼帘，是一片树林和远处的山脉。
+yang: 这窗户外面就是高山，会不会和我们要找的钥匙有什么关系呢？
+@char yang.ynormal tint:grey
+@char du.ynormal tint:white
+du: 高山是有了，还差个流水。
+@hide du
+@char xizhonghe.yhappy tint:white
+@char yang tint:grey
+xizhonghe: 依我看，这儿除了窗外能突然冒出个鬼影，什么东西都放不了。除非…
+@char xizhonghe tint:grey
+@char yang.yyihuo tint:white
+yang: 除非？
+@hide du
+@char xizhonghe.yhaipa tint:white
+@char yang tint:grey
+xizhonghe: 除非…哇！
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+@char xizhonghe tint:grey
+@char yang.ypa tint:white
+@spawn ShakeCharacter params:yang,3,,0.5,,,true,true
+yang: 啊啊啊！！！
+@hideChars
+@char du.yangry tint:white
+du: 小点声，待会儿被人听到咱们都得倒霉。
+@char du tint:grey
+@char yang.ypa tint:white
+yang: 嗯…对…对不起。
+@hideChars
+@char zhaqi.yangry tint:white
+zhaqi: 窗户外面的景象可能只是巧合，我们还是在屋子里找找看。
+@hide zhaqi
+@char du.ynormal tint:white
+du: 还是赶紧找到第二把钥匙吧，我可不想在这里浪费太多时间。
+@hideChars
+在柴房里找到与‘高山流水’相关的线索。
+@choice 检查柴房的天花板 goto:.天花板2
+@choice 检查柴房的角落 goto:.角落
+@stop
+#窗户2
+@char yang.yyihuo tint:white
+杨德新走向窗户，小心翼翼地擦拭布满灰尘的玻璃。窗户外面的景象映入眼帘，是一片树林和远处的山脉。
+yang: 这窗户外面就是高山，会不会和我们要找的钥匙有什么关系呢？
+@char yang.ynormal tint:grey
+@char du.ynormal tint:white
+du: 高山是有了，还差个流水。
+@hide du
+@char xizhonghe.yhappy tint:white
+@char yang tint:grey
+xizhonghe: 依我看，这儿除了窗外能突然冒出个鬼影，什么东西都放不了。除非…
+@char xizhonghe tint:grey
+@char yang.yyihuo tint:white
+yang: 除非？
+@hide du
+@char xizhonghe.yhaipa tint:white
+@char yang tint:grey
+xizhonghe: 除非…哇！
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+@char xizhonghe tint:grey
+@char yang.ypa tint:white
+@spawn ShakeCharacter params:yang,3,,0.5,,,true,true
+yang: 啊啊啊！！！
+@hideChars
+@char du.yangry tint:white
+du: 小点声，待会儿被人听到咱们都得倒霉。
+@char du tint:grey
+@char yang.ypa tint:white
+yang: 嗯…对…对不起。
+@hideChars
+@char zhaqi.yangry tint:white
+zhaqi: 窗户外面的景象可能只是巧合，我们还是在屋子里找找看。
+@hide zhaqi
+@char du.ynormal tint:white
+du: 还是赶紧找到第二把钥匙吧，我可不想在这里浪费太多时间。
+@hideChars
+在柴房里找到与‘高山流水’相关的线索。
+@choice 检查柴房的角落 goto:.角落
+@stop
+#天花板2
+@char xizhonghe.yangry tint:white
+xizhonghe: 这里什么都没有，只有一堆蜘蛛网。
+希中和仰起头，看向天花板。天花板上布满了蜘蛛网和尘土，看起来没有什么特别之处。
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: 看来东西不在这儿，我们再看看别的地方。
+@hideChars
+@char yang.ypa tint:white
+yang: 还好，没有什么恐怖的东西。
+@char yang tint:grey
+@char du.yaojiao tint:white
+du: 你就知道怕。
+@hideChars
+在柴房里找到与‘高山流水’相关的线索。
+@choice 检查柴房的角落 goto:.角落
+@stop
+#角落
+@char zhaqi.yangry tint:white
+札奇斯钦走向柴房的一个角落，发现角落里堆放着一些旧物品和破损的家具。
+他仔细检查，发现角落里有一块石板，上面刻着一些图案。
+zhaqi: 快看，这里有一块石板，就是看起来有点奇怪。
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe: 书呆子又在想什么呢。
+@hide zhaqi
+@char xizhonghe tint:grey
+@char du.yangry tint:white
+du: 你没看出来这根本就不是一副完整的画吗？
+@char xizhonghe.yyihuo tint:white
+@char du tint:grey
+xizhonghe: 嗯…你这么一说好像还真是
+@hideChars
+;@LoadMiniGame SceneName:PuzzleGame
+
+;小游戏
+
+
+;小游戏拼图 TODO
+;小游戏
+
+@char zhaqi.ynormal tint:white
+;#PuzzleEscape
+札奇斯钦用力撬开石板，下面藏着一个小盒子，盒子里放着一颗琥珀色的狼眼状石头。
+zhaqi: 看来就是它了。
+@char zhaqi tint:grey
+@char du.yhappy tint:white
+du: 哼，总算找到了。
+@hidePrinter
+@back CG/wolf_box id:stage3 clear:true time:0.35 hold:1.5
+; 两枚狼眼归位，红宝石显露。
+希中和用两把钥匙打开红色木盒，“咔嚓”一声，两只眼睛就像是融入图腾中一样，盒子自动弹开，里面有一个精美的雕花红宝石。
+宝石呈现出深红色，内部隐隐透出血色的纹路，犹如鲜血凝结其中，散发着奇异的光芒。
+@char zhaqi.yyihuo tint:white returnTo:CG/mishi
+zhaqi: 这颗石头...我还从来没见过。
+札奇斯钦小心翼翼地将宝石拿起，仔细端详
+@char zhaqi tint:grey
+萨仁: 这是？！
+@char zhaqi.yyihuo tint:white
+zhaqi: 你怎么了？
+@char zhaqi tint:grey
+萨仁: 没...没什么。
+我的目光不由得落在那颗宝石上，心头忽然一阵异样的悸动。这颗石头……怎么会让我有种莫名的熟悉感？
+衣襟下的胸针微微发烫，像是在提醒我什么。
+
+; 胸针系统第一层：主动调查 vs 被动观察（Phase B 纯剧本版）
+@choice "悄悄解下胸针对照" goto:.主动对比
+@choice "按住胸针不动，先观察" goto:.被动观察
+@stop
+
+# 主动对比
+@set BroochInspected=BroochInspected+1
+@set BroochKnowledge=BroochKnowledge+1
+@set BroochLastContext="stage3_mishi"
+我下意识地解下胸针，和那块红宝石并排放在掌心。
+;少个cg
+; @bgm 胸针主题 fade:1.5
+@back CG/xiongzhen id:stage1
+@sfx 胸针铃 volume:0.9
+; xiongzhen.png 实际只有胸针特写（红宝石对比待外包补完）— 见 CG需求_全篇汇总.md
+zhaqi: 纹路、色泽、光感……几乎一模一样。
+萨仁: (心里那根弦被拨动了——这不是巧合。)
+
+; 主动对比后才解锁的原有"公开/隐瞒"二选一
+@choice "告诉大家胸针和宝石的联系" goto:.公开
+@choice "收起胸针，先不说" goto:.隐瞒
+@stop
+
+# 公开
+@set BroochRevealed=true
+@ach ACH_BROOCH_GEM
+萨仁: 等一下……你们看这个。
+我犹豫了片刻，还是解下了衣襟上的胸针，摊在掌心递到众人面前。
+@char zhaqi.yyihuo tint:white
+zhaqi: 这是……
+札奇斯钦接过胸针，放在红宝石旁边比照，脸上浮现出少见的惊异之色。
+zhaqi: 纹路、色泽、光感……几乎一模一样。萨仁，这枚胸针你从哪里得来的？
+萨仁: 从小就带在身边，是我仅有的遗物。具体来历……我自己也说不清楚。
+@char zhaqi tint:grey
+@char xizhonghe.yyihuo tint:white
+xizhonghe: 这么说，这两块石头搞不好是一对？萨仁你该不会和这座遗迹有什么渊源吧？
+@char xizhonghe tint:grey
+萨仁: 我不知道……也许是个巧合吧。
+
+@goto .分支2汇合
+
+# 隐瞒
+@set BroochRevealed=false
+我下意识地用手掌按住胸针，将它牢牢遮住。
+萨仁: (不……现在还不能说。在弄清楚这枚胸针的来历之前，我不想节外生枝。)
+我悄悄将胸针往衣襟内侧别了别，确认从外面看不出端倪。
+萨仁: (等回去之后，我要好好查一查这种石头究竟是什么。)
+我深吸一口气，让自己的表情恢复如常。
+
+@goto .分支2汇合
+
+# 被动观察
+@set BroochRevealed=false
+萨仁: (万一只是错觉呢？先别冲动。)
+我按住胸口的胸针，让它贴紧衣料，不让任何人察觉它的存在。
+萨仁: (这热度……也许是我自己心跳得太快。回去再慢慢查。)
+我深吸一口气，强迫自己把注意力移开那块红宝石。
+
+@goto .分支2汇合
+
+# 分支2汇合
+
+;闪一下
+@char xizhonghe.yhappy tint:white
+xizhonghe: 发什么呆呢？是不是也被这宝石迷住了？
+@char xizhonghe tint:grey
+萨仁: 没有，只是觉得…这颗石头，有点熟悉而已。
+我微微一怔，收回心神，掩饰道
+@char zhaqi.ynormal tint:grey
+@char xizhonghe.yyihuo tint:white
+xizhonghe: 这红色，真像是血一样。这该不会就是传说中的贤者之石吧？
+希中和凑近看，眼中闪烁着兴奋
+@char zhaqi.ybeishang tint:white
+@char xizhonghe tint:grey
+zhaqi: 下一步你就该用它炼金，走向人生巅峰了？
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: 不愧是我的伙伴，连这点都能想到一起。
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: 欸...
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: 我可不想跟茶馆老头儿一样，搁那儿窝一辈子，真无聊。
+@hideAll
+@back CG/chaguan.Pixelate id:stage2 time:1
+@char laoban.dapenti tint:white
+@spawn ShakeCharacter params:laoban,,,,,,true,false
+laoban: 奇了怪了，又是谁在说我老头子坏话。
+@char laoban.laoban tint:white
+此时正在看账本的茶馆老头又打了一个喷嚏
+@hide laoban
+@back CG/mishi.Pixelate id:stage3 time:1
+@hide laoban
+@char yang.ypa tint:white
+yang: 我们...我们这样把它带走，不会有麻烦吗？
+@char yang tint:grey
+@char du.yangry tint:white
+du: 看你怕的，懂不懂什么叫成大事者不拘小节。
+笃多博双手抱胸，冷哼一声
+@hideChars
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey 
+xizhonghe: 我觉得这颗宝石嘛，应该归我们“崇正双杰”……不不，“崇正五杰”所有！
+@char xizhonghe tint:grey
+萨仁: 我……我就不加入什么“五杰”了。
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: 为啥呀？我们可是并肩作战的好伙伴耶！
+希中和挑挑眉，凑近了一步，装出一副委屈样
+@char xizhonghe tint:grey
+萨仁: 伙伴归伙伴，但“五杰”这种名号……听起来就怪怪的。
+@hideChars
+@char du.ynormal tint:white
+du: 哼，依本王看，“崇正四狗”就不错。反正谁能把宝石带出去，谁就是真本事。
+@unlock Tips/033
+笃多博在一旁翻了个白眼，目光在萨仁和那颗宝石之间来回瞄了几眼
+@hide du
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: 其实……在汉人的文化里，说一个人“是条狗”，那可不是什么好词。
+札奇斯钦低头看着宝石，若有所思地插了一句
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: 对对，“走狗”啊，“疯狗”啊，哪一个听着像话？
+@hideChars
+@char du.ynormal tint:white
+du: 可在我们蒙古人这儿，“狗”可不简单。你们听说过“成吉思汗的四犬”没？
+du: 者勒蔑、忽必来、哲别、速不台，都是他最猛的四员大将，个个忠勇无双。
+du: 我们蒙古人把最强悍的战士叫做“狗”，那是骄傲。
+@hide du
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: 那倒不如叫“四骏”。四骏说的是木华黎、博尔术、博尔忽、赤老温，也是成吉思汗麾下最出色的四位将领。
+zhaqi: “骏”这个字，无论在汉人还是蒙古人的文化里，都是夸人优秀的意思。这样谁也挑不出毛病。
+@unlock Tips/034
+@char xizhonghe tint:grey
+萨仁: 我不是狗，也不是什么“骏”。你们爱叫什么随你们，我就不凑这个热闹了。
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: 唉，你还挺倔。你是怕跟我们绑在一起丢脸吗？
+@char xizhonghe tint:grey
+萨仁: 你说呢？
+@char zhaqi.ynormal tint:white
+zhaqi: 那就“崇正四骏”吧。反正少一个人，刚好显得精英。
+@unlock Tips/035
+@hideChars
+@char du.yhappy tint:white
+du: 那我就是“四骏”之首了。
+@char du tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: 谁说的？你这名字都不崇正，顶多是“四骏”挂名候补。
+@char xizhonghe tint:grey
+@char du.ynormal tint:white
+du.yaojiao: 本王不跟你一般见识。
+@char xizhonghe.yhappy tint:white
+@char du tint:grey
+xizhonghe: 等我们搞清楚这个宝石的秘密，说不定还能流芳百世呢，说出去谁信这是学生干的？
+@char xizhonghe tint:grey
+@char du.yhappy tint:white
+du: 别说，这玩意儿看着还真不一般……也许真是个宝。
+@char du tint:grey
+萨仁: 可这地方看着像是故意藏起来的，要是私自拿走——是不是有点太……？
+@char du tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe.yhappy2: 哎呀，反正我们又不是要偷拿回家，研究研究就放回去。搞不好这玩意儿就是个废矿石。
+@hide du
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 我们得考虑清楚。如果被发现了，后果会很严重。
+@hideChars
+@char yang.ypa tint:white
+yang: 要是被校长知道了……我们会不会被赶出学校？
+@char yang tint:grey
+@char du.yangry tint:white
+du: 胆小鬼。只要你不说我不说，谁会知道？
+@hideChars
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: 就是嘛，别忘了你来这儿是为了什么。活着不就是要找点刺激？
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 好吧，既然大家都同意，那就先带走这颗石头。但搞清楚它的秘密之后，一定要再悄悄放回原处。
+zhaqi: 还有——这是我们四个人的秘密。
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: 我希中和的人生巅峰就在眼前了！
+@hideChars
+@char yang.ypa tint:white
+@char du tint:grey
+yang: 好吧……只要不被发现，我没意见。
+@char yang tint:grey
+@char du.yhappy tint:white
+du: 放心吧，本王的嘴可是比石板还严实。
+@hideChars
+@char xizhonghe.yhappy  tint:white
+@char zhaqi.yhappy tint:white
+@print "   "
+@hideChars
+@char du.yhappy tint:white
+@char yang.yhappy tint:white
+这四个人相视一笑，像是临时达成了某种少年之间的神圣盟约。随后他们悄悄地、小心翼翼地将那块泛着红光的石头包好，悄悄离开柴房。
+@hideChars
+只是在我们没有注意到的角落，就在那石板缝隙的一角，露出一角陈旧的纸条，上面用古老笔法写着：
+“一石应一世，赤血染杜鹃。千炎呈万载，赤峰泣念执。”
+@ach ACH_CH3_CLEAR
+@save
+感谢体验《蒙古之风：崇正学堂篇》试玩版（第 1–2 话完）。完整版现已在 Steam、App Store 与 Google Play 推出。
+@stop
+@stop
+
+
+
+

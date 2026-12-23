@@ -1,0 +1,127 @@
+{
+  "ACH_CH1_CLEAR": {
+    "hidden": false,
+    "title": "Рассказ начинается с восточного ветра",
+    "description": "Рассказ начинается с восточного ветра"
+  },
+  "ACH_CH3_CLEAR": {
+    "hidden": false,
+    "title": "Кое-что об училище",
+    "description": "Кое-что об училище"
+  },
+  "ACH_CH4_CLEAR": {
+    "hidden": false,
+    "title": "Си рвётся вперёд",
+    "description": "Си рвётся вперёд"
+  },
+  "ACH_CH5_CLEAR": {
+    "hidden": false,
+    "title": "Школьный праздник",
+    "description": "Школьный праздник"
+  },
+  "ACH_CH6_CLEAR": {
+    "hidden": false,
+    "title": "Стремительный ветер в седле",
+    "description": "Стремительный ветер в седле"
+  },
+  "ACH_EP1_CLEAR": {
+    "hidden": false,
+    "title": "Часть первая · Конец",
+    "description": "Пройти Ep1"
+  },
+  "ACH_TRUE_ENDING": {
+    "hidden": false,
+    "title": "Сокол вновь расправляет крылья",
+    "description": "Достичь истинной концовки в Ep1"
+  },
+  "ACH_NORMAL_ENDING": {
+    "hidden": false,
+    "title": "Ветер степи",
+    "description": "Достичь обычной концовки в Ep1"
+  },
+  "ACH_BAD_DIMSUM": {
+    "hidden": true,
+    "title": "Сегодня закрыто",
+    "description": "Мощный взрыв в киоске с закусками"
+  },
+  "ACH_BROOCH_FOUND": {
+    "hidden": true,
+    "title": "Сараа",
+    "description": "Впервые внимательно рассмотреть брошь"
+  },
+  "ACH_BROOCH_GEM": {
+    "hidden": true,
+    "title": "Кровь, ставшая сокровищем",
+    "description": "Обнаружить связь между брошью и рубином"
+  },
+  "ACH_BROOCH_LANTERN": {
+    "hidden": true,
+    "title": "Даже в лютый мороз нельзя сдаваться",
+    "description": "Брошь отреагировала на старый фонарь"
+  },
+  "ACH_BROOCH_ALL": {
+    "hidden": true,
+    "title": "Тайна происхождения",
+    "description": "Активировать все события, связанные с брошью"
+  },
+  "ACH_ROUTE_XIZHONGHE": {
+    "hidden": false,
+    "title": "Братская верность",
+    "description": "В «Си рвётся вперёд» решить следовать за Си Чжунхэ"
+  },
+  "ACH_ROUTE_LIBRARY": {
+    "hidden": false,
+    "title": "Поиск в одиночку",
+    "description": "В «Си рвётся вперёд» решить отправиться в библиотеку для расследования"
+  },
+  "ACH_ROUTE_DUODUOBO": {
+    "hidden": false,
+    "title": "Уговорить Ду Дуобо",
+    "description": "В «Си рвётся вперёд» выбрать остаться, чтобы уговорить"
+  },
+  "ACH_SAVE_STAGE": {
+    "hidden": false,
+    "title": "Герой, спасший сцену",
+    "description": "Броситься спасать сцену на школьном празднике"
+  },
+  "ACH_RIDDLE_MASTER": {
+    "hidden": false,
+    "title": "Мастер загадок на фонарях",
+    "description": "Правильно отгадать все загадки на фонарях"
+  },
+  "ACH_JAPANESE_ACE": {
+    "hidden": false,
+    "title": "Хороший японский",
+    "description": "Правильно провести показательный диалог на японском языке"
+  },
+  "ACH_RACE_SECOND": {
+    "hidden": false,
+    "title": "Цзифэн — второй",
+    "description": "Занять второе место на скачках"
+  },
+  "ACH_POISON_STOP": {
+    "hidden": false,
+    "title": "Рука справедливости",
+    "description": "Предотвратить отравление"
+  },
+  "ACH_CG_HALF": {
+    "hidden": false,
+    "title": "Первые намёки",
+    "description": "Собрать 50% CG"
+  },
+  "ACH_CG_ALL": {
+    "hidden": false,
+    "title": "Картина степи",
+    "description": "Собрать все CG"
+  },
+  "ACH_POEM_FOUND": {
+    "hidden": true,
+    "title": "Феникс в безвыходном бою среди облаков",
+    "description": "Найти старинное стихотворение в тайной комнате"
+  },
+  "ACH_BULLET_FOUND": {
+    "hidden": true,
+    "title": "Оружейный завод Намбу",
+    "description": "Найти пулю и записку"
+  }
+}

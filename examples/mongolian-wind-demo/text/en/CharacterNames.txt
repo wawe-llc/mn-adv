@@ -1,0 +1,18 @@
+biligema: Biligema
+changkea: Regular A
+changkeb: Regular B
+changkec: Regular C
+du: Duduobo
+fujin: Fujin
+gongwang: Prince Gungsangnorbu
+heyuan: Kawahara Misako
+laoban: Teahouse Owner
+tana: Naren
+xiaozhang: Heshig Baatar
+xiba: Xilisagara
+xinke: New Guest A
+xizhonghe: Xi Zhonghe
+yang: Yang Dexin
+yujieqing: Yu Jieqing
+zhaba: Lobsang Choyjur
+zhaqi: Jagchid Sechin

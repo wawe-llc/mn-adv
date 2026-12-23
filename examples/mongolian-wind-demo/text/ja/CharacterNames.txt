@@ -1,0 +1,20 @@
+biligema: ビリグマー
+changkea: 常連客A
+changkeb: 常連客B
+changkec: 常連客C
+du: 篤多博（ドゥドゥオボ）
+fujin: 福晋（フジン）
+gongwang: ゴンサンノルブ王
+guanggao: 案内
+heyuan: 河原操子（かわはら　みさこ）
+jiazhang: 保護者
+laoban: 茶館の主人
+tana: ナラ
+xiaozhang: 校長
+xiba: シリサハラ
+xinke: 初めての客A
+xizhonghe: 希中和（シジョンホ）
+yang: 楊徳新（ヤンドゥシン）
+yujieqing: 于潔清（ユジエチン）
+zhaba: ロブサンチョジュル
+zhaqi: ジャクチドスチン

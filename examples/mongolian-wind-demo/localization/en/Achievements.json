@@ -1,0 +1,127 @@
+{
+  "ACH_CH1_CLEAR": {
+    "hidden": false,
+    "title": "A Tale Begins with the East Wind",
+    "description": "A Tale Begins with the East Wind"
+  },
+  "ACH_CH3_CLEAR": {
+    "hidden": false,
+    "title": "A Few Tales from School",
+    "description": "A Few Tales from School"
+  },
+  "ACH_CH4_CLEAR": {
+    "hidden": false,
+    "title": "Xi Rushes Headlong",
+    "description": "Xi Rushes Headlong"
+  },
+  "ACH_CH5_CLEAR": {
+    "hidden": false,
+    "title": "The School Fair",
+    "description": "The School Fair"
+  },
+  "ACH_CH6_CLEAR": {
+    "hidden": false,
+    "title": "A Swift Wind on Horseback",
+    "description": "A Swift Wind on Horseback"
+  },
+  "ACH_EP1_CLEAR": {
+    "hidden": false,
+    "title": "Episode 1: End",
+    "description": "Complete Ep1"
+  },
+  "ACH_TRUE_ENDING": {
+    "hidden": false,
+    "title": "The Falcon Spreads Its Wings Again",
+    "description": "Reach the Ep1 true ending"
+  },
+  "ACH_NORMAL_ENDING": {
+    "hidden": false,
+    "title": "Wind on the Grassland",
+    "description": "Reach the Ep1 normal ending"
+  },
+  "ACH_BAD_DIMSUM": {
+    "hidden": true,
+    "title": "Closed Today",
+    "description": "The snack stall blows up"
+  },
+  "ACH_BROOCH_FOUND": {
+    "hidden": true,
+    "title": "Saren",
+    "description": "Examine the brooch carefully for the first time"
+  },
+  "ACH_BROOCH_GEM": {
+    "hidden": true,
+    "title": "Blood Becomes a Precious Gem",
+    "description": "Discover the link between the brooch and the ruby"
+  },
+  "ACH_BROOCH_LANTERN": {
+    "hidden": true,
+    "title": "Even in Severe Cold, Do Not Abandon",
+    "description": "The brooch reacted to the old lantern"
+  },
+  "ACH_BROOCH_ALL": {
+    "hidden": true,
+    "title": "The Mystery of Origins",
+    "description": "Trigger all brooch-related events"
+  },
+  "ACH_ROUTE_XIZHONGHE": {
+    "hidden": false,
+    "title": "Brotherly Loyalty",
+    "description": "Choose to follow Xi Zhonghe in \"Xi Rushes Headlong\""
+  },
+  "ACH_ROUTE_LIBRARY": {
+    "hidden": false,
+    "title": "Seeking Answers Alone",
+    "description": "Choose to investigate at the library in \"Xi Rushes Headlong\""
+  },
+  "ACH_ROUTE_DUODUOBO": {
+    "hidden": false,
+    "title": "Persuading Duduobo",
+    "description": "Choose to stay and persuade in \"Xi Rushes Headlong\""
+  },
+  "ACH_SAVE_STAGE": {
+    "hidden": false,
+    "title": "Hero Who Saves the Show",
+    "description": "Rush to save the stage at the School Fair"
+  },
+  "ACH_RIDDLE_MASTER": {
+    "hidden": false,
+    "title": "Lantern Riddle Master",
+    "description": "Answer all lantern riddles correctly"
+  },
+  "ACH_JAPANESE_ACE": {
+    "hidden": false,
+    "title": "Japanese Ace",
+    "description": "Complete the Japanese conversation demo correctly"
+  },
+  "ACH_RACE_SECOND": {
+    "hidden": false,
+    "title": "Jifeng Takes Silver",
+    "description": "Finish second in the horse race"
+  },
+  "ACH_POISON_STOP": {
+    "hidden": false,
+    "title": "Hand of Justice",
+    "description": "Prevent poisoning"
+  },
+  "ACH_CG_HALF": {
+    "hidden": false,
+    "title": "First Signs",
+    "description": "Collect 50% CG"
+  },
+  "ACH_CG_ALL": {
+    "hidden": false,
+    "title": "Grassland Panorama",
+    "description": "Collect all CG"
+  },
+  "ACH_POEM_FOUND": {
+    "hidden": true,
+    "title": "A Phoenix Fights a Desperate Battle in the Clouds",
+    "description": "Discover the ancient poem in the secret chamber"
+  },
+  "ACH_BULLET_FOUND": {
+    "hidden": true,
+    "title": "Nambu Arsenal",
+    "description": "Find the bullet and the note"
+  }
+}

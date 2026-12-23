@@ -1,0 +1,15 @@
+; Minimal mn-adv script example
+# start
+guide: Welcome to mn-adv!
+guide: Edit examples/minimal/scripts/ to build your own visual novel.
+@choice "Continue" goto:.end
+@choice "Say hello in Mongolian" goto:.mn
+@stop
+
+# mn
+guide: ᠰᠠᠢᠨ ᠪᠠᠢᠨ᠎ᠠ ᠤᠤ᠃
+@goto .end
+
+# end
+guide: Have fun creating!
+@stop

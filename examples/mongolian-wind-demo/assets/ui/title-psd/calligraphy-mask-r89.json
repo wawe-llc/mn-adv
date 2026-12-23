@@ -1,0 +1,35 @@
+{
+  "box": [
+    1735,
+    115,
+    1865,
+    1065
+  ],
+  "size": [
+    130,
+    950
+  ],
+  "format": "row-major u8 alpha",
+  "background_sha256": "bc90c67aa1361ff4808bda181f1ac73c98ed67219145f8a716018e127092e407",
+  "seeds": [
+    [
+      1846,
+      196
+    ],
+    [
+      1755,
+      337
+    ],
+    [
+      1792,
+      580
+    ],
+    [
+      1833,
+      706
+    ]
+  ],
+  "components": 4,
+  "ink_pixels": 16318,
+  "sha256": "43a31e8d7ced57b3aefda2d496e14c5e8780175f3c1fb7a3e424884a07f9722a"
+}

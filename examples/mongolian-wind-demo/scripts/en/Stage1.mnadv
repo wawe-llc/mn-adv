@@ -1,0 +1,1010 @@
+@hideAll
+
+; ============ Phase D 变量初始化 ============
+; 首次游玩时初始化所有全局 flag。详见 docs/flag_schema.md、docs/ending_matrix.md
+; 身世线
+@set SarenOrigin=""
+@set BroochRevealed=false
+@set BroochInspected=0
+@set BroochLastContext=""
+@set BroochKnowledge=0
+@set BroochRespondedToLantern=false
+; 选择/路线
+@set SarenRole=""
+@set StageImprov=""
+; 学识/技能
+@set JapaneseCorrect=false
+@set Riddle1Solved=false
+@set Riddle2Solved=false
+@set RiddleCount=0
+; 跟踪/人际
+@set StalkingStyle=""
+@set StalkingDistance=""
+@set LiShouxinHonest=true
+@set JapanTrust=""
+@set SawPoisoning=false
+@set StoppedPoison=false
+@set ConflictStance=""
+@set TruthSeeker=false
+; 章节真结局 flag（持久化，用于 GRAND TRUE END 判定）
+@set Ep1_TrueEndingAchieved=false
+@set Ep2_TrueEndingAchieved=false
+@set Ep3_TrueEndingAchieved=false
+@set Ep4_TrueEndingAchieved=false
+; ============ 初始化完毕 ============
+
+; 占位符：第一话章节封面"话起东风" - 见 CG需求_全篇汇总.md
+Chapter 1: A Tale Begins with the East Wind
+@back CG/caoyuan id:stage1
+@bgm 草原之心变奏 fade:1.5
+@lockAllTips
+@unlock Tips/050
+@unlock CG/caoyuan
+As the first light breaks, the camera slowly rises, and the grassland gradually awakens from the shadows of night. At first glance, this vast green sea resembles a rough, uncut emerald set at the meeting of sky and earth.
+
+Sunlight spills through the fresh air onto this emerald-green canvas, like a wondrous force giving life to the earth. The whole world is stirring with new life for the day ahead.
+
+
+@back CG/shan id:stage1
+@unlock CG/shan
+The distant mountains, like sleeping giants, slowly take shape in the morning light.
+@camera offset:2,-3 rotation:0 zoom:0.5 time:1.5
+
+
+; @LoadMiniGame SceneName:PuzzleGame
+The mountains, covered in azaleas and holly trees, stand silent in the distance, ancient guardians of this land. Their peaks reach the sky, draped in the rosy glow of dawn as though wearing layer upon layer of red silk ribbons.
+
+@camera offset:0,0 rotation:0 zoom:0 time:1
+
+The wind on the grassland carries a coolness and a subtle fragrance—the scent of grass and the breath of soil—as it gently brushes every inch of the land.
+@camera offset:0,0 rotation:0 zoom:0 time:2
+
+@back CG/horse id:stage1
+
+The sky is vast and deep, so blue it seems almost transparent, with a few languid white clouds drifting by. Flocks of sheep and herds of horses are running freely in the morning light, the dust raised by the horses' hooves floating amid light and shadow, like a pastoral song not yet played.
+
+;想做个CG（特写）【塔纳的目光】（镜头转向草原上的一抹身影——）
+@unlock Tips/021
+@back CG/steppe_mother id:stage1 clear:true time:0.35 hold:1.2 zoom:0
+A little girl named Naren stands in the breeze, her clear eyes reflecting the birds in the distant sky.
+
+; #PuzzleEscape
+;（特写）【塔纳的目光】（镜头转向草原上的一抹身影——）
+tana: Why do the birds in the sky fly together?
+
+@unlock Tips/019
+@back CG/horse id:stage1 clear:true time:0.35
+@char biligema.smile
+biligema: Naren, they feel the wind guiding them and follow the call in their hearts. It's just like us: we can understand each other's words, and we can hear the voices of heaven and earth.
+
+@char tana.ynormal tint:white
+@char biligema.smile tint:grey
+tana.yyihuo: Heaven and earth… What are heaven and earth?
+@char tana.yyihuo tint:grey
+@char biligema.smile tint:white
+The morning light gleams in Biligema's eyes, as though she is about to tell an ancient secret.
+@unlock Tips/009
+biligema: Long ago, heaven and earth were formless chaos, like colorful clouds in a thick fog, indistinguishable from each other. Then what was clear and light rose to form the sky, while what was heavy sank to form the earth. And so <tip="009">Eternal Heaven</tip> was born.
+@char tana.yyihuo tint:white
+@char biligema.smile tint:grey
+tana: Where is Eternal Heaven?
+@char tana tint:grey
+@char biligema.smile tint:white
+biligema: Eternal Heaven is a place of light and holiness. Higher than even the tallest mountain in this land, ninety-nine deities live there. They are the creators and guardians of our world, keeping this land in balance and ensuring that life continues.
+@char tana.yyihuo tint:white
+@char biligema.smile tint:grey
+tana.yyihuo: Over by the moon?
+@char tana.yyihuo tint:grey
+@char biligema.smile tint:white
+biligema.smile: Even higher.
+@char tana.yyihuo tint:white
+@char biligema.smile tint:grey
+tana.yyihuo: Where is that? Higher than the moon?
+@char tana.yyihuo tint:grey
+@char biligema.smile tint:white
+biligema.smile: Much higher than the moon!
+@char tana.yhappy tint:white
+@char biligema.smile tint:grey
+tana.yhappy: If it's higher than the moon… then it really is very high.
+@char tana.yhappy tint:grey
+@char biligema.normal tint:white
+biligema: Yes…
+@char tana.yhappy tint:white
+@char biligema.normal tint:grey
+tana.ynormal: Were we created by the gods too?
+@char tana tint:grey
+@char biligema.normal tint:white
+biligema: In the beginning, our world was nothing but a patch of floating duckweed, barren and adrift. The gods scattered fertile soil, planted grass and trees, and then created humans in their own image.
+
+@char tana.yyihuo tint:white
+@char biligema.normal tint:grey
+tana: Then can we be as free as those birds? 
+@char tana tint:grey
+@char biligema.normal tint:white
+biligema.smile: Though we cannot fly, we are children of the gods, and each of us has a free heart.
+; 有点不适很匹配
+@char tana.ynormal tint:white
+@char biligema.normal tint:grey
+tana.ynormal: ...
+tana.yyihuo: A free heart?
+@char tana tint:grey
+@char biligema.smile tint:white
+biligema: Yes. Though the world today is sometimes full of challenges and hardships, remember, Naren: follow your heart like the birds, and you too can find a sky of your own.
+@hideChars
+@char tana.ynormal tint:white
+
+Sunlight spills down, soft and warm. Her eyes filled with curiosity about the unknown, Naren watches the flocks of birds dancing in the sky.
+@char tana.ynormal tint:white
+tana.yyihuo: But how do the birds know it's you calling them, Eji?
+@hide tana
+@char biligema.normal pos:50,0 tint:white
+Biligema smiles gently, casually picks up a blade of grass, crushes it between her fingertips, then puts it in her mouth and swallows it. She crosses her hands and softly blows a long, far-reaching whistle.
+@camera offset:0,0 rotation:0 zoom:0.1 time:1
+@spawn ShakeBackground params:stage1,5
+; @bgm 神话史诗 fade:1.5
+@back CG/huanniao id:stage1
+@sfx 雷声远 volume:0.7
+@sfx 鸟群振翅 volume:0.6 delay:1.5
+@hideChars
+; 占位符：万鸟从天际涌来壮观景 - 见 CG需求_全篇汇总.md
+A moment later, lightning suddenly flashes across the western sky. As thunder rolls, thousands upon thousands of birds come rushing from the distant horizon.
+@camera offset:0,0 rotation:0 zoom:0 time:1
+@char tana.yyihuo tint:white
+tana.yhappy: …Wow!
+Naren cries out, whether in admiration of Biligema's bird-calling or in astonishment at seeing such a scene for the first time in her life.
+@char tana.yhappy tint:grey
+@print "Naren, this is because there is an ancient pact between us and the gods." author:biligema
+@print "I feel their presence with my heart, and they can sense my voice too. This is not just sound, but communication between souls." author:biligema
+@char tana.yhappy tint:white
+tana.ynormal: A pact… Is it to bring them from the west into the colorful clouds in the east?
+@char tana.ynormal tint:grey
+@print "Naren, look." author:biligema
+As she speaks, Biligema points toward the dark clouds in the west.
+@print "The dark clouds in the west are like hardships and challenges, while the colorful clouds in the east represent hope and new beginnings." author:biligema
+@print "We guide the birds east, just as we welcome each new beginning in life, no matter how difficult the road ahead may be." author:biligema
+@char tana.ynormal tint:white
+tana.yhappy: Oh, I know! Is this what you told me, Eji—that even when things are hard, we should keep moving toward hope?
+Naren proudly repeats what Biligema once told her, planting her little hands on her hips like a grown-up.
+@char tana tint:grey
+@print "Exactly. Just as birds can fly through a storm and still find clear skies, we too must bravely seek the light on our journey through life." author:biligema
+@char tana.ynormal tint:white
+tana: Then I want to learn the language of the gods and talk to the birds too, just like you, Eji.
+@char tana tint:grey
+@print "Of course you can. It takes time and patience, as well as a deep love of and respect for nature." author:biligema
+@print "Starting today, I will teach you how to listen to the wind and understand the songs of the birds." author:biligema
+@hideChars
+@back CG/lang id:stage1
+The colorful clouds gradually rising in the east form a spectacular contrast with the dark clouds gradually dispersing in the west. Flocks numbering thousands upon thousands of birds break free of the dense western clouds and fly toward the rosy dawn on the horizon, forming a vivid tableau of nature.
+Biligema and little Naren stand at the boundary between these two worlds. Birds fly all around them, and even a running pack of wolves comes to a halt at the foot of a nearby hill. The wolves show no fear at all; instead, as though they and the mother and daughter have been friends for years, they gaze up together at the magnificent sight in the sky.
+@back CG/dongqingniao id:stage1
+@sfx 单鸟翅膀 volume:0.5
+@unlock Tips/012
+Like silk slowly unfurling, a falcon breaks through a bank of heavy gray clouds, beats its wings, and flies high.
+Sunlight gilds its brown feathers with a layer of warm gold, like the light of hope on the horizon. It passes fearlessly through the dark clouds and soars high in the sky, seeming to fly across endless time and space.
+;@spawn SunShafts params:1,10
+@back CG/xuetang_huanghun id:stage1
+@unlock Tips/001
+The falcon finally lands gently on a holly tree—the tree stands right beside a sign bearing the words "Chongzheng Academy".
+Sunlight spills through gaps in the clouds like countless fingers of light, illuminating the falcon's brown feathers. It rests in the treetop like a messenger bearing the light of hope. Ice crystals that have yet to melt sway gently in the wind, forming a picture with the falcon's brown feathers.
+
+@bgm 草原之心变奏 fade:1.5
+@back CG/caoyuan id:stage1
+@char biligema.normal tint:white
+@char tana.ynormal tint:grey
+biligema: Look, even the smallest creatures can find their way through hardship and seek the light. Every flight is a new beginning, and every challenge is a chance to grow.
+@char biligema.normal tint:grey
+@char tana.ynormal tint:white
+tana.ynormal: Do I have to go over to those rosy clouds in the east too?
+@char biligema.normal tint:white
+@char tana.ynormal tint:grey
+biligema: Uh… not over there…
+@char biligema.normal tint:grey
+@char tana.ynormal tint:white
+tana.yhappy: I know! They're rosy clouds that belong only to me.
+@char biligema.normal tint:white
+@char tana.ynormal tint:grey
+biligema: Yes, Naren… Listen to the wind, and seek the rosy clouds that belong to you…
+@char tana.ynormal tint:white
+@char biligema.normal tint:white
+tana: Follow the sound of the wind……
+In the distance, the morning light begins to rise. Everything is only just beginning.
+
+
+
+
+
+@hideChars
+@back CG/lang id:stage1
+The rosy clouds in the east gradually spread, lighting up the entire grassland, while the flock of birds, wild cats and dogs, wolf packs, and the mother and daughter form part of this natural harmony.
+@hideAll
+@hidePrinter 
+@despawn SunShafts params:1,10
+@back CG/stage2 id:stage2
+; 年代感画面
+On this mist-shrouded, emerald-like land, untold stories are silently unfolding, scene by scene. The figure that cuts across the sky is like a sharp sword… no, the brush of fate, poised to paint a new chapter in rich, bold strokes.
+This traveler of the skies seems to have been chosen as the herald of this transformation, quietly leading the people of this land toward a new world that is about to be revealed.
+@stopBgm 草原之心变奏 fade:1.5
+@bgm 草原之心 fade:1.5
+@back CG/chaguan id:stage2
+Outside a teahouse in a narrow alley, new patrons and regulars gather together. Even the owner joins them out of curiosity. Each wears a different expression, and their conversation reveals that they are discussing the newly opened school.
+
+
+@char laoban.laoban
+@unlock Tips/005
+@unlock Tips/022
+laoban: The Prince sold off all the fine things in his home just to open this school.
+@char changkea.changkea tint:white
+@char laoban.laoban tint:grey
+changkea: Yes, yes. I even heard from the old woman who's always counting prayer beads at the village entrance that he disbanded the whole theater troupe his father left him. Everyone says the Prince has gone mad.
+@char changkea.changkea tint:#ffbbccaa
+@char laoban.laoban tint:white
+laoban: What did you say?!
+@char changkea.changkea tint:white
+@char laoban.laoban tint:grey
+changkea: You'd better believe it. That old woman may seem awfully odd, but around here, she knows exactly how many babies even a fly has had.
+@hide changkea
+@char changkeb
+@char laoban.laoban tint:grey
+changkeb: Well… this time, a foreigner came to the prince’s residence, and just a few days later, the Prince asked us to send our girls there to study.
+@hide changkeb
+@char changkec
+changkec: I hear the Prince wants to find a hundred girls and send them all to Japan.
+@hide laoban
+@char changkec tint:#ffbbccaa
+@char xinke.xinke
+xinke: What would he send them to Japan for? I heard they're to be used as ingredients for soap.
+@hide changkec
+@char xinke.xinke tint:#ffbbccaa
+@char changkea
+changkea: No, no. I heard they're going to gouge out their eyeballs and use them in photographs!
+@hide changkea
+@char changkeb
+changkeb: I also heard that foreigner brought some amazing machine, something called a camera. It can turn people into shadows in photographs, and they'll never grow old.
+@hide changkeb
+@char changkea
+changkea: Yes, yes, that thing you mentioned… uh… a cam… a soul-snatching camera!
+@hideChars
+@char laoban tint:white
+laoban: Ah, times have changed. We used to send children to temples, but now the Prince wants us to go to some foreigner's school. Hmph.
+@char laoban tint:grey
+@char changkec tint:white
+changkec: Let's not get worked up just yet. I hear the school doesn't just have foreigners. They've invited our local scholars to teach there too.
+@hide changkec
+@char xinke tint:white
+xinke: Having scholars teach is a good thing, but who knows what those foreigners are really plotting? Hmph. The Prince is gambling with the future of the whole banner.
+@hide xinke
+@char changkec tint:white
+changkec: Still, I hear the school teaches more than reading and writing. There's arithmetic and other new learning too. Maybe this could give our children a chance to make something of themselves one day.
+@char changkec tint:#ffbbccaa
+@char laoban tint:white
+laoban: New learning, new learning. Young people these days think reading a couple more books means they can turn their backs on their ancestors. I'm afraid the weather's about to change.
+@hideChars
+; 下面表情得重新调
+@back CG/wangfu id:stage2
+In a warm, elegant study in the prince’s residence in Kharachin, Prince Gungsangnorbu and his wife sit by the window. Outside, the leaves sway gently in the early spring breeze, rustling softly.
+@char gongwang.happy
+gongwang: Have you heard? People in every street and alley are discussing all sorts of strange rumors about our residence. They say I’m going to send the children to Japan to be made into soap.
+@char gongwang tint:grey
+@unlock Tips/023
+@char fujin.happy tint:white
+fujin: Haha, I’ve heard them too. I remember coming back to the residence a couple of days ago and overhearing a group of servants saying that the foreign teachers we’ve hired would use a magical machine to turn the children into shadows in photographs, never to grow old or die.
+fujin: Ah, unfortunately, they spotted me before I could hear the rest, and they all scattered in a flash.
+@char gongwang.normal tint:white
+@char fujin tint:grey
+gongwang: Oh, that’s not a bad idea. At least we wouldn’t have to worry about growing old ourselves. But honestly, people’s fear and confusion about unfamiliar new things aren’t so hard to understand.
+@char gongwang tint:grey
+@char fujin.normal tint:white
+fujin: Indeed, people are always afraid to take that first step into the unknown, but embracing new forms of education is also an essential foundation for our people to flourish and prosper. Still, these rumors are quite amusing, aren’t they?
+@char gongwang.happy tint:white
+@char fujin tint:grey
+gongwang: Mm, if our education plans could have people talking as eagerly as these rumors do, blooming like azaleas across all the grasslands and hills, our academy would surely be known throughout the world.
+gongwang: I think we should collect these rumors. How about calling it “Rumors from the Prince’s Residence”? Who knows, it might even become part of our cultural heritage someday.
+@char gongwang tint:grey
+@char fujin.happy tint:white
+fujin: Just what I’d expect from our lord, the flawless treasure (Gungsangnorbu). You’ve even thought up “Rumors from the Prince’s Residence”! Now our academy will have to offer a course in “Identifying Rumors” alongside mathematics and science.
+@char gongwang.happy tint:white
+@char fujin tint:grey
+gongwang.happy: Still, sometimes I think that if these books could walk, they would surely run away to the children’s bedsides and jump straight into their heads.
+@char gongwang tint:grey
+@char fujin.happy tint:white
+fujin: Oh? Then the local scholars we’ve hired would be out of work! Though it would save us a fair bit on their wages.
+fujin: But honestly, if books really could walk, I’d hope they would first teach your subordinates’ children not to turn their pages into paper airplanes.
+@char gongwang.happy tint:white
+@char fujin tint:grey
+gongwang: In that case, our Chongzheng Academy could claim to be a world first.
+gongwang: But don’t you think these books ought to walk into the heads of us old folks instead? Heaven knows I sometimes can’t remember where I put my glasses.
+@char gongwang tint:grey
+@char fujin.happy tint:white
+fujin: My prince, your glasses are on your head most of the time.
+fujin: Perhaps we should devise a course specifically teaching people how to remember that their glasses are on their heads.
+@char gongwang.angry tint:white
+@char fujin tint:grey
+gongwang: Mm, that would be a revolutionary course.
+gongwang: But seriously, with you by my side, at least I know our residence is moving in the right direction.
+gongwang: I’ll still be counting on you to give the academy plenty of your care and attention.
+@back CG/palace_promise id:stage2 clear:true time:0.35 hold:1.4 zoom:0 portraits:false
+@char fujin.normal tint:white
+fujin: I came into this residence with you. Every step it has taken bears the mark of our shared footsteps.
+fujin: I just hope our efforts will help the children of this land not only live better lives, but also be able to choose their own futures.
+@char gongwang.normal tint:white
+@char fujin tint:grey
+gongwang: Exactly. The children of these grasslands, whether rich or poor, highborn or lowborn, should choose their own paths in life. I just hope the paths they choose hold more books to keep them company, and less dust and weariness…
+; 上面表情得重新调
+@char gongwang.normal tint:white
+@char fujin.normal tint:white
+Under the long shadow of the Kangxi Emperor, the land of Inner Mongolia is steeped in profound faith, and people's lives seem wrapped in eternal tranquility. Yet beneath this seemingly peaceful land lie silent anxieties and an attachment to the old world.
+@hideChars
+@back CG/chaguan id:stage2
+In this small teahouse filled with the smell of smoke, the conversation between several guests and the owner gently, almost silently, reveals deeply buried unease and confusion.
+Though they harbor doubts and unease about the new academy, within those doubts there also seems to be a faint hope of touching a little of the unknown future.
+Like that falcon breaking free of the dark clouds, its wings shining with the light of hope, gliding gently over this land that has long lain asleep, stirring one gentle ripple after another.
+@hideAll
+@back CG/stage2 id:stage2
+Years later
+;春加个背景
+; 下面得加内容
+
+; 上面得加内容
+; 加个整体的黑色背景，不然会看到unity的画面
+@hideAll
+@back CG/chongzhengxuetang id:stage1
+Morning sunlight spills lazily down before the stately gates of Chongzheng Academy.
+@char zhaqi tint:black
+Before the stately gates of Chongzheng Academy, Jagchid Sechin stands on the threshold, his bright little eyes surveying the academy with curiosity.
+@unlock Tips/003
+@char zhaqi.ynormal tint:white
+Though he is only eight, his eyes reveal a resolve and curiosity unlike those of other children his age.
+He wears clean, tidy clothes and clutches a few books tightly in his hands, as if afraid they might suddenly fly away.
+@char zhaba.normal
+The man standing beside him is probably his father. Dressed in a suit, he watches the boy from behind, his eyes full of pride and expectation.
+@hideChars
+@unlock Tips/002
+萨仁: (My name is Saren. It means “moon.” A priest adopted me when I was little. I don't remember my parents or anything from before I came to the church.)
+萨仁: (The priest says fate left me on the streets, and he brought me back to that quiet little church.)
+萨仁: (It became my home.)
+@camera offset:0,0 rotation:0 zoom:0.5 time:1.5
+萨仁: (Now I've come to this academy—Chongzheng Academy.)
+萨仁: (I've heard that the brightest children in all of Mongolia gather here. But I haven't come to prove anything. I just want to know: that “beginning” of mine—where does it really begin?)
+萨仁: (Is this the school I'll soon be attending? Maybe I can find the answers I'm looking for here.)
+Just as I'm about to step through the gates, suddenly—
+@spawn ShakeCamera params:1,1,0.1,,,true,false
+“Splat!”
+@back CG/gate_first_meeting id:stage1 clear:true time:0.35 hold:1.2 zoom:0
+A wet lump comes hurtling straight at me and hits me squarely on the forehead. It feels cool, with a little of the dampness of earth.
+Caught off guard, Saren freezes in place. Only after a long moment does she reach up to feel it—a pellet molded from wet mud!
+@unlock Tips/004
+@hideChars
+男孩: Hahaha! Bull's-eye! I told you my aim was good!
+I look toward the voice and see a boy about his age peeking out from behind the gate
+@back CG/chongzhengxuetang id:stage1 clear:true time:0.35
+@char xizhonghe.yhappy tint:white
+His mischievous eyes gleam with satisfaction. He wears a slightly oversized robe, with mud still clinging to his cuffs, and looks as though he has just returned from making mischief somewhere.
+男孩: Hey, who are you? You stood at the gate forever without moving. I thought you were a wooden post, so I checked to see if you were alive.
+@char xizhonghe.yhappy tint:grey
+萨仁: Then are you sure I'm not a wooden post that wants to punch you now?
+@char xizhonghe.yhappy2 tint:white
+男孩: Oh, you've got a temper. What's your name?
+@char xizhonghe.yhappy2 tint:grey
+萨仁: Saren
+@char xizhonghe.yhappy2 tint:white
+男孩: Sa—ren. All right, I remember you now.
+@char xizhonghe.yhappy2 tint:grey
+萨仁: And you are?
+@char xizhonghe.yhappy2 tint:white
+男孩: Me? Ahem. Xi Zhonghe, at your service.
+@char xizhonghe.yhappy2 tint:grey
+萨仁: …
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: You're not angry, are you? Aw, don't mind it. I was just… uh, welcoming you to school.
+@char xizhonghe.yhappy2 tint:grey
+萨仁: With mud?
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: Hmm… don't put it like that…
+@char xiba.angry tint:white look:right
+@char xizhonghe.yhappy2 tint:grey 
+中年男子: Making trouble again! How many times have I told you not to bully other people!
+@char xiba.angry tint:grey
+@char xizhonghe.yhaipa tint:white 
+xizhonghe: That's not bullying…
+@char xiba.happy tint:white  look:right
+@char xizhonghe tint:grey
+中年男子: Sorry, little girl. This boy is far too naughty.
+@char xiba tint:grey look:right
+@char xizhonghe tint:grey
+萨仁: It's all right…
+@hideChars
+@char zhaba.normal tint:white
+
+@unlock Tips/029
+另一位中年男子: Well, look who it is! What a coincidence. I never expected to run into Second Master Xilisagara here.
+@char zhaba tint:grey
+@char xiba.normal tint:white look:right
+@unlock Tips/028
+xiba: Why, if it isn't Lobsang Choyjur. I see you've brought little Jagchid Sechin to look around Chongzheng Academy too.
+@hideChars
+@char zhaqi.ynormal tint:white
+萨仁: So his name is Jagchid Sechin.
+@hide zhaqi
+@char zhaba.normal tint:white
+@char xiba tint:grey look:right
+zhaba: Yes, I hope my boy can learn something useful here. At least when he's grown, I'll be able to leave the family's affairs in his hands without worrying.
+@char zhaba tint:grey
+@char xiba.normal tint:white
+xiba: Like father, like son. Your son is bound to grow into a capable man, Second Master. I just hope my Xi Zhonghe won't spend every day thinking of nothing but ways to cause trouble.
+@hide zhaba
+@char xizhonghe.yyihuo tint:white
+@char xiba tint:grey
+xizhonghe: Dad, did you call me?
+@char xizhonghe tint:grey
+@char xiba.normal tint:white
+xiba: No. Go and play.
+@hide xizhonghe
+@char zhaba.happy tint:white
+@char xiba tint:grey look:right
+zhaba: Heh, children will always make a bit of mischief.
+zhaba: But anyway, have you heard about Prince Gung's latest idea?
+zhaba: He wants to introduce some foreign teaching methods. Says they'll let the children learn things we never learned.
+@char zhaba tint:grey
+@char xiba.yihuo tint:white look:right
+xiba: Oh? Foreign teaching methods? Doesn't that mean our boys will all have to learn those difficult foreign languages?
+@char zhaba.normal tint:white
+@char xiba tint:grey look:right
+zhaba: Yes, foreign teaching methods. I hear they'll also be learning some new mathematical methods, much more complicated than the arithmetic we learned in our day.
+Lobsang Choyjur nods, a hint of humor in his voice.
+@char zhaba tint:grey
+@char xiba.normal tint:white look:right
+xiba: Prince Gung certainly has a nimble mind. Bringing in all this new learning—he means to put our banner's children a step ahead too.
+xiba.happy: Still, this mathematics sounds like a real headache.
+Xilisagara chuckles softly, a thoughtful glint in his eyes.
+@char zhaba.happy tint:white
+@char xiba tint:grey look:right
+zhaba: I'd like them to learn more of it. At least they'd be able to keep their everyday accounts straight, instead of being like certain hidebound old fossils in teahouses, always gossiping and counting on their fingers after just a couple of clicks of the abacus.
+@hideAll
+@back CG/chaguan id:stage2
+@char laoban.dapenti
+Right on cue, the teahouse owner sneezes and mutters to himself.
+laoban.laoban: Who's bad-mouthing this old man…
+;少东西
+
+
+@hideAll
+@back CG/chongzhengxuetang id:stage1
+@char zhaba tint:grey
+@char xiba.normal tint:white look:right 
+xiba: Well said. Never mind that old fossil—even the likes of us aren't much use anymore.
+xiba.happy: Here's hoping these little wolf cubs grow up to outdo us. At least then their own children won't look down on them, haha.
+Xilisagara laughs heartily and pats Lobsang Choyjur on the shoulder.
+@hideChars
+
+@char xizhonghe.yhappy2 tint:white
+
+Not far away, Xi Zhonghe is playing with mud in an inconspicuous corner, mischief written all over his face. His clothes are covered in mud spots. Whether he's just been climbing trees or raiding birds' nests is anyone's guess, but one glance makes it clear that his freshly combed hair has already been turned into a wild mess again.
+@char xiba.normal look:Right tint:white
+Xilisagara turns, sees the state his son is in, and sighs softly before speaking in a gentle voice.
+@char xizhonghe tint:grey
+xiba: Xi Zhonghe, stop getting your clothes dirty. Weren't you the one clamoring to visit Chongzheng Academy, where you'll be starting tomorrow?
+
+@char xiba tint:grey
+@char xizhonghe.ynormal tint:white
+;少表情
+xizhonghe.yyihuo: Oh…
+
+
+@hide xiba
+@hideChars
+@back CG/book_prank id:stage1 clear:true time:0.35 hold:1.2 zoom:0
+Xi Zhonghe sneaks up behind Jagchid Sechin and suddenly shouts in an exaggerated, slightly teasing voice.
+xizhonghe: Hey there, Bookworm!
+@back CG/chongzhengxuetang id:stage1 clear:true time:0.35
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yangry look:Left tint:white
+zhaqi: I'm not a bookworm. My name is Jagchid Sechin.
+Jagchid Sechin is startled and nearly drops his books. He turns around to see Xi Zhonghe grinning, his eyes gleaming with mischief.
+Jagchid Sechin frowns, collects himself, then says earnestly
+@char xizhonghe.ynormal look:Right tint:white
+@char zhaqi.ynormal look:Left tint:grey
+xizhonghe: Hey, girl! Where are you from? You don't look like you're from around here.
+Xi Zhonghe suddenly notices me, the newcomer. His eyes light up, and he runs over, calling out
+萨仁: (How should I answer him? Would it sound strange if I said the priest brought me here?)
+
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy look:Left tint:white
+zhaqi: Don't scare her, Xi Zhonghe. You should introduce yourself properly before making new friends.
+Jagchid Sechin comes over too, smiling a little, as if trying to ease the tension
+@char xizhonghe.yhappy2 look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: We've already met, haven't we? This bookworm is Jagchid Sechin.
+Xi Zhonghe purses his lips, but still heeds Jagchid Sechin's reminder and holds out his hand to you
+
+@choice "Be honest and say the priest brought you here" goto:.坦白
+@choice "Keep it vague and just say you're here to study" goto:.模糊
+@stop
+
+
+# 坦白
+@set SarenOrigin="honest"
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:grey
+萨仁: My name is Saren. I live in the church not far from here. The priest asked me to come early to get used to the new surroundings. He said I'll be studying here from now on.
+@char xizhonghe.ynormal look:Right tint:white
+xizhonghe: Saren… Moon? That's a nice name.
+@char xizhonghe.ynormal look:Right tint:grey
+萨仁: The priest gave me that name… No, actually, he didn't choose it.
+@char xizhonghe.yyihuo look:Right tint:white
+xizhonghe: Huh? What do you mean?
+@char xizhonghe look:Right tint:grey
+@unlock Tips/010
+; @bgm 胸针主题 fade:1.5
+@char guanggao.xiongzhen position:0,-2 scale:0.72
+@sfx 胸针铃 volume:0.8
+@ach ACH_BROOCH_FOUND
+; 占位符：胸针道具特写（字迹磨淡） - 见 CG需求_全篇汇总.md
+萨仁: The priest said I was already wearing this brooch when he found me. He started calling me by that name after he saw the writing on it.
+@hide guanggao
+@char xizhonghe.yhappy2 look:Right tint:white
+xizhonghe: A brooch? Let me see!
+@char xizhonghe look:Right tint:grey
+萨仁: It's just… the writing has faded with wear. The priest said he could only just make out the two characters for “Saren.”
+@char xizhonghe.ynormal look:Right tint:white
+xizhonghe: So do you remember anything from before you went to the church?
+@char xizhonghe.ynormal look:Right tint:grey
+萨仁: I… don't remember……
+@char xizhonghe.yhappy look:Right tint:white
+xizhonghe: Maybe you're actually descended from some noble family, or this brooch holds some secret!
+@char xizhonghe look:Right tint:grey
+@char zhaqi.ynormal look:Left tint:white
+zhaqi: You really shouldn't make wild guesses……
+@char xizhonghe look:Right tint:grey
+@char zhaqi.ynormal look:Left tint:grey
+I gently pinch the brooch, as if trying to grasp some memory through it, but deep in my mind, everything is still a blur.
+@bgm 草原之心 fade:1.5
+@back CG/chongzhengxuetang id:stage1
+@goto .同学初识
+
+# 模糊
+@set SarenOrigin="vague"
+萨仁: My name is Saren. I'll be studying here, so I just came today to look around before I start.
+xizhonghe: Saren…… Moon? That's a pretty name.
+zhaqi: Did you just say “Saren”?
+; @bgm 胸针主题 fade:1.5
+; @char guanggao.xiongzhen position:0,-2 scale:0.72
+@sfx 胸针铃 volume:0.8
+; 占位符：胸针道具特写（字迹磨淡） - 复用，见 CG需求_全篇汇总.md
+萨仁: Yes, actually…… that name is engraved on my brooch.
+xizhonghe: Hey, hey, hey! A brooch? Take it out and let us see!
+萨仁: The writing on it is a little faint now…… The priest says he can barely make out the two characters for “Saren.”
+xizhonghe: The priest? Oh, never mind. Whoever you are, we're going to be classmates.
+萨仁: Mm…
+@hide guanggao
+
+@bgm 草原之心 fade:1.5
+@back CG/chongzhengxuetang id:stage1
+
+# 同学初识
+@char xizhonghe.yhappy look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: Hey, Bookworm, remember me? It's me, Xi Zhonghe. We've met before.
+xizhonghe: Do you really like reading that many books? Don't you find it boring?
+Without waiting for Jagchid Sechin to answer, he can't help adding another question.
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yangry look:Left tint:white
+zhaqi: I like reading. There are really interesting things in books. Like faraway countries, amazing animals, and stories about heroes.
+zhaqi: Don't you want to know about those things…?
+zhaqi.ynormal: Never mind. You wouldn't understand even if I explained.
+@char xizhonghe.yhappy2 look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: Oh, come on. You make it sound like it's all real.
+@char xizhonghe.yhappy2 look:Right tint:grey
+@char zhaqi.yhappy look:Left tint:white
+zhaqi: What do you think, Saren?
+@char zhaqi look:left tint:grey
+萨仁: …Me? Well… at the church, the priest often tells stories about faraway places, but they always seem too far out of reach.
+萨仁: Apart from my life at the church, I haven't been anywhere else.
+
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: You haven't been anywhere else? Doesn't your family take you out to play?
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:white
+zhaqi: (Pokes Xi Zhonghe in the side)
+@spawn ShakeCharacter params:xizhonghe,1,,,,,true,false
+萨仁: I… have no memories of my parents. I... I actually can't remember anything from before I came to the church.
+萨仁: All I know is that the priest found me on the street and brought me to the church. It became the only home I remember.
+@char xizhonghe.yyihuo look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: S... sorry. It must have been hard for you.
+@char xizhonghe look:right tint:grey
+萨仁: It's all right. You haven't offended me. The priest is really kind, and he tells me about lots of wonderful things in this world.
+萨仁: Even though I don't remember my past, the church is my home. The priest teaches us to read, though we haven't learned very much, and he's given me hope, too.
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy2 look:Left tint:white
+zhaqi: It looks like our new friend doesn't dismiss learning the way some people do. Speaking of that, I wonder if the priest has told you about this.
+zhaqi: One book describes a faraway country where people can fly like birds. They have a special device called a “flying machine” that lets them soar freely through the air.
+Jagchid Sechin smiles, looking at you with eyes full of wonder.
+@char zhaqi look:Left tint:grey
+萨仁: Really? Can people really fly?
+@char zhaqi look:Left tint:white
+zhaqi.ynormal: Yes, and there are even more wonderful things. For example, there's an animal called a "unicorn." They say unicorns are symbols of good fortune and only appear in the moonlight.
+@char zhaqi look:Left  tint:grey
+萨仁: Unicorns……
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: Enough about things we've never heard of. Tell us something about things around here.
+Xi Zhonghe is a little confused by what he hears, but quickly chimes in, trying to join in with everyone.
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy look:Left tint:white
+; 占位符：扎奇斯钦朗诵蒙古诗歌特写 - 见 CG需求_全篇汇总.md
+zhaqi: Heaven passed down the Mongols' lineage, allowing them to multiply and thrive. The descendants of their distant ancestor Borte Chino spread across the ocean of desert.
+zhaqi: Heaven nurtured five kinds of livestock for the Mongols, securing their survival. The grasslands are filled with cattle, horses, camels and sheep; thanks be to Heaven for its boundless grace…
+Jagchid Sechin smiles faintly, a gentle expression he rarely shows when talking to others, much like the feeling he shares only with his books.
+He slowly opens a book and turns to a particular chapter, with a rare stillness and focus, as though the whole world has stopped at this moment.
+As he begins reading one of the stories aloud, his voice is gentle and engaging, each word seeming to leap lightly with an indescribable charm.
+@back CG/chongzhengxuetang id:stage1
+
+@char xizhonghe.yhappy look:Right tint:white
+@char zhaqi look:Left tint:white
+Xi Zhonghe and I sit on the ground. His eyes are wide as he listens with delight. As the story unfolds, Jagchid Sechin's voice gradually echoes in his heart, depicting the vast grasslands and the abundance of livestock.
+A new sense of respect and curiosity rises unbidden in his heart. He had thought little of this bookish boy his own age, but now, after the story ends, he finds that Jagchid Sechin is like a book he has never truly opened, full of unknown things and surprises.
+@char xizhonghe look:Right tint:white
+@char zhaqi look:Left tint:grey
+@spawn ShakeCharacter params:xizhonghe,3,,,,,false,true
+xizhonghe: Bookworm! That story was amazing! Just imagine, the whole grassland is ours, with cattle, horses, camels and sheep everywhere.
+Excitement sparkles in Xi Zhonghe's eyes as he jumps up, clapping and exclaiming in praise.
+His eyes are full of wonder and admiration, but soon his mischievous nature takes over again, and he pulls a funny face.
+xizhonghe: Bookworm, if we went to the grasslands, could I ride a horse and herd the sheep while you kept the accounts beside me? You'd be sure to count exactly how many mouthfuls of grass each sheep ate!
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:white
+zhaqi: All right, but you'd better make sure none of the sheep run off, or you'll have to explain to me why the numbers don't add up.
+Amused, Jagchid Sechin gives Xi Zhonghe a gentle push and replies with a smile.
+@char zhaqi tint:grey
+萨仁: Haha
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: What are you laughing at? Fine, let's see who's better. I'm not scared of you. But I'll tell you this: Dad said I'm the little prince of the grasslands. The horses and sheep all listen to me.
+Xi Zhonghe raises his eyebrows with a hint of displeasure, looking at Jagchid Sechin with a starlike sparkle in his eyes.
+@hideChars
+@char xiba.happy tint:white
+No sooner has he finished speaking than a deep voice suddenly sounds from behind—
+xiba: Oh? The little prince of the grasslands? How come you've never mentioned that to me? Then why were Wang Erniang's sheep chasing you yesterday, leaving your mother to sort things out in the end?
+Everything suddenly falls silent for two seconds.
+@char xiba tint:grey
+萨仁: Haha.
+@hideChars
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:white
+zhaqi: Ahem.
+@char xizhonghe.yhaipa look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: Dad! Daaad! You heard wrong! You've got it all wrong! I was saying I'm... I'm the future little prince of the grasslands. I'm still learning right now!
+@hideChars
+@char xiba.happy tint:white
+xiba: Oh~ So I misheard you just now? All right, then finish copying your copybook today. Think of it as training in the ways of a prince.
+@hide xiba
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy2 look:Left tint:white
+zhaqi: Little prince, I look forward to the day you rule the grasslands. I hope climbing trees and raiding birds' nests aren't your only talents.
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: It's settled, then! Just you wait, Bookwo… I mean, Jagchid Sechin. I'll really surprise you!
+Xi Zhonghe folds his arms across his chest like a grown-up, as though he has already established their little kingdom on the grasslands.
+And so, Xi Zhonghe unexpectedly discovers that Jagchid Sechin seems even more fascinating than the stories in his books, while Jagchid Sechin discovers that Xi Zhonghe's laughter brings him more satisfaction than the sound of turning pages.
+
+@hideChars
+@back CG/chongzhengxuetang_huanghun id:stage1
+; 占位符：崇正学堂门前夕阳 - 见 CG需求_全篇汇总.md
+@char xiba look:Right tint:white
+@char zhaba.normal look:Left tint:white
+As the sun slowly sinks in the west, the academy's shadow gradually lengthens. Lobsang Choyjur and Xilisagara stand to one side, watching their sons and us.
+@char xiba tint:grey
+zhaba.happy: Looks like we can sleep in a little tomorrow. The children are sure to be so tired they'll go to bed early.
+Lobsang Choyjur turns to Xilisagara with a teasing look in his eyes.
+@char xiba.happy tint:white
+@char zhaba tint:grey
+xiba: Yes, as long as we don't have to coax them to sleep with stories anymore, I'd gladly bring him here every day.
+@char zhaba.happy tint:white
+As they speak, the two fathers exchange a smile.
+
+@hideChars
+@hidePrinter 
+@back CG/stage2 id:stage2
+;图片→翌日 开学典礼
+@back CG/xuetang id:stage2
+The next day.
+The gates of Chongzheng Academy bustle with activity, while parents gather expectantly to one side.
+The hall is lavishly decorated, with red silk banners and lanterns hanging high overhead, creating a festive yet solemn atmosphere. At the sound of the bell, the students assemble in the lecture hall and take their seats.
+Meanwhile, the Prince and his consort enter the lecture hall, and the students rise and bow in greeting.
+Headmaster Heshig Baatar is the first to step onto the platform, wearing an elegant Mongolian robe and riding jacket, his expression solemn and serious.
+@unlock Tips/024
+@char xiaozhang
+xiaozhang: Today, the opening of Chongzheng Academy carries forward the great work of our ancestors and kindles hope for the future.
+xiaozhang: We are committed to honoring martial prowess and valuing learning, with the aim of nurturing people of both virtue and ability.
+xiaozhang: We honor martial prowess to build strong bodies and safeguard our homes and country; we value learning to broaden our knowledge, cultivate our character, and bring order to our households.
+xiaozhang: Our academy gathers gifted minds from across the land, seeking to reform conduct and customs, lead the way in new practices, and create a flourishing, prosperous future.
+xiaozhang: The heavens are vast, and the earth is bountiful. Heaven has granted our people an expansive territory, where our descendants thrive without end.
+xiaozhang: The blood of our ancestors flows through the boundless grasslands, blessing our people with prosperity from generation to generation. Heaven's grace is infinite, granting us five kinds of livestock and ensuring that our people have ample means of subsistence.
+xiaozhang: Such profound blessings must be engraved upon our hearts, never to be forgotten.
+xiaozhang: Students, you bear a great responsibility. Cherish the opportunity before you today, study diligently, and strive to strengthen yourselves.
+xiaozhang: May our Chongzheng Academy shine upon the grasslands like the rising sun, nurturing countless pillars of society, laying the foundation for our people's revival, and contributing to their prosperity and strength.
+@hide xiaozhang
+@char gongwang.happy tint:white
+Next, Prince Gungsangnorbu, a key figure in establishing the academy, steps onto the platform, a pleased smile on his face and determination and pride in his eyes.
+gongwang: Distinguished guests, dear students, it brings me immense gratification to gather here with you today to celebrate the opening of Chongzheng Academy.
+gongwang: Though I hold the rank of prince and enjoy every honor and luxury, with scarcely anything in my life to be dissatisfied with, I have never known joy such as today's.
+gongwang: For I see the children of our people entering a new-style academy today, nourished by modern education. In the future, each of them will shoulder the responsibility of restoring the great work of Genghis Khan, and my heart is wild with joy.
+gongwang: I thank Heaven for its grace in granting our Mongolian children intelligence and talent, making it possible to establish this Chongzheng Academy.
+gongwang: What we undertake today is to bring glory to the great work of our ancestors and renew our people's prosperity. This academy has been established to honor martial prowess and value learning.
+gongwang: Eighteen years have passed since the academy was founded. This was no achievement of a single day, but the fruit of your united efforts.
+gongwang: Today's grand gathering marks the beginning of our dedicated efforts toward good governance. May our students treasure this opportunity, study diligently, and one day shoulder the great responsibility of restoring our people's glory. I firmly believe that all of you can carry on our forebears' legacy and bring glory to our Mongolian future.
+gongwang: As I intended when this academy was first founded: “To honor martial prowess and value learning, we rely on you, our many scholars; to reform conduct and customs, we look to you all.”
+Gungsangnorbu, still eager to continue, improvises a poem, his voice strong and resonant.
+gongwang: The court renews its institutions in every sphere; its dependencies, too, should share alike in education.
+gongwang: To uphold what is right, first set scholars' habits straight; foster talent worthy of being treasured among scholars.
+gongwang: With joy I see today's outstanding youths, and hope they will become pillars of service in years to come.
+gongwang: With boundless ambition and the deepest hopes, we nurture great talents to stand proud before powerful neighbors.
+@hide gongwang
+@char xiaozhang
+At the close of the ceremony, Headmaster Heshig Baatar announces the academy's benefits.
+xiaozhang: To encourage more students to enroll, the academy will provide free meals, lodging, and school supplies.
+xiaozhang: Boarding students will receive half a jin of meat and one wheat-based meal each day. Girls living within ten li of the academy will be brought to school in the morning and taken home in the evening in carriages with decorated canopies.
+xiaozhang: Graduates will be guaranteed placement in further education or study abroad at public expense. Those who do not wish to continue their studies will remain in the banner and be entrusted with important duties. I hope these measures will help more families and allow our academy to cultivate more talented people.
+@hideChars
+@char jiazhang.2
+家长甲: What wonderful news—what an incredible blessing! What did he just say? Free meals and lodging? And school supplies too?!
+@hide jiazhang
+@char jiazhang.3
+家长乙: Yes, this is just the chance ordinary folk like us have always dreamed of. With my son studying here, he's sure to have a bright future. He won't have to worry about food or clothing!
+@hide jiazhang
+@char jiazhang.4
+家长丙:  Still, there's often a catch when something's free. I wonder if it really is as the headmaster says, with no hidden problems?
+@hide jiazhang
+@char jiazhang.2
+家长甲: I think you're worrying too much. I've heard Headmaster Heshig Baatar is a very strict teacher who keeps his words brief.
+家长甲: Even the most unruly little terrors turn into gentle lambs in his class. No one would dare interrupt him whenever they pleased.
+家长甲: My child, who only acts tough at home, interrupted his lesson just after starting school and got nothing out of it. Besides, there's the esteemed Flawless Treasure there too.
+@hide jiazhang
+@char jiazhang.3
+家长丁: That's a fair point. This academy is certainly impressive. I hope my boy succeeds in his studies here.
+家长丁:  Let's not worry too much about the children. Leave it to them.
+Parent D pats Parent C on the shoulder and says with a smile
+The parents chat as they look toward the children who are about to enter Chongzheng Academy, their eyes full of hope and expectation.
+
+@hideChars
+@char xizhonghe.ynormal look:Right tint:white
+@char zhaqi.ynormal look:Left tint:grey
+xizhonghe.yhappy: Jagchid Sechin, I hear we even get half a jin of meat every day. You're so skinny now—I wonder if you'll be fat by the time you graduate?
+Xi Zhonghe leans closer to Jagchid Sechin and speaks quietly, a mischievous gleam in his eyes
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: The food is there to give us energy to study, not to feed pigs.
+Jagchid Sechin frowns slightly and turns to glance at Xi Zhonghe, his tone calm
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: Oh, don't be so serious. Doesn't it sound like the conditions here are much better than in other places? I'd love to be treated like a pig every day if it means I get meat!
+Xi Zhonghe pouts and speaks with a look of feigned innocence
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: As long as you're happy.
+Jagchid Sechin replies mildly
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: Tch, a bookworm is a bookworm. You're not even happy about getting meat. Are you planning to spend every day clutching a book and skip your meals too?
+Xi Zhonghe's eyes shift as he continues teasing
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Studying is good. Forgetting to eat isn't.
+Jagchid Sechin remains calm
+@char xizhonghe tint:grey
+@char zhaqi tint:grey
+萨仁: (He's quite an interesting fellow. It's only his second day at the academy, and he already doesn't have a trace of shyness left. The new surroundings don't bother him at all. Everything he says is teasing, as though he was born to be here.)
+萨仁: (But Jagchid Sechin is almost too calm by comparison. His expression barely changes, as though those words drift past his ears without making so much as a splash.)
+萨仁: (Still, these two with such different personalities play off each other so naturally. Could they be old friends who've been messing around together for ages, rather than having just met?)
+萨仁: So our classmate Xi Zhonghe can't wait to turn into a pig?
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: That's right! Having meat to eat is a blessing. I don't want to be all scrawny like a bookworm!
+xizhonghe: I bet you'll spend every day buried in books in the academy library, until you turn into a library ghost.
+Xi Zhonghe immediately picks up the thread, looking proud of himself.
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: The academy provides all this so students can focus on their studies, not turn into ghosts.
+Jagchid Sechin presses his lips together and speaks with a hint of impatience.
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: Hehe, so we're going to be classmates. If there's something I don't understand, could you teach me?
+Xi Zhonghe's eyes dart, and he blinks, speaking with a smile.
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: As long as you're serious about learning, I'll do my best.
+Jagchid Sechin gives a slight nod, his tone calm.
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: Don't worry, bookworm. If we team up, becoming the academy's "Chongzheng Duo" will be a breeze! You teach me what you know, and I'll teach you how to have fun. How about it?
+Seeing that Jagchid Sechin is still aloof, Xi Zhonghe curls his lips into a smile and continues teasing him.
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: I hope so.
+Jagchid Sechin nods gently without objecting, a barely perceptible softness in his voice.
+@tipUpdate 003 content:"Jagchid Sechin|Character|A student at Chongzheng Academy, calm and studious, with a book always in hand. He stays composed in the face of Xi Zhonghe's antics, but has not rejected his proposal to team up as the 'Chongzheng Duo.' Though he seems aloof, there is a barely perceptible softness in his voice."
+@tipUpdate 004 content:"Xi Zhonghe|Character|Chongzheng Academy's mischief-maker, who threw mud pellets at Saren when they first met. Though mischievous, he took the initiative in proposing that he and Jagchid Sechin form the 'Chongzheng Duo'—he would teach Jagchid Sechin how to have fun, and Jagchid Sechin would teach him academic subjects. It seems there is more to him than just making trouble."
+@hideChars
+@back CG/school_anthem id:stage2 clear:true time:0.35 hold:1.2 zoom:0
+(Music) The school song begins
+
+Just as their conversation ends, music suddenly rises from up ahead, accompanied by the band. The lilting melody echoes above the academy as the seniors sing the school song in unison
+@hide yujieqing
+Our school, founded under the Qing; a long history, a glorious legacy; children from all directions gather from near and far; as if bathed in a rain of flowers, as if nurtured by a spring breeze.
+Teachers are trained, enlightenment spreads far and wide; education flourishes, culture thrives; the Yin Mountains rise verdant, the Xi River ripples; the name of Chongzheng endures, like towering mountains and ever-flowing rivers.
+@hide yujieqing
+@back CG/xuetang id:stage2 clear:true time:0.35
+@char xizhonghe look:Right tint:white
+@char zhaqi.ynormal look:Left tint:white
+@spawn ShakeCharacter params:zhaqi,2,,,,,true,false
+Xi Zhonghe listens to the school song, his eyes sparkling with excitement, and gently nudges Jagchid Sechin
+@char zhaqi look:left tint:grey
+xizhonghe: Bookworm, this school song's pretty rousing!
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Mm, the name of Chongzheng endures, like towering mountains and ever-flowing rivers…
+Jagchid Sechin nods, a hint of approval appearing in his eyes too
+@char xizhonghe.yhappy tint:white
+@char zhaqi.yhappy tint:grey
+xizhonghe: It does sound pretty grand. This academy seems kind of interesting, don't you think, bookworm?
+@char xizhonghe tint:grey
+@char zhaqi.yhappy tint:white
+Jagchid Sechin smiles slightly but gives no answer.
+@char zhaqi tint:grey
+I listen beside them and can't help shaking my head a little.
+萨仁: (Honestly, their enthusiasm is pretty infectious, but I really don't understand why he cares so much about the school song.)
+萨仁: (Still, looking at Xi Zhonghe, maybe he really could come up with something new for this song.)
+@char zhaqi tint:grey
+@char xizhonghe pos:45,0 tint:white
+xizhonghe:  Hey, don't you think this school song's a little too proper?
+Xi Zhonghe leans a little closer again and blinks
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: What do you mean?
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: I mean, couldn't we… add a little of our own style?
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: You mean…?
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+@spawn ShakeCharacter params:xizhonghe,3,,,,,false,true
+xizhonghe: Uh-huh. How about, “Our school takes pride in eating meat; piglets from all directions gather from near and far”?
+Xi Zhonghe smiles mysteriously and makes an exaggerated gesture
+@char xizhonghe tint:grey
+萨仁: You've got some nerve changing it. If a teacher hears that, they'll make you copy out the school rules for sure.
+@char xizhonghe  tint:white
+xizhonghe: What's there to be scared of?
+@char xizhonghe tint:grey
+@char zhaqi.yhappy tint:white
+@spawn ShakeCharacter params:zhaqi,2,,,,,false,true
+zhaqi.yhappy: Ahem, ahem.
+zhaqi.ynormal: Your idea is… pretty unique, but I'll pass.
+Jagchid Sechin barely holds back a laugh, feigning two coughs to hide his embarrassment.
+@char xizhonghe.yyihuo pos:30,0 tint:white
+@char zhaqi tint:grey
+xizhonghe: Aww～ What a spoilsport. Fine, I suppose I'll endure listening to the original with you.
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: …
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: When we graduate, it'll be our turn to sing the graduation song, won't it, bookworm?
+Xi Zhonghe pats Jagchid Sechin on the shoulder.
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Provided… you manage to graduate. And remember, my name is Jagchid Sechin.
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: Hey, what's that supposed to mean?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Just telling the truth.
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: Ah～ Right, right, Jagchid Sechin.
+@hideChars
+The school song ends, a bell rings, and the Head Instructor slowly steps down from the platform. The students immediately stand and bow in unison. Then we newcomers and the seniors stand facing each other and exchange bows, as is customary.
+As everyone disperses, the assistant teacher hands each of us a blue thread-bound booklet—Chongzheng Academy School Regulations, revised in the 12th year of the Republic. It feels thick and substantial, and the binding is sturdy.
+@unlock Tips/037
+@unlock Tips/043
+@back CG/stage2 id:stage2
+After the opening ceremony ends, the students leave the venue in twos and threes, quietly sharing their impressions.
+@back CG/xuetang id:stage2
+@bgm 替换满洲娘 fade:1.5
+@char yujieqing.yhappy2 tint:white
+Just then, an older student approaches. Her bright smile, warm and dazzling like sunlight spilling into the morning mist, instantly draws many people's eyes.
+She walks briskly toward Jagchid Sechin, then turns her gaze and spots Xi Zhonghe standing nearby.
+
+@char yujieqing.yhappy2 tint:white
+女孩: Jagchid Sechin, congratulations on getting in! How does it feel?
+@char zhaqi.ynormal tint:white
+@char yujieqing tint:grey
+zhaqi: Yeah, not bad.
+Jagchid Sechin nods, his tone softening a little
+@hide zhaqi
+@char xizhonghe.yhappy2 look:Right tint:white
+@char yujieqing look:Left tint:grey
+
+xizhonghe: Wow, Jagchid Sechin, you two know each other? Hi, hi! I'm Xi Zhonghe!
+Xi Zhonghe's eyes light up at the sight of this girl as warm as the sun, and he immediately runs over with a beaming smile
+@char xizhonghe tint:grey
+@char yujieqing.ynormal tint:white
+@unlock Tips/017
+yujieqing: Hello, Xi Zhonghe. I'm Jagchid Sechin's older sister. Just call me Yu Jieqing.
+@char yujieqing tint:grey
+萨仁: (There's something really special about her. No wonder Xi Zhonghe's eyes lit up.)
+@char xizhonghe.yhappy tint:white
+@char yujieqing tint:grey
+xizhonghe: Sister Jieqing, your voice sounded so beautiful when you were singing the school song earlier! Are you one of those super-popular people at school?
+Xi Zhonghe blurts out, his eyes sparkling
+@hide yujieqing
+@char zhaqi.yyihuo look:Left tint:white
+@char xizhonghe look:Right tint:grey
+zhaqi: You could even tell who was singing?
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: Stay out of it, bookworm.
+@hide zhaqi
+@char yujieqing.yhappy2 look:Left tint:white
+@char xizhonghe look:Right tint:grey
+yujieqing: Haha, this friend of yours is quite the sweet-talker. But since you've just started here, feel free to ask me if you need any help.
+Yu Jieqing's smile grows even brighter
+@char yujieqing tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: Yes, yes, yes! Then can you teach me to sing? Your voice is really beautiful!
+Xi Zhonghe nods eagerly again and again, his face full of excitement
+@char xizhonghe tint:grey
+萨仁: (This guy really has some nerve. He's already trying to get chummy with her when they've only just met.)
+@hide xizhonghe
+@char zhaqi.ybeishang tint:white
+zhaqi: Sis, Xi Zhonghe was just saying you were singing ‘Our school takes pride in eating meat…
+Jagchid Sechin watches from the side, trying to interject
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+@spawn ShakeCharacter params:xizhonghe
+xizhonghe: Hey! Don't go talking nonsense.
+@char xizhonghe tint:grey
+萨仁: Why so worked up all of a sudden? Feeling guilty?
+@hide xizhonghe
+@char zhaqi.ybeishang tint:white
+zhaqi: …Smooth talker.
+@char yujieqing.ynormal tint:white
+@char zhaqi tint:grey
+yujieqing: But he's already calling me Sister. How could I not look after him?
+@hide zhaqi
+@char xizhonghe.yhappy look:Right tint:white
+@char yujieqing look:Left tint:grey
+xizhonghe: Exactly, exactly, Sister Jieqing! I was just teasing Jagchid Sechin. He always looks like someone owes him money.
+@hide xizhonghe
+@char zhaqi.yangry tint:white
+zhaqi: You even asked me to sing "takes pride in eating meat" with you.
+Jagchid Sechin frowns, sounding a little resigned
+@hide zhaqi
+@char xizhonghe look:Right tint:white
+xizhonghe.yhaipa: I was wrong, I was wrong! I promise I won't talk nonsense again!
+xizhonghe.yhappy2: But, Sister Jieqing, you promised to teach me to sing, remember!
+@char yujieqing.ynormal tint:white
+@char xizhonghe tint:grey
+yujieqing: Sure, leave it to me.
+@char yujieqing tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: Great! I'll learn from you from now on. I definitely won't slack off!
+@char yujieqing.ynormal tint:white
+@char xizhonghe tint:grey
+yujieqing: If there's anything you don't understand, come ask me anytime.
+@char zhaqi.ybeishang pos:45,0
+@char xizhonghe pos:15,0 tint:white
+xizhonghe: All right, I'll really take you up on that, then!
+yujieqing: No problem.
+Xi Zhonghe nods eagerly, his eyes sparkling with hopes for the future. Beside him, Jagchid Sechin still wears a calm expression, but a faint, gentle light now shines in his eyes.
+@hideChars
+@back CG/three_shadows id:stage1 clear:true time:0.35 hold:2.0 zoom:0
+; 占位符：崇正学堂门前夕阳（复用） - 见 CG需求_全篇汇总.md
+The three of us leave the academy together, walking into the glow of the setting sun, as though embarking on a journey full of unknowns. Our shadows stretch long in the golden sunlight, intertwining.
+@ach ACH_CH1_CLEAR
+@goto stage3
+@stop

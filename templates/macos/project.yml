@@ -1,0 +1,94 @@
+name: MN_ADV
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    ARCHS: "arm64 x86_64"
+    ONLY_ACTIVE_ARCH: "NO"
+    DEAD_CODE_STRIPPING: YES
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+targets:
+  MN_ADV:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: Sources
+      - path: Resources/Assets.xcassets
+      - path: Resources/PrivacyInfo.xcprivacy
+      - path: Resources/en.lproj
+        type: folder
+      - path: Resources/zh-Hans.lproj
+        type: folder
+      - path: Resources/zh-Hant.lproj
+        type: folder
+      - path: Resources/ja.lproj
+        type: folder
+      - path: Resources/ru.lproj
+        type: folder
+      - path: Resources/mn.lproj
+        type: folder
+      - path: StagedAssets/Assets
+        type: folder
+        optional: true
+      - path: StagedAssets/rust-assets
+        type: folder
+        optional: true
+    settings:
+      base:
+        INFOPLIST_FILE: Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: "NO"
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.mnadv
+        PRODUCT_NAME: MN_ADV
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_ENTITLEMENTS: Resources/MnAdv.entitlements
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/mn_adv_macos_bridge.h
+        HEADER_SEARCH_PATHS:
+          - $(inherited)
+          - $(PROJECT_DIR)/Sources
+        LIBRARY_SEARCH_PATHS:
+          - $(inherited)
+          - $(PROJECT_DIR)/Libraries/macos
+        OTHER_LDFLAGS:
+          - $(inherited)
+          - -lmn_adv_engine
+          - -lc++
+          - -liconv
+          - -lz
+    dependencies:
+      - sdk: AppKit.framework
+      - sdk: AudioToolbox.framework
+      - sdk: AVFoundation.framework
+      - sdk: Carbon.framework
+      - sdk: Cocoa.framework
+      - sdk: CoreAudio.framework
+      - sdk: CoreFoundation.framework
+      - sdk: CoreGraphics.framework
+      - sdk: CoreHaptics.framework
+      - sdk: CoreVideo.framework
+      - sdk: Foundation.framework
+      - sdk: GameController.framework
+      - sdk: IOKit.framework
+      - sdk: Metal.framework
+      - sdk: MetalKit.framework
+      - sdk: QuartzCore.framework
+      - sdk: Security.framework
+      - sdk: StoreKit.framework
+      - sdk: SystemConfiguration.framework
+schemes:
+  MN_ADV:
+    build:
+      targets:
+        MN_ADV: all
+    run:
+      config: Debug
+      storeKitConfiguration: StoreKit/MnAdvProducts.storekit
+    archive:
+      config: Release

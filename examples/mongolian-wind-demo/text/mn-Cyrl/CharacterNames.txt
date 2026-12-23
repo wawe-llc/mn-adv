@@ -1,0 +1,18 @@
+biligema: Билигмаа
+changkea: Байнгын зочин А
+changkeb: Байнгын зочин Б
+changkec: Байнгын зочин В
+du: Дү дуо бо ( Du Duo Bo)
+fujin: Фүжин хатан
+gongwang: Гүнсэнноров ван
+heyuan: Кавахара Мисако
+laoban: Цайны газрын эзэн
+tana: Нараа
+xiaozhang: Сургуулийн Захирал
+xiba: Ширисахра
+xinke: Шинэ зочин
+xizhonghe: Ши жун хэ ( Xi Zhong He)
+yang: Ян Дэ Шин ( Yang de xin )
+yujieqing: Ю жиэ чин ( Yu jie qing )
+zhaba: Лубсанчойжор
+zhaqi: Загчидшичин

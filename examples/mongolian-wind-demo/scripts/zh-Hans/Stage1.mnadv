@@ -1,0 +1,1010 @@
+@hideAll
+
+; ============ Phase D 变量初始化 ============
+; 首次游玩时初始化所有全局 flag。详见 docs/flag_schema.md、docs/ending_matrix.md
+; 身世线
+@set SarenOrigin=""
+@set BroochRevealed=false
+@set BroochInspected=0
+@set BroochLastContext=""
+@set BroochKnowledge=0
+@set BroochRespondedToLantern=false
+; 选择/路线
+@set SarenRole=""
+@set StageImprov=""
+; 学识/技能
+@set JapaneseCorrect=false
+@set Riddle1Solved=false
+@set Riddle2Solved=false
+@set RiddleCount=0
+; 跟踪/人际
+@set StalkingStyle=""
+@set StalkingDistance=""
+@set LiShouxinHonest=true
+@set JapanTrust=""
+@set SawPoisoning=false
+@set StoppedPoison=false
+@set ConflictStance=""
+@set TruthSeeker=false
+; 章节真结局 flag（持久化，用于 GRAND TRUE END 判定）
+@set Ep1_TrueEndingAchieved=false
+@set Ep2_TrueEndingAchieved=false
+@set Ep3_TrueEndingAchieved=false
+@set Ep4_TrueEndingAchieved=false
+; ============ 初始化完毕 ============
+
+; 占位符：第一话章节封面"话起东风" - 见 CG需求_全篇汇总.md
+第一话 话起东风
+@back CG/caoyuan id:stage1
+@bgm 草原之心变奏 fade:1.5
+@lockAllTips
+@unlock Tips/050
+@unlock CG/caoyuan
+随着第一缕晨光的破晓，画面缓缓升空，草原渐渐地从夜的阴影中苏醒。这片广袤的绿海，乍眼一看仿佛是一颗粗糙未经雕琢的祖母绿，镶嵌在天与地的交界处。
+
+阳光透过清新的空气，洒在这片翠绿的画布上，像是赋予大地以生命的神奇力量。整个世界都在为新的一天而焕发生机。
+
+
+@back CG/shan id:stage1
+@unlock CG/shan
+远方的群山如同沉睡的巨人，在晨光中慢慢显出轮廓。
+@camera offset:2,-3 rotation:0 zoom:0.5 time:1.5
+
+
+; @LoadMiniGame SceneName:PuzzleGame
+长满杜鹃花与冬青树的群山在远方默立，是这片土地古老的守护者。与天相连的顶峰被朝霞覆盖，仿佛穿上了层层叠叠的红色绸带。
+
+@camera offset:0,0 rotation:0 zoom:0 time:1
+
+草原上的风，带着凉爽和微妙的芬芳，是草的味道，也是土的气息，它轻轻地吹拂过每一寸土地。
+@camera offset:0,0 rotation:0 zoom:0 time:2
+
+@back CG/horse id:stage1
+
+天空辽阔深邃，湛蓝得近乎透明，几朵慵懒的白云悠悠飘过。此刻，羊群与马群正在晨光下自由奔跑，马蹄扬起的尘埃在光影中浮动，像一曲未被奏响的牧歌。
+
+;想做个CG（特写）【塔纳的目光】（镜头转向草原上的一抹身影——）
+@unlock Tips/021
+@back CG/steppe_mother id:stage1 clear:true time:0.35 hold:1.2 zoom:0
+一个名为娜仁的小女孩站在微风中，清澈的眼眸映照着天际的飞鸟。
+
+; #PuzzleEscape
+;（特写）【塔纳的目光】（镜头转向草原上的一抹身影——）
+tana: 为什么天空中的鸟儿们会一起飞翔呀？
+
+@unlock Tips/019
+@back CG/horse id:stage1 clear:true time:0.35
+@char biligema.smile
+biligema: 娜仁，它们感受到了风的指引，听从心中的召唤。这就像我们，能够理解彼此的话语，也能听见天地的声音。
+
+@char tana.ynormal tint:white
+@char biligema.smile tint:grey
+tana.yyihuo: 天地…天地是什么呀？
+@char tana.yyihuo tint:grey
+@char biligema.smile tint:white
+毕力格玛眼中反射出晨光，像是准备讲述一个古老的秘密。
+@unlock Tips/009
+biligema: 在很久以前，天地混沌，像浓雾中的彩云，不分彼此。直到清明之物上升，形成了天，而沉重之物下沉，成就了大地。于是，<tip="009">长生天</tip>诞生了。
+@char tana.yyihuo tint:white
+@char biligema.smile tint:grey
+tana: 长生天在哪里？
+@char tana tint:grey
+@char biligema.smile tint:white
+biligema: 长生天是一个光明与神圣的地方，在比这片土地最高的山峰还要高的地方，住着九十九柱神明，他们是我们世界的创造者和守护者，确保这片土地的平衡和生命的延续。
+@char tana.yyihuo tint:white
+@char biligema.smile tint:grey
+tana.yyihuo: 月亮那边吗？
+@char tana.yyihuo tint:grey
+@char biligema.smile tint:white
+biligema.smile: 还要更高。
+@char tana.yyihuo tint:white
+@char biligema.smile tint:grey
+tana.yyihuo: 那是哪里呢？比月亮还要高吗？
+@char tana.yyihuo tint:grey
+@char biligema.smile tint:white
+biligema.smile: 比月亮还要高更多！
+@char tana.yhappy tint:white
+@char biligema.smile tint:grey
+tana.yhappy: 比月亮还高的话…那的确很高呢。
+@char tana.yhappy tint:grey
+@char biligema.normal tint:white
+biligema: 是啊…
+@char tana.yhappy tint:white
+@char biligema.normal tint:grey
+tana.ynormal: 我们也是神明创造出来的吗？
+@char tana tint:grey
+@char biligema.normal tint:white
+biligema: 起初，我们的世界只是一片浮萍，荒芜而不定。众神洒下肥沃的土壤，种下草木，又按照自己的形象创造了人类。
+
+@char tana.yyihuo tint:white
+@char biligema.normal tint:grey
+tana: 那我们能像那些鸟儿一样自由吗？ 
+@char tana tint:grey
+@char biligema.normal tint:white
+biligema.smile: 虽然不能飞翔，但我们作为神明的孩子，每个人都有自由的心。
+; 有点不适很匹配
+@char tana.ynormal tint:white
+@char biligema.normal tint:grey
+tana.ynormal: ...
+tana.yyihuo: 自由的心？
+@char tana tint:grey
+@char biligema.smile tint:white
+biligema: 是的，尽管今天的世界有时充满挑战和困难，但记住，娜仁，像鸟儿一样追随你的心，你也可以找到属于你的天空。
+@hideChars
+@char tana.ynormal tint:white
+
+阳光洒下，光线柔和而温暖。娜仁的眼中充满着对未知的好奇，注视着天空中舞动的鸟群。
+@char tana.ynormal tint:white
+tana.yyihuo: 可是鸟儿们怎么知道是额吉在召唤它们呀？
+@hide tana
+@char biligema.normal pos:50,0 tint:white
+毕力格玛轻轻一笑，随手拾起一片草叶，指尖碾碎，随后放入口中吞下。她双手交叉，轻轻吹出一声悠远的啸音。
+@camera offset:0,0 rotation:0 zoom:0.1 time:1
+@spawn ShakeBackground params:stage1,5
+; @bgm 神话史诗 fade:1.5
+@back CG/huanniao id:stage1
+@sfx 雷声远 volume:0.7
+@sfx 鸟群振翅 volume:0.6 delay:1.5
+@hideChars
+; 占位符：万鸟从天际涌来壮观景 - 见 CG需求_全篇汇总.md
+下一刻，西方的天空骤然闪过一道雷光，随着雷声滚滚，成千上万的鸟儿从远方天际呼啸而来。
+@camera offset:0,0 rotation:0 zoom:0 time:1
+@char tana.yyihuo tint:white
+tana.yhappy: …哇！
+娜仁发出不知是赞叹毕力格玛的唤鸟，还是对她人生中第一次见到这样场面的惊呼。
+@char tana.yhappy tint:grey
+@print "娜仁，这是因为我们与神明之间存在着一种古老的约定。" author:biligema
+@print "我用心去感受它们的存在，它们也能感知到我的声音。这不仅是声音，而是灵魂的交流。" author:biligema
+@char tana.yhappy tint:white
+tana.ynormal: 约定…是把它们从西边带到东边的彩霞中去吗？
+@char tana.ynormal tint:grey
+@print "娜仁，你看。" author:biligema
+说着毕力格玛把手指向西方的乌云。
+@print "西方的乌云就像是困难和挑战，而东方的彩霞则代表希望和新的开始。" author:biligema
+@print "我们引导鸟儿向东飞，就像在生活中迎接每一个新的开始一样，无论前路多么困难。" author:biligema
+@char tana.ynormal tint:white
+tana.yhappy: 啊，我知道了！这就是额吉对我说过的，即使遇到困难，我们也应该向着希望前进？
+娜仁得意洋洋地把毕力格玛以前对她说过的话复述出来，一边把小手学着大人一样插在腰间。
+@char tana tint:grey
+@print "正是如此，鸟儿穿越暴风雨仍能找到晴空一样，我们也要在人生的旅途中勇敢地寻找光明。" author:biligema
+@char tana.ynormal tint:white
+tana: 那我也想和额吉一样，学会神明的语言和鸟儿们说话。
+@char tana tint:grey
+@print "当然可以。这需要时间和耐心，还需要对大自然深深的爱和尊重。" author:biligema
+@print "从今天开始，我会教你如何聆听风的声音，如何理解群鸟的歌声。" author:biligema
+@hideChars
+@back CG/lang id:stage1
+东方逐渐升起的彩霞与西方逐渐散去的乌云形成壮观的对比。成千上万的鸟群从密布的西方乌云中解脱出来，朝着天边的朝霞飞翔，形成一幅生动的自然画卷。
+毕力格玛与小娜仁站在这两个世界的交界处，周围不仅是飞鸟，就连正在奔跑的狼群也在不远的山丘下停下，它们没有丝毫的畏惧，反而像是与这母女俩是多年的老朋友一样，一同仰望着天空中的壮丽景象。
+@back CG/dongqingniao id:stage1
+@sfx 单鸟翅膀 volume:0.5
+@unlock Tips/012
+如同绢帛徐徐展开一般，从一片凝重的灰色云层间突破而出，一只猎鹰振翅高飞。
+它那棕褐色的羽毛被阳光镀上一层暖金色，仿佛是天边的希望之光。它无所畏惧地穿过乌云，翱翔在高空，似乎飞过了无尽的时空。
+;@spawn SunShafts params:1,10
+@back CG/xuetang_huanghun id:stage1
+@unlock Tips/001
+这只猎鹰最终轻轻地降落在一棵冬青树上——树紧挨着一座写有"崇正学堂"的牌匾。
+阳光从云层缝隙中溢出，如同无数光的手指，照亮了猎鹰棕褐色的羽毛。它犹如携带希望之光的使者停留在树梢。尚未融化的冰晶随风轻轻摇曳，与猎鹰的棕褐色羽毛相映成画。
+
+@bgm 草原之心变奏 fade:1.5
+@back CG/caoyuan id:stage1
+@char biligema.normal tint:white
+@char tana.ynormal tint:grey
+biligema: 看呐，即使是最小的生物，也有能力穿越困境寻找光明。每一次的飞翔都是新的开始，每一次的挑战都是成长的机会。
+@char biligema.normal tint:grey
+@char tana.ynormal tint:white
+tana.ynormal: 我也要去东方彩霞那边吗？
+@char biligema.normal tint:white
+@char tana.ynormal tint:grey
+biligema: 呃…不是去那边…
+@char biligema.normal tint:grey
+@char tana.ynormal tint:white
+tana.yhappy: 我知道了！是只属于我的彩霞。
+@char biligema.normal tint:white
+@char tana.ynormal tint:grey
+biligema: 是的，娜仁…聆听风的声音，去找寻属于你的彩霞…
+@char tana.ynormal tint:white
+@char biligema.normal tint:white
+tana: 追随风的声音……
+远方，晨光初升，一切才刚刚开始。
+
+
+
+
+
+@hideChars
+@back CG/lang id:stage1
+东方的彩霞逐渐扩散，照亮了整个草原，而鸟群、野猫野狗，狼群以及母女二人构成了这自然和谐的一部分。
+@hideAll
+@hidePrinter 
+@despawn SunShafts params:1,10
+@back CG/stage2 id:stage2
+; 年代感画面
+在这片布满迷雾如同绿宝石的大地上，一幕幕未知的故事正在静默无声地展开。那道划破天际的身影，似一把利剑…不，是命运的画笔，正要勾勒出一幅浓墨重彩的新篇章。
+这位天空的旅者，就像是被选中为这场变革的先声，引领着这片土地的人们正悄然走向一个即将被揭晓的新世界。
+@stopBgm 草原之心变奏 fade:1.5
+@bgm 草原之心 fade:1.5
+@back CG/chaguan id:stage2
+一条小巷的茶馆前，新老客人围在一起，就连茶馆老板也因为好奇加入其中。每个人脸上都带着不同的表情，在交谈中得知他们正在议论新办的学堂。
+
+
+@char laoban.laoban
+@unlock Tips/005
+@unlock Tips/022
+laoban: 王爷把家里好东西都卖了，就为了办这个学堂。
+@char changkea.changkea tint:white
+@char laoban.laoban tint:grey
+changkea: 是啊是啊，我还听总在村儿口捻念珠的老嬷嬷说他把他阿布留给他的戏班子都解散了。都说王爷疯了。
+@char changkea.changkea tint:#ffbbccaa
+@char laoban.laoban tint:white
+laoban: 你说什么？！
+@char changkea.changkea tint:white
+@char laoban.laoban tint:grey
+changkea: 你还真别不信，那老嬷嬷虽然平时看起来古怪得很，但咱们这儿就算苍蝇生了几个娃她都知道得一清二楚。
+@hide changkea
+@char changkeb
+@char laoban.laoban tint:grey
+changkeb: 诶…这回王府来了个洋人，没几天王爷还让咱们把闺女送过去学习。
+@hide changkeb
+@char changkec
+changkec: 听说王爷要找一百个女娃子，把她们都送到日本去呢。
+@hide laoban
+@char changkec tint:#ffbbccaa
+@char xinke.xinke
+xinke: 送到日本去干啥？我听说是要做肥皂的材料呢。
+@hide changkec
+@char xinke.xinke tint:#ffbbccaa
+@char changkea
+changkea: 不是不是，听说是要挖她们的眼球，用在照片上呢！
+@hide changkea
+@char changkeb
+changkeb: 我还听说，那洋人带来了一种神奇的机器，叫什么照相机。可以把人变成照片里的影子，永远不会老。
+@hide changkeb
+@char changkea
+changkea: 对对，就是你说的那个什么…呃…照…摄魂机！
+@hideChars
+@char laoban tint:white
+laoban: 哎，这世道变了，以前都是送孩子到寺庙里去，现在王爷却要我们去什么洋人的学校哼。
+@char laoban tint:grey
+@char changkec tint:white
+changkec: 大家先别急，我听闻那学堂里不只有洋人，还请了咱们本地的贤达教书呢。
+@hide changkec
+@char xinke tint:white
+xinke: 贤达教书是好事，但谁知道那些洋人背后有什么图谋哼。王爷这是赌上整个旗的未来啊。
+@hide xinke
+@char changkec tint:white
+changkec: 不过我倒是听说那学堂不仅教书写字，还有算术和其他新学问。也许，这能让咱们的孩子有出头的一天。
+@char changkec tint:#ffbbccaa
+@char laoban tint:white
+laoban: 新学问新学问，现在的年轻人都是觉得自己多读两本书就不认老祖宗的主。这天儿怕是要变喽。
+@hideChars
+; 下面表情得重新调
+@back CG/wangfu id:stage2
+在喀喇沁王府的一间温暖而雅致的书房内，贡王贡桑诺尔布和福晋正坐在窗边，外面的树叶在初春的微风中轻轻摇曳，沙沙作响。
+@char gongwang.happy
+gongwang: 听说了吗？现在大街小巷的人们都在议论咱们王府里各种奇奇怪怪的传言，说是我要把孩子们送到日本去做肥皂。
+@char gongwang tint:grey
+@unlock Tips/023
+@char fujin.happy tint:white
+fujin: 哈哈，我也听说了。记得前两天回府时听到府里聚在一起的下人们在说，我们请的洋人教师会用一个神奇的机器，把孩子们变成照片里的影子，不老不死。
+fujin: 诶，可惜还没听完就被发现，一溜烟地作鸟兽散人全跑没了。
+@char gongwang.normal tint:white
+@char fujin tint:grey
+gongwang: 哦，那倒是个好主意，至少我们也不用担心自己变老了。但说实在的，人们对未知新事物的恐惧和不解倒也不是不能理解。
+@char gongwang tint:grey
+@char fujin.normal tint:white
+fujin: 的确，大家总是畏惧迈出未知的第一步，但接受新兴教育也是我们民族兴旺发达不可缺少的基石。不过，这些传言也太有意思了，不是吗？
+@char gongwang.happy tint:white
+@char fujin tint:grey
+gongwang: 嗯，如果我们的教育计划能像这些传言那样让人们津津乐道，像杜鹃花一样开满整个草原山丘，我们的学堂肯定会名满天下。
+gongwang: 我想应该把这些传言收集起来，就叫《王府谣言集》怎么样？说不定未来还能成为文化遗产。
+@char gongwang tint:grey
+@char fujin.happy tint:white
+fujin: 不愧是我们无瑕的珍宝大人（贡桑诺尔布），连《王府谣言集》都想好了，那我们的学堂不仅教授数学和科学，还得开设‘谣言鉴别’课程了。
+@char gongwang.happy tint:white
+@char fujin tint:grey
+gongwang.happy: 不过话说回来，我有时候想，这些书如果能走路，它们一定会逃到孩子们的床头，自己跳到他们脑子里去。
+@char gongwang tint:grey
+@char fujin.happy tint:white
+fujin: 噢？那我们请的贤达们可就要失业咯，不过，倒是能省下一笔贤达们的工资。
+fujin: 不过说实话，如果书真能走路，我倒希望它们先教教您属下的孩子如何不将书页当作纸飞机。
+@char gongwang.happy tint:white
+@char fujin tint:grey
+gongwang: 那样的话，我们的崇正学堂就可以标榜世界首创了。
+gongwang: 不过你不觉得更应该让这些书走进我们这些老东西的脑子里吗？天知道我有时候找不到我的眼镜放哪了。
+@char gongwang tint:grey
+@char fujin.happy tint:white
+fujin: 王爷，你的眼镜大多数时候在你的头上。
+fujin: 也许我们应该发明一种教程，专门教授如何记住放在头上的眼镜。
+@char gongwang.angry tint:white
+@char fujin tint:grey
+gongwang: 嗯，那将是个革命性的课程。
+gongwang: 不过，说正经的，有你在我身边，至少我知道咱们的王府正在朝着正确的方向前进。
+gongwang: 学堂的事，也还得你多费心。
+@back CG/palace_promise id:stage2 clear:true time:0.35 hold:1.4 zoom:0 portraits:false
+@char fujin.normal tint:white
+fujin: 我随您入府，这王府的每一步都印着我们共同的步伐。
+fujin: 只是，希望我们的努力能让这片土地上的孩子们，不仅仅是生活得更好，更是有能力去选择自己的未来。
+@char gongwang.normal tint:white
+@char fujin tint:grey
+gongwang: 正是这样。这片草原上的孩子们，不论贫富贵贱，未来的路应该由他们自己选择。只是，希望他们选择的路上，多一些书的陪伴，少一些风尘仆仆…
+; 上面表情得重新调
+@char gongwang.normal tint:white
+@char fujin.normal tint:white
+在康熙帝的长影之下，内蒙古的土地浸透了深沉的信仰，人们的生活仿佛被永恒的宁静包裹。然而，这片看似平静的大地，其实埋藏着无声的焦虑与对旧世界的依恋。
+@hideChars
+@back CG/chaguan id:stage2
+在这间充满烟熏味的小茶馆里几位客人与老板的对话，轻轻地、几乎无声地显露出深藏的不安与困惑。
+虽然他们对新的学堂抱有疑虑和不安，但在这疑虑中，似乎也隐约希望能触碰到些许未知的未来。
+就像那只从乌云中挣脱而出羽翼闪耀着希望的光芒的猎鹰，轻轻掠过这片沉睡已久的大地，激起了一圈又一圈温柔的涟漪。
+@hideAll
+@back CG/stage2 id:stage2
+多年后
+;春加个背景
+; 下面得加内容
+
+; 上面得加内容
+; 加个整体的黑色背景，不然会看到unity的画面
+@hideAll
+@back CG/chongzhengxuetang id:stage1
+在崇正学堂庄严的大门前，早晨的阳光慵懒地洒下。
+@char zhaqi tint:black
+在崇正学堂庄严的大门前，札奇斯钦站在门槛上，一双明亮的小眼睛好奇地打量着这所学堂。
+@unlock Tips/003
+@char zhaqi.ynormal tint:white
+尽管只有八岁，他的眼神中却透露出一种不同于同龄孩子的坚定和好奇。
+他穿着一件干净整洁的衣服，手里紧紧握着几本书，好像怕它们突然飞走似的。
+@char zhaba.normal
+站在他身旁的应该是他的父亲，穿着一身西装，看着男孩的背影，眼中充满了骄傲与期待。
+@hideChars
+@unlock Tips/002
+萨仁: (我叫萨仁，名字的意思是“月亮”。我从小被神父收养，不记得自己的父母，也不记得来教堂之前的事。)
+萨仁: (神父说，是命运把我留在了街头，是他把我带回了那座安静的小教堂。)
+萨仁: (那里成了我的家。)
+@camera offset:0,0 rotation:0 zoom:0.5 time:1.5
+萨仁: (现在，我来到了这所学堂——崇正学堂。)
+萨仁: (听说这里聚集了整个蒙古最聪明的孩子。可我不是为了证明什么才来的。我只想知道：那个关于我的“开始”——到底从哪里才算开始？)
+萨仁: (这里就是以后即将踏入的学校了吗？也许在这里能找到我要的答案。)
+就在我刚要迈入大门时，忽然——
+@spawn ShakeCamera params:1,1,0.1,,,true,false
+“啪嗒！”
+@back CG/gate_first_meeting id:stage1 clear:true time:0.35 hold:1.2 zoom:0
+一团湿漉漉的东西迎面砸来，正好落在我的额头上。凉凉的，带着些许泥土的湿气。
+萨仁猝不及防，愣在原地，半晌才伸手摸了摸——竟是一团用湿泥捏成的弹丸！
+@unlock Tips/004
+@hideChars
+男孩: 哈哈哈！命中！我就说准头不会差！
+我顺着声音望去，只见一个与我年纪相仿的男孩正从门后探出头来
+@back CG/chongzhengxuetang id:stage1 clear:true time:0.35
+@char xizhonghe.yhappy tint:white
+一双狡黠的眼睛闪烁着得意的光芒。他穿着略显宽大的长袍，袖口还沾着些泥土，看起来像是刚从哪儿淘气归来。
+男孩: 喂，你是谁啊？站在门口半天一动不动，我还以为是个木桩呢，帮你检查下是不是活的。
+@char xizhonghe.yhappy tint:grey
+萨仁: 那你确定，现在我不是个想揍你的木桩？
+@char xizhonghe.yhappy2 tint:white
+男孩: 哟，还挺有脾气的。你叫什么名字？
+@char xizhonghe.yhappy2 tint:grey
+萨仁: 萨仁
+@char xizhonghe.yhappy2 tint:white
+男孩: 萨——仁。行，我记住你了。
+@char xizhonghe.yhappy2 tint:grey
+萨仁: 你是？
+@char xizhonghe.yhappy2 tint:white
+男孩: 我？咳咳。在下，希中和。
+@char xizhonghe.yhappy2 tint:grey
+萨仁: ……
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: 你不会生气吧？哎呀，别介意，我只是……呃，欢迎你入学嘛。
+@char xizhonghe.yhappy2 tint:grey
+萨仁: 用泥巴欢迎？
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: 嗯……别这么说…
+@char xiba.angry tint:white look:right
+@char xizhonghe.yhappy2 tint:grey 
+中年男子: 又在闹腾！都跟你说了多少次，别欺负别人！
+@char xiba.angry tint:grey
+@char xizhonghe.yhaipa tint:white 
+xizhonghe: 这哪是欺负……
+@char xiba.happy tint:white  look:right
+@char xizhonghe tint:grey
+中年男子: 抱歉啊小姑娘，这孩子太顽皮了。
+@char xiba tint:grey look:right
+@char xizhonghe tint:grey
+萨仁: 没关系…
+@hideChars
+@char zhaba.normal tint:white
+
+@unlock Tips/029
+另一位中年男子: 嚯，瞧瞧这是谁，这可真是无巧不成书，没想到还能在这儿碰到二爷希里萨嘎拉。
+@char zhaba tint:grey
+@char xiba.normal tint:white look:right
+@unlock Tips/028
+xiba: 这不是罗布桑车珠尔吗，看你也是带小札奇斯钦来看学堂的。
+@hideChars
+@char zhaqi.ynormal tint:white
+萨仁: 原来他叫札奇斯钦。
+@hide zhaqi
+@char zhaba.normal tint:white
+@char xiba tint:grey look:right
+zhaba: 是啊，希望犬子能在这里学到点实在的东西，等他长大了家里的事至少能放心交给他。
+@char zhaba tint:grey
+@char xiba.normal tint:white
+xiba: 虎父无犬子，二爷的儿子以后不愁没本事。只希望我家希中和的脑瓜子里别天天只想着怎么捣蛋。
+@hide zhaba
+@char xizhonghe.yyihuo tint:white
+@char xiba tint:grey
+xizhonghe: 老爹，你叫我？
+@char xizhonghe tint:grey
+@char xiba.normal tint:white
+xiba: 没有，玩儿去。
+@hide xizhonghe
+@char zhaba.happy tint:white
+@char xiba tint:grey look:right
+zhaba: 呵呵，孩子们嘛，总是要闹些腾的。
+zhaba: 不过，说回来，你听说贡王最近的新点子了吗？
+zhaba: 他要引进什么洋教育法，说是能让孩子们学到我们都没学过的东西。
+@char zhaba tint:grey
+@char xiba.yihuo tint:white look:right
+xiba: 噢？洋教育法？那不是说咱们的小子们都要学那些难懂的洋文了？
+@char zhaba.normal tint:white
+@char xiba tint:grey look:right
+zhaba: 是的，洋教育法。我听说还要学习一些新的数学技巧，这可比我们当年的算术复杂多了。
+罗布桑车珠尔点头，他的声音带着一丝玩笑
+@char zhaba tint:grey
+@char xiba.normal tint:white look:right
+xiba: 贡王他老人家还真是心思活络得很，引进这些新学问，这是要让咱们旗的孩子也走在前头一步了。
+xiba.happy: 不过，这数学听起来真是让人头大。
+希里萨嘎拉轻轻地笑了笑，眼中闪烁着一丝深思
+@char zhaba.happy tint:white
+@char xiba tint:grey look:right
+zhaba: 我倒希望他们多学点这个，好歹能算清楚一些日常的账目，别像某些茶馆里不知变通还总嚼舌根的老古董一样，两下算盘就要掐指一算。
+@hideAll
+@back CG/chaguan id:stage2
+@char laoban.dapenti
+此时茶馆老板应景地打了一个喷嚏，并喃喃自语
+laoban.laoban: 是谁在说我老头子坏话…
+;少东西
+
+
+@hideAll
+@back CG/chongzhengxuetang id:stage1
+@char zhaba tint:grey
+@char xiba.normal tint:white look:right 
+xiba: 说得好，别说那个老古董了，就连我们这些人确实有点不中用了。
+xiba.happy: 希望这些小狼崽们将来能比咱们厉害，至少不至于被自己未来的孩子瞧不起哈哈。
+希里萨嘎拉哈哈大笑，拍了拍罗布桑车珠尔的肩膀
+@hideChars
+
+@char xizhonghe.yhappy2 tint:white
+
+不远处，希中和带着一脸的调皮，正在一个不太起眼的角落里玩泥巴。他的衣服上沾满了泥点，不知是刚爬完树还是掏完鸟窝，总之一眼就能看出是刚梳好的头又被弄成一副十分奔放的样子。
+@char xiba.normal look:Right tint:white
+希里萨嘎拉转身一看自己儿子这副模样，轻轻地叹了口气，然后温和地说道
+@char xizhonghe tint:grey
+xiba: 希中和，别再弄脏衣服了，不是你嚷嚷着要来参观明天要入学的学堂的吗。
+
+@char xiba tint:grey
+@char xizhonghe.ynormal tint:white
+;少表情
+xizhonghe.yyihuo: 噢……
+
+
+@hide xiba
+@hideChars
+@back CG/book_prank id:stage1 clear:true time:0.35 hold:1.2 zoom:0
+希中和悄悄地走到札奇斯钦的身后，声音夸张而有些戏谑突然大声喊道
+xizhonghe: 你好啊，书呆子！
+@back CG/chongzhengxuetang id:stage1 clear:true time:0.35
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yangry look:Left tint:white
+zhaqi: 我不是书呆子，我叫札奇斯钦。
+札奇斯钦被吓了一跳，书差点掉到地上。他转过身来，看到希中和咧嘴笑着，眼睛里闪烁着狡黠的光芒。
+札奇斯钦皱了皱眉头，调整了一下情绪，然后认真地说
+@char xizhonghe.ynormal look:Right tint:white
+@char zhaqi.ynormal look:Left tint:grey
+xizhonghe: 嘿，妹子！你是从哪里来的？看起来不像附近的。
+希中和突然注意到新来的我，眼睛一亮，跑过来大声喊道
+萨仁: （我应该怎么回答他呢？如果说自己是被神父带来的会不会很奇怪？）
+
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy look:Left tint:white
+zhaqi: 别吓到她了，希中和。认识新朋友之前应该先好好介绍自己。
+札奇斯钦也走了过来，微微一笑，似乎想要缓和气氛
+@char xizhonghe.yhappy2 look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 我们刚刚可是已经认识过了，对吧？这个书呆子是札奇斯钦。
+希中和撇撇嘴，但还是接受了札奇斯钦的提醒，他向你伸出手
+
+@choice 坦白说出自己是神父带来的 goto:.坦白
+@choice 模糊带过，只说是来念书的 goto:.模糊
+@stop
+
+
+# 坦白
+@set SarenOrigin="honest"
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:grey
+萨仁: 我叫萨仁，就住在不远的那个教堂里，是神父让我提前来熟悉一下新环境的。他说，以后我就要在这里念书了。
+@char xizhonghe.ynormal look:Right tint:white
+xizhonghe: 萨仁……月亮？这名字挺好听啊。
+@char xizhonghe.ynormal look:Right tint:grey
+萨仁: 这个名字是神父给我的……不对，其实不是神父取的。
+@char xizhonghe.yyihuo look:Right tint:white
+xizhonghe: 嗯？什么意思？
+@char xizhonghe look:Right tint:grey
+@unlock Tips/010
+; @bgm 胸针主题 fade:1.5
+@char guanggao.xiongzhen position:0,-2 scale:0.72
+@sfx 胸针铃 volume:0.8
+@ach ACH_BROOCH_FOUND
+; 占位符：胸针道具特写（字迹磨淡） - 见 CG需求_全篇汇总.md
+萨仁: 神父说，他捡到我的时候，这枚胸针就一直戴在我身上。这个名字是神父看到我胸针上的字才这么叫我的。
+@hide guanggao
+@char xizhonghe.yhappy2 look:Right tint:white
+xizhonghe: 胸针？让我看看！
+@char xizhonghe look:Right tint:grey
+萨仁: 只是……上面的字迹已经被磨淡了，神父说只能依稀辨认出“萨仁”两个字。
+@char xizhonghe.ynormal look:Right tint:white
+xizhonghe: 那你还记得去教堂之前的事吗？
+@char xizhonghe.ynormal look:Right tint:grey
+萨仁: 我…不记得了……
+@char xizhonghe.yhappy look:Right tint:white
+xizhonghe: 说不定你其实是什么贵族之后，或者这胸针藏着什么秘密！
+@char xizhonghe look:Right tint:grey
+@char zhaqi.ynormal look:Left tint:white
+zhaqi: 你还是别胡乱猜测了……
+@char xizhonghe look:Right tint:grey
+@char zhaqi.ynormal look:Left tint:grey
+我轻轻捏住胸针，像是想透过它抓住什么记忆，然而脑海深处依旧一片模糊。
+@bgm 草原之心 fade:1.5
+@back CG/chongzhengxuetang id:stage1
+@goto .同学初识
+
+# 模糊
+@set SarenOrigin="vague"
+萨仁: 我叫萨仁，之后会在这边念书，今天只是提前过来看看。
+xizhonghe: 萨仁……月亮？这名字挺好听啊。
+zhaqi: 你刚刚说的是“萨仁”？
+; @bgm 胸针主题 fade:1.5
+; @char guanggao.xiongzhen position:0,-2 scale:0.72
+@sfx 胸针铃 volume:0.8
+; 占位符：胸针道具特写（字迹磨淡） - 复用，见 CG需求_全篇汇总.md
+萨仁: 嗯，其实……这个名字是刻在我胸针上的。
+xizhonghe: 哎哎哎！胸针？拿出来给我们看看呗！
+萨仁: 上面的字已经有点模糊了……神父说，只能勉强辨认出“萨仁”两个字。
+xizhonghe: 神父？嗨算了，管你是谁，以后咱们就是同学了。
+萨仁: 嗯…
+@hide guanggao
+
+@bgm 草原之心 fade:1.5
+@back CG/chongzhengxuetang id:stage1
+
+# 同学初识
+@char xizhonghe.yhappy look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 喂，书呆子，你还记得我吗？是我，希中和，我们见过的。
+xizhonghe: 你真的喜欢读这么多书吗？不觉得无聊吗？
+不等札奇斯钦回答，忍不住又加了一句
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yangry look:Left tint:white
+zhaqi: 我喜欢读书，书里的东西可有意思了。比如远方的国家、奇妙的动物，还有英雄的故事。
+zhaqi: 难道你不想知道这些吗…？
+zhaqi.ynormal: 算了，跟你说也不明白。
+@char xizhonghe.yhappy2 look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 得了吧，说得跟真的一样。
+@char xizhonghe.yhappy2 look:Right tint:grey
+@char zhaqi.yhappy look:Left tint:white
+zhaqi: 萨仁觉得呢？
+@char zhaqi look:left tint:grey
+萨仁: …我？嗯…其实在教堂里，神父经常讲述遥远地方的故事，但总觉得那些都太遥不可及。
+萨仁: 除了在教堂的生活，我还没有去过别的地方。
+
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 没去过别的地方？你的家人不会带你到处玩吗？
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:white
+zhaqi: （捅了捅希中和的腰）
+@spawn ShakeCharacter params:xizhonghe,1,,,,,true,false
+萨仁: 我…没有父母的记忆，我...我其实记不得去教堂之前的事情。
+萨仁: 只知道自己是被神父在街上捡到的，他把我带到了教堂。那里成了我唯一记得的家。
+@char xizhonghe.yyihuo look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 对...对不起，你一定很不容易吧。
+@char xizhonghe look:right tint:grey
+萨仁: 没关系，你没有冒犯到我，其实神父很好，还告诉我很多关于这个世界的美好事物。
+萨仁: 虽然没有以前的记忆，但教堂就是我的家。虽然不是很多，但神父平时会教我们读书识字，也给了我希望。
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy2 look:Left tint:white
+zhaqi: 看来这位新朋友并不像某些人那样漠视学识。这么说不知道神父有没有和你讲过。
+zhaqi: 有一本书里写到了一个遥远的国度，那里的人们可以和鸟儿一样飞翔。他们拥有一种特殊的装置，叫做“飞行器”，能让他们在空中自由翱翔。
+札奇斯钦，看着你的眼神里满是惊奇，笑了笑
+@char zhaqi look:Left tint:grey
+萨仁: 真的吗？人真的可以飞？
+@char zhaqi look:Left tint:white
+zhaqi.ynormal: 是的，还有更多奇妙的事情。比如有一种动物，叫做"独角兽"，据说它们是吉祥的象征，只在月光下出现。
+@char zhaqi look:Left  tint:grey
+萨仁: 独角兽……
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 别说那些没听说过的，讲个我们身边的呗。
+希中和听得有些懵，但为了融入大家，赶紧插嘴道
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy look:Left tint:white
+; 占位符：札奇斯钦朗诵蒙古诗歌特写 - 见 CG需求_全篇汇总.md
+zhaqi: 天为蒙古人传下了人种，使蒙古人得以繁衍兴旺。远祖博尔贴赤那的子孙，撒遍了沙漠的海洋。
+zhaqi: 天为蒙古人培育了五畜，使蒙古人生存有了保障。草原上布满牛马驼羊，感谢天恩浩荡…
+札奇斯钦微微一笑，这是他与人交流时少有的温柔表情，那样子就像是他与书本之间独有的情感。
+他缓缓打开一本书，翻到一篇特别的章节，那是一种罕见的沉静和专注，仿佛整个世界在这一刻都静止了。
+开始朗读其中的一个故事时，他的声音温柔而富有感染力，每个字都仿佛轻轻地跳跃着，带有一种不可言喻的魅力。
+@back CG/chongzhengxuetang id:stage1
+
+@char xizhonghe.yhappy look:Right tint:white
+@char zhaqi look:Left tint:white
+我和希中和坐在地上，他两眼睁得大大的，听得津津有味。札奇斯钦的声音随着故事渐渐地在他心中回响，描绘着草原上的广阔和牲畜的丰盛。
+心中不由得升起一种新的尊敬和好奇。他原以为自己对这位书呆子般的同龄人不过尔尔，现在却发现札奇斯钦像是一本未曾真正翻开的书，充满了未知和惊喜。
+@char xizhonghe look:Right tint:white
+@char zhaqi look:Left tint:grey
+@spawn ShakeCharacter params:xizhonghe,3,,,,,false,true
+xizhonghe: 书呆子！那故事真是太厉害了！想象一下，整个草原都是我们的，到处都是牛马驼羊。
+希中和眼中闪烁着兴奋的光芒，他跳起来，拍手称赞道
+他的眼神里充满了惊奇和敬佩，但很快希中和调皮的本性又占了上风，他做了一个搞怪的表情
+xizhonghe: 书呆子，你说如果我们去草原，是不是我可以骑马赶羊，而你就在旁边做个记账的？你肯定能算得清清楚楚，每头羊吃了几口草！
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:white
+zhaqi: 好啊，那你可要保证不让羊跑丢了，不然你可得向我解释，为什么数字不对头了。
+札奇斯钦被逗笑，轻轻推了希中和一下，笑着回应
+@char zhaqi tint:grey
+萨仁: 哈哈
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 笑什么。比就比，谁怕谁。不过我告诉你，老爹说过，我可是草原上的小王子，马儿和羊都听我的话。
+希中和稍有不满地挑挑眉，眼里闪着星星一样的光看着札奇斯钦
+@hideChars
+@char xiba.happy tint:white
+话音刚落，背后突然传来一个低沉的声音——
+xiba: 哦？草原小王子？怎么没听你跟我提过？那你昨天怎么还被王二娘家的羊追着跑，最后还得让你母亲善后？
+空气突然安静了两秒。
+@char xiba tint:grey
+萨仁: 哈哈。
+@hideChars
+@char xizhonghe look:Right tint:grey
+@char zhaqi look:Left tint:white
+zhaqi: 咳咳。
+@char xizhonghe.yhaipa look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 老爹！老爹爹！你听错了！你误会了！我刚才是说我是……我是未来的草原小王子，现在还在学习阶段！
+@hideChars
+@char xiba.happy tint:white
+xiba: 哦~ 那是我刚才听岔了？行，那你今天就先把字帖抄完，权当锻炼你的王子之道。
+@hide xiba
+@char xizhonghe look:Right tint:grey
+@char zhaqi.yhappy2 look:Left tint:white
+zhaqi: 小王子，期待看你驾驭草原的那一天。希望你不只是在爬树掏鸟窝上有天赋。
+@char xizhonghe.yangry look:Right tint:white
+@char zhaqi look:Left tint:grey
+xizhonghe: 就这么说定了！等着瞧吧，书呆…啊不，札奇斯钦，我一定会让你大吃一惊的。
+希中和学着大人模样把双手盘在胸前，仿佛已经在草原上建立了他们的小王国
+就这样，希中和意外地发现札奇斯钦似乎比书中的故事还要精彩，而札奇斯钦也发现希中和的笑声比书页翻动的声音更能带来满足感。
+
+@hideChars
+@back CG/chongzhengxuetang_huanghun id:stage1
+; 占位符：崇正学堂门前夕阳 - 见 CG需求_全篇汇总.md
+@char xiba look:Right tint:white
+@char zhaba.normal look:Left tint:white
+随着太阳慢慢西沉，学堂的影子渐渐拉长，罗布桑车珠尔和希里萨嘎拉站在一旁，看着他们的儿子和我们。
+@char xiba tint:grey
+zhaba.happy: 看来，我们明天可以晚起一点，孩子们肯定累得早早睡了。
+罗布桑车珠尔转向希里萨嘎拉，眼神中带着戏谑
+@char xiba.happy tint:white
+@char zhaba tint:grey
+xiba: 是啊，只要不用再哄他们听故事入睡，我愿意每天都带他来这儿。
+@char zhaba.happy tint:white
+说着两位父亲相视而笑。
+
+@hideChars
+@hidePrinter 
+@back CG/stage2 id:stage2
+;图片→翌日 开学典礼
+@back CG/xuetang id:stage2
+第二天。
+崇正学堂的校门前热闹非凡，家长们期待地聚集在一旁。
+大堂内装饰华丽，红色的锦旗与灯笼高高悬挂，气氛热烈而庄重。闻铃，学生齐集讲堂就坐。
+与此同时，王爷福晋上讲堂，学生们起立，行礼鞠躬。
+校长和什格巴图首先登上讲台，身着典雅的蒙古族长袍马褂，神情庄重而严肃
+@unlock Tips/024
+@char xiaozhang
+xiaozhang: 今日，崇正学堂之开学，乃承载先祖之伟业，开创未来之希望。
+xiaozhang: 我们立志崇武尚文，意在培养德才兼备之人才。
+xiaozhang: 崇武，以锻强健体魄，守护家国；尚文，以弘学识渊博，修身齐家。
+xiaozhang: 吾等学堂，汇集天下英才，旨在正风移俗，引领新风尚，开创繁荣昌盛之未来。
+xiaozhang: 苍穹浩瀚，大地厚德，天赐我族辽阔疆域，吾等子孙繁衍不息。
+xiaozhang: 先祖之血脉，流贯于茫茫草原，庇佑我族世代昌盛。天之恩泽，无穷无尽，赐我五畜，保障吾族生计丰足。
+xiaozhang: 此恩德深重，我辈当铭记于心，永志不忘。
+xiaozhang: 学子们，汝等肩负重任，宜珍惜今日之机遇，刻苦学习，发奋图强。
+xiaozhang: 愿我崇正学堂，犹如旭日东升，光耀草原，培育无数栋梁之才，为我族振兴奠基，富强贡献力量。
+@hide xiaozhang
+@char gongwang.happy tint:white
+随后，筹办学堂的关键人物贡桑诺尔布王爷走上讲台，他的脸上带着愉悦的微笑，眼神中透露出坚定与自豪。
+gongwang: 各位尊贵的来宾，亲爱的学子们，今日我等齐聚于此，共庆崇正学堂开学，心中实感无限欣慰。
+gongwang: 我虽身居王爵，享尽荣华，可以说没有什么不如意的事情，然未有今日之欢愉。
+gongwang: 盖因我目睹我族子弟，今朝得入新式学堂，受现代教育之滋养，将来每个人都会担当起恢复成吉思汗伟业的责任，我心欣喜若狂。
+gongwang: 感谢天恩，赐我蒙古子弟聪慧才智，使得兴办此崇正学堂。
+gongwang: 今我辈所行之举，正为光耀先祖之伟业，振兴我族之繁荣。此学堂之立，意在崇武尚文者。
+gongwang: 自学堂创立十八载，诚非一朝一夕之功，赖诸位贤士协力同心。
+gongwang: 今日之盛会，乃我辈励精图治之开端。愿我学子，珍惜此良机，勤奋学习，将来担当起光复我族荣光之重任。吾深信，汝等皆能承先启后，光耀我蒙古之未来。
+gongwang: 正如这所学堂创始之初吾之初心： “崇武尚文，无非赖尔多士，正风移俗，是所望于群公”。
+贡桑诺尔布意犹未尽，即兴赋诗一首，声音铿锵有力
+gongwang: 朝廷百度尽维新，藩属亦应教化均。
+gongwang: 崇正先从端士习，兴才良不愧儒珍。
+gongwang: 欣看此日峥嵘辈，期作他年柱石臣。
+gongwang: 无限雄心深企望，养成大器傲强邻。
+@hide gongwang
+@char xiaozhang
+在典礼的最后，校长和什格巴图宣布了学堂的优惠政策
+xiaozhang: 为鼓励更多学生就读，学堂将免费提供食宿和学习用品。
+xiaozhang: 住校生每日提供半斤肉食和一顿面饭，离校10里以内的女生，早晚上学回家都用花篷轿车接送。
+xiaozhang: 毕业生将由公费保送升学或留学，不愿升学者留旗内重用。希望这些措施能够帮助更多家庭，让我们的学堂培养出更多的人才。
+@hideChars
+@char jiazhang.2
+家长甲: 这等好事，真是天大的恩惠啊！他刚刚说什么？免费食宿？还提供学习用品？！
+@hide jiazhang
+@char jiazhang.3
+家长乙: 是啊，这不正是我们这些老百姓梦寐以求的良机。我儿子以后在这儿念书，将来前途定是无量不愁吃穿喽。
+@hide jiazhang
+@char jiazhang.4
+家长丙:  不过，免费之事，常常多有猫腻。也不知道真像校长所言，毫无隐患？
+@hide jiazhang
+@char jiazhang.2
+家长甲: 我看你是担心过头了，我听说这和什格巴图校长可是个非常严厉、说话简练的老师。
+家长甲: 所有不听话的混世魔王在他课上都能变成温顺的小羊羔，更别提有谁敢在他的课堂上随便打岔了。
+家长甲: 我家那个窝里横老大，刚入学那会曾打断过他讲课，也没讨到什么好处，更别提还有无瑕的珍宝大人搁那儿呢。
+@hide jiazhang
+@char jiazhang.3
+家长丁: 这话倒是说得有道理。此学堂气派非凡，希望我家那小子在这里学有所成吧。
+家长丁:  孩子们的事，就不要操心太多，交给他们吧。
+家长丁拍了拍家长丙的肩膀，笑道
+家长们一边交谈，一边望向即将进入崇正学堂的子弟们，眼中满是希望与期许。
+
+@hideChars
+@char xizhonghe.ynormal look:Right tint:white
+@char zhaqi.ynormal look:Left tint:grey
+xizhonghe.yhappy: 札奇斯钦，听说每天还有半斤肉，看你现在这么瘦，不知道以后毕业那会会不会变成个胖子？
+希中和凑近札奇斯钦，眼中闪烁着调皮的光芒，小声说道
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 吃东西是为了让我们有精力好念书，不是用来喂猪的。
+札奇斯钦微微皱眉，转头看了希中和一眼，语气平静
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 哎呀，别这么严肃嘛。不觉得这里条件比别的地方听起来要好很多吗？我可是巴不得每天被当成猪样，那样才有肉吃！
+希中和撇了撇嘴，故作无辜地说道
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 你开心就行。
+札奇斯钦淡淡地回应
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: 切，书呆子就是书呆子，有肉吃还不高兴。那你是不是还打算天天抱着书，饭都不吃了？
+希中和眼珠一转，继续调侃
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 读书是好事，忘了吃饭可不是。
+札奇斯钦依旧保持冷静
+@char xizhonghe tint:grey
+@char zhaqi tint:grey
+萨仁: (这家伙倒是挺有意思，刚到学堂第二天，就已经没了半点拘谨，压根儿没把新环境当回事，话里话外尽是调侃，倒像是天生就该待在这儿似的。)
+萨仁: (可相比之下，札奇斯钦这家伙的反应也太淡定了吧，脸上几乎没什么波动，仿佛这些话从他耳边飘过去，连个水花都没溅起。)
+萨仁: (可就是这样两个性格迥然不同的人，一唱一和，竟出奇地自然，难道他们不是刚认识，而是早就一起闹腾在一起的老朋友？)
+萨仁: 看来希中和同学是巴不得变成猪咯？
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: 那是！有肉吃才是福气，我才不想瘦巴巴的，像个书呆子似的！
+xizhonghe: 我猜以后你肯定天天待在学堂图书馆里啃书，然后变成图书馆里的幽灵。
+希中和立刻对上话头，摆出一副自豪的样子
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: 学堂的条件是为了学子们专心学习，不是变成什么幽灵。
+札奇斯钦抿了抿嘴，略带不耐地说道
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 嘿嘿，那我们以后就是同学了，有什么不懂的你能教教我不？
+希中和眼珠一转地眨了眨眼，笑着说
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: 只要你真心学习，我会尽力。
+札奇斯钦微微点头，语气淡然
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 放心吧，书呆子。咱俩要是合作，以后学堂里的“崇正双杰”还不是手到擒来！你教我学问，我教你怎么玩，怎么样？
+希中和见札奇斯钦依旧冷淡，嘴角扬起一抹笑意，继续调侃
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 但愿如此。
+札奇斯钦轻轻点头，并没有反对，语气中带着一丝不易察觉的柔和
+@tipUpdate 003 content:"札奇斯钦|人物|崇正学堂学生，沉稳好学，手里总握着书本。面对希中和的胡闹保持冷静，却也没有拒绝他提出的『崇正双杰』搭档计划。看似冷淡，语气中其实带着一丝不易察觉的柔和。"
+@tipUpdate 004 content:"希中和|人物|崇正学堂的淘气鬼，初次见面就朝萨仁扔泥弹丸。虽然调皮捣蛋，却主动提出和札奇斯钦组成『崇正双杰』——他教玩、札奇斯钦教学问。看来并不只是个只知道闹的孩子。"
+@hideChars
+@back CG/school_anthem id:stage2 clear:true time:0.35 hold:1.2 zoom:0
+（音乐）校歌响起
+
+就在他们谈话刚结束时，前方突然响起了乐队伴奏的音乐，悠扬的旋律回荡在学堂的上空，前辈们齐声唱起校歌
+@hide yujieqing
+唯我学校，创自有清；悠远历史，灿烂光荣；八方稚子，遐迩来同；如沾花雨，如作春风。
+师资造就，启迪万方；教育兴隆，文化发扬；阴山苍苍，锡水漾漾；“崇正”之名，山高水长。
+@hide yujieqing
+@back CG/xuetang id:stage2 clear:true time:0.35
+@char xizhonghe look:Right tint:white
+@char zhaqi.ynormal look:Left tint:white
+@spawn ShakeCharacter params:zhaqi,2,,,,,true,false
+希中和听着校歌，眼中闪烁着兴奋的光芒，轻轻推了推札奇斯钦
+@char zhaqi look:left tint:grey
+xizhonghe: 书呆子，这校歌还挺带劲儿！
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 嗯，“崇正”之名，山高水长……
+札奇斯钦点了点头，眼中也浮现出一丝认同
+@char xizhonghe.yhappy tint:white
+@char zhaqi.yhappy tint:grey
+xizhonghe: 听着还挺唬人的啊。这学堂好像有点意思，你说是吧，书呆子？
+@char xizhonghe tint:grey
+@char zhaqi.yhappy tint:white
+札奇斯钦轻轻一笑，并未作出回答。
+@char zhaqi tint:grey
+我在旁边听着，不由得轻轻摇头。
+萨仁: （说实话，他们这股兴致勃勃的样子虽然挺感染人，但我实在搞不懂他干嘛这么在意校歌。）
+萨仁: （不过，看着希中和那样子，说不定他真能给这歌折腾出点新花样来。）
+@char zhaqi tint:grey
+@char xizhonghe pos:45,0 tint:white
+xizhonghe:  喂，你觉不觉得这校歌有点太规矩了？
+希中和又凑近了一些，眨了眨眼睛
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: 什么意思？
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 就是说吧，我们是不是可以……稍微加点自己的风格？
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: 你是说……？
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+@spawn ShakeCharacter params:xizhonghe,3,,,,,false,true
+xizhonghe: 嗯哼，比如“唯我学校，吃肉为荣；八方猪仔，遐迩来同”，怎么样？
+希中和神秘地笑了笑，做了个夸张的动作
+@char xizhonghe tint:grey
+萨仁: 还真敢改啊。这要是被先生听到，非得让你抄校规不可。
+@char xizhonghe  tint:white
+xizhonghe: 这有什么好怕的。
+@char xizhonghe tint:grey
+@char zhaqi.yhappy tint:white
+@spawn ShakeCharacter params:zhaqi,2,,,,,false,true
+zhaqi.yhappy: 咳，咳
+zhaqi.ynormal: 你的想法……挺独特的，但我拒绝。
+札奇斯钦差点没憋住笑，假装咳嗽两下掩饰尴尬
+@char xizhonghe.yyihuo pos:30,0 tint:white
+@char zhaqi tint:grey
+xizhonghe: 欸～扫兴。行吧，那我就勉为其难陪你听原版好了。
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: ……
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: 你说毕业的时候是不是就该轮到我们唱毕业歌了，书呆子。
+希中和拍了拍札奇斯钦的肩膀
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 前提是……你能顺利毕业。还有记住，我叫札奇斯钦。
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: 你小子怎么说话的？
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: 实话实说。
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: 啊～对，对，札奇斯钦
+@hideChars
+校歌落幕，铃声响起，总教习缓步走下讲台。学生们立刻起立，齐整地鞠躬行礼。紧接着，我们这些新生与前辈们相对而立，按照惯例互相鞠躬致意。
+散场时，助理先生挨个发了一本蓝色线装小册子——崇正学堂学则，民国十二年修订版，摸着厚实，装订坚固。
+@unlock Tips/037
+@unlock Tips/043
+@back CG/stage2 id:stage2
+开学典礼结束后，学生们三三两两地走出会场，低声交谈着各自的感想。
+@back CG/xuetang id:stage2
+@bgm 替换满洲娘 fade:1.5
+@char yujieqing.yhappy2 tint:white
+就在这时，一位前辈姐姐迎面走来。她的笑容明朗，如同洒进晨雾的阳光，温暖而耀眼，瞬间吸引了不少人的目光。
+她步履轻快地走向札奇斯钦，目光一转，又看到了站在一旁的希中和。
+
+@char yujieqing.yhappy2 tint:white
+女孩: 札奇斯钦，恭喜入学！感觉怎么样？
+@char zhaqi.ynormal tint:white
+@char yujieqing tint:grey
+zhaqi: 嗯，还不错。
+札奇斯钦点了点头，语气温和了些
+@hide zhaqi
+@char xizhonghe.yhappy2 look:Right tint:white
+@char yujieqing look:Left tint:grey
+
+xizhonghe: 哇，札奇斯钦，你们认识吗？你好你好，我叫希中和！
+希中和看到这个像太阳一样温暖的女孩儿，眼睛一亮，立刻跑过去，笑得灿烂
+@char xizhonghe tint:grey
+@char yujieqing.ynormal tint:white
+@unlock Tips/017
+yujieqing: 你好，希中和。我是札奇斯钦的姐姐，叫我于洁清就好。
+@char yujieqing tint:grey
+萨仁: (这姐姐气质真特别，怪不得希中和这家伙眼睛都亮了。)
+@char xizhonghe.yhappy tint:white
+@char yujieqing tint:grey
+xizhonghe: 洁清姐姐，你刚才唱校歌时声音可真好听！你是不是在学堂里超受欢迎那种？
+希中和眼中闪烁着光芒，急忙说道
+@hide yujieqing
+@char zhaqi.yyihuo look:Left tint:white
+@char xizhonghe look:Right tint:grey
+zhaqi: 这你都能听出来谁唱的？
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: 书呆子别管。
+@hide zhaqi
+@char yujieqing.yhappy2 look:Left tint:white
+@char xizhonghe look:Right tint:grey
+yujieqing: 哈哈，你这位朋友嘴真甜。不过你刚入学，有什么需要帮忙的尽管问我。
+于洁清笑得更灿烂了
+@char yujieqing tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: 好好好，那你能教我唱歌吗？你声音真的很好听！
+希中和脸上满是兴奋，连连点头
+@char xizhonghe tint:grey
+萨仁: (这家伙真是脸皮厚得可以，刚见面就开始套近乎了。)
+@hide xizhonghe
+@char zhaqi.ybeishang tint:white
+zhaqi: 姐，希中和他刚才还说你唱的是‘唯我学校，吃肉为荣’…
+札奇斯钦在一旁看着，试图插话
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+@spawn ShakeCharacter params:xizhonghe
+xizhonghe: 喂！别乱说话啊。
+@char xizhonghe tint:grey
+萨仁: 怎么一下就急了？心里有鬼？
+@hide xizhonghe
+@char zhaqi.ybeishang tint:white
+zhaqi: …油嘴滑舌。
+@char yujieqing.ynormal tint:white
+@char zhaqi tint:grey
+yujieqing: 可他都叫我姐姐了，我怎么能不管呀。
+@hide zhaqi
+@char xizhonghe.yhappy look:Right tint:white
+@char yujieqing look:Left tint:grey
+xizhonghe: 对对对，洁清姐姐，我就是逗札奇斯钦玩儿呢，他那脸一天到晚像谁欠他钱一样。
+@hide xizhonghe
+@char zhaqi.yangry tint:white
+zhaqi: 你还让我跟你一起唱吃肉为荣。
+札奇斯钦皱了皱眉，语气略显无奈
+@hide zhaqi
+@char xizhonghe look:Right tint:white
+xizhonghe.yhaipa: 我错了我错了！以后绝对不胡说了！
+xizhonghe.yhappy2: 不过，洁清姐姐，说好以后教我唱歌了哦！
+@char yujieqing.ynormal tint:white
+@char xizhonghe tint:grey
+yujieqing: 行，包在我身上。
+@char yujieqing tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: 太好了！那我以后就跟着你学，肯定不偷懒！
+@char yujieqing.ynormal tint:white
+@char xizhonghe tint:grey
+yujieqing: 有不懂的随时来问我。
+@char zhaqi.ybeishang pos:45,0
+@char xizhonghe pos:15,0 tint:white
+xizhonghe: 好嘞，那我可就真不客气啦。
+yujieqing: 没问题。
+希中和满怀期待地点头，眼中闪烁着对未来的憧憬。而札奇斯钦则在一旁，虽然依旧保持着冷静的神情，但眼底多了一丝温柔的光彩。
+@hideChars
+@back CG/three_shadows id:stage1 clear:true time:0.35 hold:2.0 zoom:0
+; 占位符：崇正学堂门前夕阳（复用） - 见 CG需求_全篇汇总.md
+我们三人一同走出学堂，迎着夕阳的余晖，仿佛踏上了一条充满未知的旅程。影子在金色的阳光下被拉得修长，交织在一起。
+@ach ACH_CH1_CLEAR
+@goto stage3
+@stop

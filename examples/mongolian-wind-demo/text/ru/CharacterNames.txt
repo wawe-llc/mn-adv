@@ -1,0 +1,18 @@
+biligema: Билигмаа
+changkea: Постоянный посетитель A
+changkeb: Постоянный посетитель B
+changkec: Постоянный посетитель C
+du: Ду Дуобо
+fujin: Княгиня
+gongwang: Князь Гунсаннорбу
+heyuan: Кавахара Мисако
+laoban: Хозяин чайной
+tana: Нараа
+xiaozhang: Хэшиг-Бату
+xiba: Ширисахра
+xinke: Новый посетитель A
+xizhonghe: Си Чжунхэ
+yang: Ян Дэсинь
+yujieqing: Юй Цзецин
+zhaba: Лубсанчойжор
+zhaqi: Загчидшичин

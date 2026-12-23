@@ -1,0 +1,228 @@
+[project]
+title = "Mongolian Wind: Chongzheng Academy (Demo)"
+title_zh = "蒙古之风 崇正学堂篇（试玩版）"
+title_ja = "モンゴルの風 ― 崇正学堂編 ―（体験版）"
+save_dir = "mn-adv-demo"
+start_script = "Stage1"
+scripts = ["Stage1", "stage3"]
+locales = ["zh-Hans", "ja", "en", "ru", "mn-Mong", "mn-Cyrl"]
+default_locale = "zh-Hans"
+demo_mode = true
+iap_product_id = "full_unlock"
+
+[fonts]
+cjk = "assets/fonts/NotoSansSC-Regular.otf"
+cyrillic = "assets/fonts/LiberationSans.ttf"
+mongolian = "assets/fonts/NotoSansMongolian-Regular.ttf"
+
+[[characters]]
+id = "biligema"
+display_name = "毕力格玛"
+baked_right = true
+
+[[characters]]
+id = "changkea"
+display_name = "常客a"
+baked_right = true
+
+[[characters]]
+id = "changkeb"
+display_name = "常客b"
+baked_right = true
+
+[[characters]]
+id = "changkec"
+display_name = "常客c"
+baked_right = true
+
+[[characters]]
+id = "du"
+display_name = "笃多博"
+baked_right = false
+
+[[characters]]
+id = "fujin"
+display_name = "福晋"
+baked_right = true
+
+[[characters]]
+id = "gongwang"
+display_name = "贡桑诺尔布"
+baked_right = false
+
+[[characters]]
+id = "guanggao"
+display_name = ""
+baked_right = false
+
+[[characters]]
+id = "heyuan"
+display_name = "河原操子"
+baked_right = true
+
+[[characters]]
+id = "jiazhang"
+display_name = ""
+baked_right = false
+
+[[characters]]
+id = "laoban"
+display_name = "茶馆老板"
+baked_right = true
+
+[[characters]]
+id = "tana"
+display_name = "娜仁"
+baked_right = false
+
+[[characters]]
+id = "xiaozhang"
+display_name = "和什格巴图"
+baked_right = false
+
+[[characters]]
+id = "xiba"
+display_name = "希里萨嘎拉"
+baked_right = false
+
+[[characters]]
+id = "xinke"
+display_name = "新客a"
+baked_right = false
+
+[[characters]]
+id = "xizhonghe"
+display_name = "希中和"
+baked_right = false
+
+[[characters]]
+id = "yang"
+display_name = "杨德新"
+baked_right = false
+
+[[characters]]
+id = "yujieqing"
+display_name = "于洁清"
+baked_right = false
+
+[[characters]]
+id = "zhaba"
+display_name = "罗布桑车珠尔"
+baked_right = false
+
+[[characters]]
+id = "zhaqi"
+display_name = "札奇斯钦"
+baked_right = false
+
+[backgrounds]
+"stage1/CG/book_prank" = "assets/backgrounds/stage1_CG_book_prank_daf10dab8de3.webp"
+"stage1/CG/caoyuan" = "assets/backgrounds/stage1_CG_caoyuan_41dfad8b93ba.webp"
+"stage1/CG/chongzhengxuetang" = "assets/backgrounds/stage1_CG_chongzheng_7ccab4a78def.webp"
+"stage1/CG/chongzhengxuetang_huanghun" = "assets/backgrounds/stage1_CG_chongzheng_d1e9a5264807.webp"
+"stage1/CG/dongqingniao" = "assets/backgrounds/stage1_CG_dongqingni_eea370b3432f.webp"
+"stage1/CG/gate_first_meeting" = "assets/backgrounds/stage1_CG_gate_first_cae3d24fb17a.webp"
+"stage1/CG/horse" = "assets/backgrounds/stage1_CG_horse_90be34a41f4e.webp"
+"stage1/CG/huanniao" = "assets/backgrounds/stage1_CG_huanniao_eb52f0b8f510.webp"
+"stage1/CG/lang" = "assets/backgrounds/stage1_CG_lang_084f28e77302.webp"
+"stage1/CG/shan" = "assets/backgrounds/stage1_CG_shan_dd2605697b4e.webp"
+"stage1/CG/steppe_mother" = "assets/backgrounds/stage1_CG_steppe_mot_95b36e8e8e46.webp"
+"stage1/CG/three_shadows" = "assets/backgrounds/stage1_CG_three_shad_4cc6dd765bf0.webp"
+"stage1/CG/xiongzhen" = "assets/backgrounds/stage1_CG_xiongzhen_a46306cb5627.webp"
+"stage1/CG/xuetang_huanghun" = "assets/backgrounds/stage1_CG_xuetang_hu_608becdee486.webp"
+"stage2/CG/chaguan" = "assets/backgrounds/stage2_CG_chaguan_cd01515fb9e2.webp"
+"stage2/CG/palace_promise" = "assets/backgrounds/stage2_CG_palace_pro_d28119670713.webp"
+"stage2/CG/school_anthem" = "assets/backgrounds/stage2_CG_school_ant_2d3c74d62434.webp"
+"stage2/CG/stage2" = "assets/backgrounds/stage2_CG_stage2_785a69749b4d.webp"
+"stage2/CG/wangfu" = "assets/backgrounds/stage2_CG_wangfu_0737d2bad2d2.webp"
+"stage2/CG/xuetang" = "assets/backgrounds/stage2_CG_xuetang_63396354a2ce.webp"
+"stage3/CG/anonymous_letter" = "assets/backgrounds/stage3_CG_anonymous__ae3eab91d8af.webp"
+"stage3/CG/book" = "assets/backgrounds/stage3_CG_book_b8695f65394d.webp"
+"stage3/CG/chaifang" = "assets/backgrounds/stage3_CG_chaifang_d6baf83c0061.webp"
+"stage3/CG/chaifang_inside" = "assets/backgrounds/stage3_CG_chaifang_i_3fe25bfd574e.webp"
+"stage3/CG/chaifang_passage" = "assets/backgrounds/stage3_CG_chaifang_p_3a9f376799fd.webp"
+"stage3/CG/chufang" = "assets/backgrounds/stage3_CG_chufang_a8b7cbf570a4.webp"
+"stage3/CG/classroom" = "assets/backgrounds/stage3_CG_classroom_495729d85cf7.webp"
+"stage3/CG/hidden_door" = "assets/backgrounds/stage3_CG_hidden_doo_ddc6571bff8a.webp"
+"stage3/CG/letter" = "assets/backgrounds/stage3_CG_letter_dc5dc7b73e60.webp"
+"stage3/CG/mishi" = "assets/backgrounds/stage3_CG_mishi_636596559f7e.webp"
+"stage3/CG/wall_poem" = "assets/backgrounds/stage3_CG_wall_poem_9126ed2b0ebc.webp"
+"stage3/CG/wolf_box" = "assets/backgrounds/stage3_CG_wolf_box_0c99a75d8ce3.webp"
+"stage3/CG/yesi" = "assets/backgrounds/stage3_CG_yesi_57318c284ab9.webp"
+"stage3/CG/zoulang" = "assets/backgrounds/stage3_CG_zoulang_6f138db5c19b.webp"
+
+[character_poses]
+"biligema/normal" = "assets/characters/biligema/normal.webp"
+"biligema/smile" = "assets/characters/biligema/smile.webp"
+"changkea/changkea" = "assets/characters/changkea/changkea.webp"
+"changkeb/changkeb" = "assets/characters/changkeb/changkeb.webp"
+"changkec/changkec" = "assets/characters/changkec/changkec.webp"
+"du/yangry" = "assets/characters/du/yangry.webp"
+"du/yaojiao" = "assets/characters/du/yaojiao.webp"
+"du/yhappy" = "assets/characters/du/yhappy.webp"
+"du/ynormal" = "assets/characters/du/ynormal.webp"
+"du/yyihuo" = "assets/characters/du/yyihuo.webp"
+"fujin/happy" = "assets/characters/fujin/happy.webp"
+"fujin/normal" = "assets/characters/fujin/normal.webp"
+"gongwang/angry" = "assets/characters/gongwang/angry.webp"
+"gongwang/happy" = "assets/characters/gongwang/happy.webp"
+"gongwang/normal" = "assets/characters/gongwang/normal.webp"
+"guanggao/xiongzhen" = "assets/characters/guanggao/xiongzhen.webp"
+"heyuan/happy" = "assets/characters/heyuan/happy.webp"
+"heyuan/normal" = "assets/characters/heyuan/normal.webp"
+"heyuan/yihuo" = "assets/characters/heyuan/yihuo.webp"
+"jiazhang/2" = "assets/characters/jiazhang/2.webp"
+"jiazhang/3" = "assets/characters/jiazhang/3.webp"
+"jiazhang/4" = "assets/characters/jiazhang/4.webp"
+"laoban/dapenti" = "assets/characters/laoban/dapenti.webp"
+"laoban/laoban" = "assets/characters/laoban/laoban.webp"
+"tana/normal" = "assets/characters/tana/normal.webp"
+"tana/yhappy" = "assets/characters/tana/yhappy.webp"
+"tana/ynormal" = "assets/characters/tana/ynormal.webp"
+"tana/yyihuo" = "assets/characters/tana/yyihuo.webp"
+"xiaozhang/angry" = "assets/characters/xiaozhang/angry.webp"
+"xiaozhang/normal" = "assets/characters/xiaozhang/normal.webp"
+"xiba/angry" = "assets/characters/xiba/angry.webp"
+"xiba/happy" = "assets/characters/xiba/happy.webp"
+"xiba/normal" = "assets/characters/xiba/normal.webp"
+"xiba/yihuo" = "assets/characters/xiba/yihuo.webp"
+"xinke/xinke" = "assets/characters/xinke/xinke.webp"
+"xizhonghe/yangry" = "assets/characters/xizhonghe/yangry.webp"
+"xizhonghe/yhaipa" = "assets/characters/xizhonghe/yhaipa.webp"
+"xizhonghe/yhappy" = "assets/characters/xizhonghe/yhappy.webp"
+"xizhonghe/yhappy2" = "assets/characters/xizhonghe/yhappy2.webp"
+"xizhonghe/ynormal" = "assets/characters/xizhonghe/ynormal.webp"
+"xizhonghe/yyihuo" = "assets/characters/xizhonghe/yyihuo.webp"
+"yang/yhappy" = "assets/characters/yang/yhappy.webp"
+"yang/ynormal" = "assets/characters/yang/ynormal.webp"
+"yang/ypa" = "assets/characters/yang/ypa.webp"
+"yang/yyihuo" = "assets/characters/yang/yyihuo.webp"
+"yujieqing/yangry" = "assets/characters/yujieqing/yangry.webp"
+"yujieqing/yhappy2" = "assets/characters/yujieqing/yhappy2.webp"
+"yujieqing/ynormal" = "assets/characters/yujieqing/ynormal.webp"
+"zhaba/happy" = "assets/characters/zhaba/happy.webp"
+"zhaba/normal" = "assets/characters/zhaba/normal.webp"
+"zhaqi/yangry" = "assets/characters/zhaqi/yangry.webp"
+"zhaqi/ybeishang" = "assets/characters/zhaqi/ybeishang.webp"
+"zhaqi/yhappy" = "assets/characters/zhaqi/yhappy.webp"
+"zhaqi/yhappy2" = "assets/characters/zhaqi/yhappy2.webp"
+"zhaqi/ynormal" = "assets/characters/zhaqi/ynormal.webp"
+"zhaqi/yyihuo" = "assets/characters/zhaqi/yyihuo.webp"
+
+[bgm]
+"友情羁绊" = "assets/audio/bgm/asset_bc8ca31c52fc.ogg"
+"替换满洲娘" = "assets/audio/bgm/asset_cc830a886f73.ogg"
+"草原之心" = "assets/audio/bgm/asset_1f6a62dc601b.ogg"
+"草原之心变奏" = "assets/audio/bgm/asset_389417c6f012.ogg"
+"荒城の月" = "assets/audio/bgm/asset_8fded1a28328.ogg"
+
+[sfx]
+"stage-douse" = "assets/audio/sfx/stage-douse.ogg"
+"单鸟翅膀" = "assets/audio/sfx/asset_c23624b6ec1c.ogg"
+"笔尖摩擦" = "assets/audio/sfx/asset_131b52059903.ogg"
+"胸针铃" = "assets/audio/sfx/asset_87d0ee6d7d8a.ogg"
+"雷声远" = "assets/audio/sfx/asset_d276738cfda8.ogg"
+"风草原" = "assets/audio/sfx/asset_6f3e4a08be5f.ogg"
+"鸟群振翅" = "assets/audio/sfx/asset_4620492f71db.ogg"
+"蜡烛点燃" = "assets/audio/sfx/asset_25eed1701fbf.ogg"
+"木门嘎吱" = "assets/audio/sfx/asset_89075b185526.ogg"

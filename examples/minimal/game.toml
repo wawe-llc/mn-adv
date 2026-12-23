@@ -1,0 +1,26 @@
+[project]
+title = "Minimal mn-adv Starter"
+title_zh = "mn-adv 最小示例"
+title_ja = "mn-adv 最小サンプル"
+save_dir = "mn-adv-minimal"
+start_script = "Stage1"
+scripts = ["Stage1"]
+locales = ["zh-Hans", "en", "ja", "mn-Mong"]
+default_locale = "en"
+demo_mode = false
+iap_product_id = "full_unlock"
+
+[fonts]
+cjk = "../mongolian-wind-demo/assets/fonts/NotoSansSC-Regular.otf"
+cyrillic = "../mongolian-wind-demo/assets/fonts/LiberationSans.ttf"
+mongolian = "../mongolian-wind-demo/assets/fonts/NotoSansMongolian-Regular.ttf"
+
+[[characters]]
+id = "guide"
+display_name = "Guide"
+baked_right = false
+
+[backgrounds]
+[character_poses]
+[bgm]
+[sfx]

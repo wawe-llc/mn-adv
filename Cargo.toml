@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mn-adv-script",
+    "crates/bevy_mesh_avatar",
+    "crates/mn-adv-asset-pack",
+    "crates/mn-adv-engine",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/wawe-llc/mn-adv"
+homepage = "https://github.com/wawe-llc/mn-adv"
+authors = ["WAWE LLC"]
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

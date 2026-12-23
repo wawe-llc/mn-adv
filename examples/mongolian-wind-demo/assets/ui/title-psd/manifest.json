@@ -1,0 +1,160 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "source_sha256": "936163a3b5eeb38ce32b3bedc4f8e162cdd126f0fe2aff2d05247913107b2f29",
+  "locales": {
+    "zh": [
+      {
+        "box": [
+          69,
+          523,
+          591,
+          611
+        ],
+        "text": "新游戏"
+      },
+      {
+        "box": [
+          69,
+          621,
+          591,
+          709
+        ],
+        "text": "继续"
+      },
+      {
+        "box": [
+          69,
+          719,
+          591,
+          807
+        ],
+        "text": "鉴赏室"
+      },
+      {
+        "box": [
+          69,
+          817,
+          591,
+          905
+        ],
+        "text": "设置"
+      },
+      {
+        "box": [
+          69,
+          915,
+          591,
+          1003
+        ],
+        "text": "退出"
+      }
+    ],
+    "ja": [
+      {
+        "box": [
+          69,
+          523,
+          591,
+          611
+        ],
+        "text": "ニューゲーム"
+      },
+      {
+        "box": [
+          69,
+          621,
+          591,
+          709
+        ],
+        "text": "ロード"
+      },
+      {
+        "box": [
+          69,
+          719,
+          591,
+          807
+        ],
+        "text": "鑑賞モード"
+      },
+      {
+        "box": [
+          69,
+          817,
+          591,
+          905
+        ],
+        "text": "設定"
+      },
+      {
+        "box": [
+          69,
+          915,
+          591,
+          1003
+        ],
+        "text": "終了"
+      }
+    ],
+    "mn": [
+      {
+        "box": [
+          57,
+          476,
+          177,
+          1022
+        ],
+        "source_text_layer": "图层 90",
+        "hover_flower_rotation_clockwise": -90,
+        "text_offset_x": 8
+      },
+      {
+        "box": [
+          197,
+          476,
+          317,
+          1022
+        ],
+        "source_text_layer": "图层 89",
+        "hover_flower_rotation_clockwise": -90,
+        "text_offset_x": 4
+      },
+      {
+        "box": [
+          337,
+          476,
+          457,
+          1022
+        ],
+        "source_text_layer": "图层 93",
+        "hover_flower_rotation_clockwise": -90,
+        "text_offset_x": 11
+      },
+      {
+        "box": [
+          477,
+          476,
+          597,
+          1022
+        ],
+        "source_text_layer": "图层 91",
+        "hover_flower_rotation_clockwise": -90,
+        "text_offset_x": 8
+      },
+      {
+        "box": [
+          617,
+          476,
+          737,
+          1022
+        ],
+        "source_text_layer": "图层 92",
+        "hover_flower_rotation_clockwise": -90,
+        "text_offset_x": 5
+      }
+    ]
+  }
+}

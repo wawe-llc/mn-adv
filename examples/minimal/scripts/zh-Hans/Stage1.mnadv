@@ -1,0 +1,15 @@
+; mn-adv 最小脚本示例
+# start
+guide: 欢迎使用 mn-adv 视觉小说 / ADV 引擎！
+guide: 编辑 examples/minimal/scripts/ 即可开始创作。
+@choice "继续" goto:.end
+@choice "用传统蒙文问好" goto:.mn
+@stop
+
+# mn
+guide: ᠰᠠᠢᠨ ᠪᠠᠢᠨ᠎ᠠ ᠤᠤ᠃
+@goto .end
+
+# end
+guide: 祝创作愉快！
+@stop

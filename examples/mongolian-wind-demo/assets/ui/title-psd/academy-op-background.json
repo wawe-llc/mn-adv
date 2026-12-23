@@ -1,0 +1,11 @@
+{
+  "source": "build/op-wind-academy/flow-assets/nanobanana-keyframes/15-academy-title-plate.jpg",
+  "source_sha256": "b013c3d6fb1b36e15174f591dcf02afa101271ad1948abcc4016cf7705d2c56d",
+  "asset": "rust-assets/ui/title-psd/academy-op-background.jpg",
+  "asset_sha256": "fb877ffcfbee78279a3c10451d500cc065e9a80284ec43e8919cb0f6f1d22f2b",
+  "size": [
+    1920,
+    1080
+  ],
+  "note": "Nano Banana 3 clean menu artwork; no baked Logo, menus or player overlays."
+}

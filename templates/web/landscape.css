@@ -1,0 +1,38 @@
+/* Dynamic height tracks the mobile address bar, including outside fullscreen. */
+html[data-mn_adv-phone] body {
+  height: 100vh;
+  height: 100dvh;
+}
+html[data-mn_adv-phone] #bevy {
+  width: 100% !important;
+  height: 100% !important;
+}
+html[data-mn_adv-phone] #loading {
+  font-size: clamp(16px, 4vmin, 24px);
+  touch-action: manipulation;
+}
+html[data-mn_adv-phone] #mn_adv-opening .screen {
+  width: min(100vw, 177.777778dvh);
+}
+/* Rotate the common container, not the canvas texture. The canvas thus has
+   real landscape layout dimensions and the OP and buttons share its axes. */
+@media (orientation: portrait) {
+  html[data-mn_adv-phone] body {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 100vh;
+    width: 100dvh;
+    height: 100vw;
+    transform-origin: top left;
+    transform: rotate(90deg);
+  }
+  html[data-mn_adv-phone] #mn_adv-opening .screen {
+    width: min(100vh, 177.777778vw);
+    width: min(100dvh, 177.777778vw);
+  }
+  html[data-mn_adv-phone] #mn_adv-opening button {
+    right: max(2%, env(safe-area-inset-bottom));
+    bottom: max(3%, env(safe-area-inset-left));
+  }
+}

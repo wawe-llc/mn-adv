@@ -1,0 +1,1206 @@
+@hideAll
+; 占位符：第二话章节封面"学堂二三事" - 见 CG需求_全篇汇总.md
+Chapter 2 A Few Tales from School
+@back CG/classroom id:stage3
+As the bell rings in the new term, light streams through the high windows into the spacious classroom, painting shafts of sunlight on the pale wooden floor.
+The new students file in, eager and anxious about the unknown, their gazes all drawn to the female teacher standing before the lectern.
+@unlock Tips/006
+@char heyuan
+The teacher in a kimono carries herself with dignity. Her gaze sweeps across the classroom, and her unfathomable calm puts some of the students under considerable pressure.
+heyuan: Students, welcome to Chongzheng Academy.
+heyuan: My name is Kawahara Misako. Here, we must not only acquire knowledge, but also learn to become responsible, self-disciplined people.
+heyuan: I am your teacher, Kawahara Misako, from Nagano, Japan.
+heyuan: Before we formally begin our lessons, I need to explain our school rules. Please follow them carefully.
+Her clear voice breaks the silence in the classroom
+heyuan: Without rules, there can be no order. You must maintain strict discipline during class. Speaking out of turn or interrupting explanations is not permitted.
+heyuan: Next, late arrivals and early departures will be strictly recorded and penalized accordingly.
+As Ms. Kawahara explains the strict rules one by one, Xi Zhonghe seems to feel a little suffocated, while the students nearby begin talking in hushed voices, looking somewhat tense.
+@hide heyuan
+; 发放手册：先完整展示递书画面，再显示旁白。
+@hidePrinter
+@back CG/book id:stage3 time:0.45 hold:2
+Xi Zhonghe and Jagchid Sechin exchange a subtle glance, neither saying a word. Ms. Kawahara picks up a stack of booklets from the lectern and hands them out to each of the seated students in turn.
+@back CG/classroom id:stage3 time:0.35
+@char heyuan
+heyuan: Each student will receive this school rules handbook. It sets out all the school rules in detail, including the schedule for the academic year, the division into terms, and the rules for days off.
+heyuan: Please read it carefully after you get home today, and treat it as a guide to your conduct.
+heyuan: If you have any questions or are having trouble adjusting, you can come to me. Aren't we all here to learn?
+@char heyuan.happy tint:white
+After handing out the school rules booklets, Ms. Kawahara gives a brief smile. It's faint, but she doesn't look as frightening as before.
+@camera offset:0,1.5 rotation:0 zoom:0.5 time:1
+I take the booklet and casually flip through it, still unable to resist sneaking a glance at her.
+Honestly, I wasn't expecting that. At first, I thought she was really cold, but now she suddenly says something like that... It's actually pretty gentle.
+@camera offset:0,0 rotation:0 zoom:0 time:1
+Her tone isn't exactly warm, but somehow, she sounds like she means it. I glance around and notice that everyone looks a little more relaxed than before.
+@hidechars
+@char xizhonghe.yhappy2 tint:white
+Xi Zhonghe even lets out a soft sigh, as though he can finally breathe a little easier.
+@hide xizhonghe
+@char heyuan
+Maybe she isn't actually that hard to approach? When that thought suddenly popped into my head, I felt less tense right away. I'm still a little nervous, but I don't seem to be quite so afraid of her anymore.
+@tipUpdate 006 content:"Kawahara Misako|Character|A female teacher from Nagano, Japan. Her reading of the school rules left everyone trembling, but after handing out the handbooks, she actually smiled—only faintly, but enough to make her seem a little less unapproachable. She said, 'If you have any questions, you can come to me,' and sounded like she meant it."
+
+;做一个滚动形式的
+@hide heyuan
+@resetText
+@printer Fullscreen
+Section 1 — Purpose
+Geography — China, foreign countries
+Article 1 — To develop knowledge, strengthen the body, cultivate noble character, and lay the foundation for virtue and uprightness.
+Section 2 — Courses and Academic Year
+Article 2 — The ordinary course was originally established for young, bright students to study; the advanced course was subsequently established for graduates to enter; a specialized course was separately established for older students with the aspiration to pursue further study; a remedial course was specially established to make up for deficiencies in academic attainment.
+Article 3 — The subjects are listed as follows:
+Moral Cultivation — Textbooks, oral instruction
+Language — Reading instruction, spelling, composition, grammar
+Written Chinese — Reading instruction, spelling, composition, grammar
+@resetText 
+Japanese — Readers, conversation, composition, grammar; History
+China, foreign countries
+Geography — China, foreign countries
+Arithmetic — Abacus calculation, written calculation
+Science — Natural history, hygiene, physiology
+Drawing — Freehand drawing
+Music — Singing, Western instruments
+Physical Exercise — Games, general gymnastics
+@resetText 
+Article 4 — Classes begin each year on the 15th day of the second month and end on the 15th day of the eleventh month; this constitutes one academic year.
+Article 5 — Each academic year is divided into three terms: the first term runs from the 15th day of the second month to the 15th day of the fifth month; the second term runs from the 15th day of the fifth month to the 15th day of the eighth month; the third term runs from the 15th day of the eighth month to the 15th day of the eleventh month.
+Section 3 — Hours
+Article 6 Five hours daily, from 10 AM to 4 PM, except in winter, from 11 AM to 3 PM.
+Section 4 — Examinations
+Article 7 Examinations are of two kinds, called major and minor examinations. Major examinations are held at the end of each school year; those who meet the requirements advance to the next class. Minor examinations are held at the end of each term, with seating order determined by performance.
+@resetText 
+Section 5 — Certificates
+Article 8 Graduates are awarded graduation certificates. Older graduates who excel in both conduct and scholarship are additionally awarded special certificates, permitting them to serve as assistant teachers at this school or as teachers at other elementary schools.
+Section 6 — Course Duration
+Article 9 The ordinary course lasts four years, the advanced course four years, the specialized course three years, and the remedial course two years.
+Section 7 — Days of Rest
+@resetText 
+Article 10 The regular days of rest are as follows
+1. Sundays
+2. Saturdays — Half day
+3. Qingming Festival
+4. Grand Rite at the Ancestral Temple — The tenth day of the fourth month
+5. Dragon Boat Festival
+6. Prince’s Birthday — The ninth day of the fifth month 7. Emperor’s Birthday — The twenty-sixth day of the sixth month
+8. Oroqen Grand Rite — The third day of the seventh month
+@resetText 
+9. Grand Rite at the Ancestral Temple — The tenth day of the seventh month
+10. Consort’s Birthday — The sixth day of the eighth month
+11. Mid-Autumn Festival
+12. Empress Dowager’s Birthday — The tenth day of the tenth month
+13. Grand Rite at the Ancestral Temple — tenth day of the tenth month
+14. School Founding Day — tenth day of the eleventh month
+15. Annual and winter holidays begin on the tenth day of the eleventh month
+and end on the fourteenth day of the second month (three days for Japanese New Year holidays: one day each for Kigensetsu, Tenchōsetsu, and Chikyūsetsu)
+@resetText 
+Section 8 — Dress
+Article 11 — Blue cloth with long collars throughout, two cun from the cuffs. First-year students shall have one black band sewn on, second-year students two, and so forth. Black cloth kuai boots shall be worn, with straw hats in summer and warm hats in winter. Students must not compete in ostentatious appearance.
+Article 12 — In daily life, at school or on the way, students encountering the prince, consort, dowager consort, or dignitaries of the princely household shall bow with the utmost respect.
+Article 13 — Students shall also bow to the school's teachers and staff.
+Article 14 — Students shall also bow to their peers.
+@resetText 
+Section 9 — Requirements for Students
+Article 15 — All students must cultivate upright intentions and strive for proper conduct. In daily life, all must practice courtesy and deference, value trustworthiness and righteousness, and firmly adhere to the school rules and the teachers' instructions.
+Article 16 — Students should eat and drink in moderation and exercise more.
+Section 10 — Expulsion and Punishment
+Article 17 — For violations of school rules, serious offenders shall be publicly expelled; lesser offenders shall be punished as follows:
+1. Admonition
+2. Reprimand
+3. Standing facing a wall (one hour for lesser offenses, two hours for more serious offenses)
+@resetText 
+4. Standing outside the lecture hall (two hours for lesser offenses, three hours for more serious offenses)
+Section 11 — Requirements for School Visits
+Article 27 — Ordinary visitors must submit their names one day in advance for the head administrator's permission. Upon receiving an admission slip, they may be escorted around by a staff member.
+Article 28 — Special visitors must notify the head administrator one hour in advance, giving their names.
+Article 29 — Both ordinary and special visitors, after their visit,
+must leave as soon as they have no further questions and must not linger.
+@resetText 
+@back CG/classroom id:stage3
+@printer Dialogue
+Recess
+@char xizhonghe.yhaipa tint:white
+xizhonghe: Hey, did you hear her just now? The moment I heard that voice, I froze. I nearly pissed myself right there.
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Did she scare you so badly you can't think straight?
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: Seriously, when she turned and smiled at me, I almost thought she was about to call my name and chop me in half. But her smile was actually pretty gentle…… That contrast's kind of a rush.
+@char xizhonghe tint:grey
+萨仁: Oh, knock it off. Don't make stuff up. If she hears you talking nonsense behind her back, you could get told off on the very first day of school.
+@char zhaqi.ynormal tint:white
+zhaqi: Calm down. She didn't bring a knife. At least, I didn't see one today.
+
+@char xizhonghe tint:grey
+@hide zhaqi
+@unlock Tips/020
+@char yang.ypa tint:white look:right
+胆小的学生: But isn't she Japanese? My family says Japanese teachers are really strict. Everything has to be just so…… If she's going to watch us every day from now on, won't that be exhausting?
+@char xizhonghe.yhappy2 tint:white
+@char yang tint:grey
+xizhonghe: Hey, I've got an idea! Let's learn some Japanese ahead of time. When she asks a question, we'll just give her a whole answer in Japanese. Maybe she'll be so pleased she'll give our homework a pass!
+@hide yang
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: I think you'd be better off reining in all those shady ideas.
+@char xizhonghe.yhaipa tint:white
+@char zhaqi tint:grey
+xizhonghe: Mm, mm.
+@hide xizhonghe
+@hide zhaqi
+@char yujieqing.yangry
+yujieqing: Have you heard? If Ms. Kawahara actually catches someone misbehaving, she might not just punish them harshly. She might even lock them in the school's woodshed.
+@char yujieqing tint:grey
+萨仁: A woodshed? Does our school have a place like that?
+@char yujieqing.ynormal tint:white
+yujieqing: Not only does it have one, but I've heard that at night, people who don't exist at this school appear in that woodshed.
+yujieqing: If you pass by there at dusk, you might hear strange sounds or see an indistinct figure.
+@char yujieqing tint:grey
+@char yang.ypa tint:white
+胆小的学生: Then...then isn't that really scary? Has anyone actually been locked in there?
+@char yujieqing.ynormal tint:white
+@char yang tint:grey
+yujieqing: There's no way to know, but my advice is to try not to make Ms. Kawahara angry, so our school doesn't end up with another legend.
+@char yujieqing tint:grey
+@char yang.ypa tint:white
+胆小的学生: That sounds way too much like a ghost story. I still don't think Ms. Kawahara would be that scary.
+@hidechars
+@char zhaqi tint:grey
+@char xizhonghe.yhappy  tint:white look:right
+xizhonghe: Hey, sounds exciting! Are you telling ghost stories? I'd like to see what that legendary woodshed looks like.
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: My suggestion is that you suggest the headmaster add an “escape room” subject to the school rules.
+@char zhaqi tint:grey
+@char xizhonghe.yangry  tint:white look:right
+xizhonghe: You've got a point……
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: ……
+@char zhaqi tint:grey
+@char xizhonghe.yangry  tint:white look:right
+xizhonghe: Bookworm, I may not look it, but Dad hired a tutor to teach me to read, you know.
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: Oh?
+@char zhaqi tint:grey
+@char xizhonghe.yangry  tint:white look:right
+xizhonghe: Don't look down on me!
+
+
+
+
+@hideAll
+@bgm 顽童恶作剧 fade:1.5
+@hidePrinter
+@sfx 笔尖摩擦 volume:0.5 delay:1.2
+@back CG/yesi id:stage3 time:0.45 hold:2 sfx:蜡烛点燃 volume:0.7
+; 夜书：点烛声随画面淡入，笔声在无框展示期间响起。
+At night, in his room, Xi Zhonghe waits until the adults are all asleep, then quietly gets out of bed, takes the candle he prepared earlier from under his pillow, and lights it. He writes a letter by candlelight, chuckling to himself as he writes.
+@unlock Tips/038
+@printer Fullscreen
+The letter reads —
+Dear Headmaster,
+Hello! I am a knew (new) student at Chongzheng Academy. I hope you will forgive me for writing to you today, but I think that now that the academy has been founded, we could add some new activities to make it more fun. Rumor has it that some strange things happened in the mysterious woodshed behind the academy in the past (I imagine you must have heard about them), and everyone is full of curiosity and fear about it. To help us face our fears better from a young age and develop courage and teamwork, I propose that we regularly holed (hold) a “Ghost Adventure” activity.
+@resetText 
+Here are a few small suggestions of my own that I hope you will consider —
+Ghost Adventure Activity
+Activity name — Ghost Adventure Night
+Activity time — 7–9 p.m. on the last Friday of every month
+Activity location — The academy’s “haunted woodshed” and the surrounding area
+Team composition —
+Students can split into groups of 2–4. One teacher will lead each group, so we can all stay safe!
+@resetText 
+Tasks —
+Before the adventure begins, each group will receive a task card with tasks to complete and clues.
+The tasks include finding specific items hidden in a small dark room, solving riddles about the academy’s history, and completing a series of challenges.
+Safety measures —
+Each group will be equipped with a first-aid kit, and three candles should be distributed to all students to help with identification in the dark.
+Teachers will be on standby at all times to keep students safe during the activity.
+@resetText 
+Rewards —
+Teams that complete their tasks will receive small rewards from the academy, such as stationery or extra time for extracurricular activities.
+Then the brave groups will be given a “Medal of Courage” and praised in front of the whole academy.
+Benefits of the Activity:
+Through “Ghost Adventure,” students can not only build courage in a tense and exciting atmosphere, but also develop teamwork and problem-solving skills. This will greatly strengthen everyone’s unity and sense of collective honor, while enriching our extracurricular life.
+I hope you will consider this suggestion, Headmaster, and put it into practice as soon as possible.
+
+Respectfully yours,
+A first-year primary-school student who cares about the academy’s future
+@resetText 
+@hideAll
+@back CG/stage2 id:stage2
+@printer Dialogue
+@char xizhonghe.yhappy pos:30,0
+The next morning
+@char xizhonghe pos:50,0
+@spawn ShakeCharacter params:xizhonghe,1,,,,,false,true
+Taking advantage of the confusion in the crowd, Xi Zhonghe slips the letter into the headmaster’s office mailbox, then hurries away.
+xizhonghe: Done!
+@char xizhonghe pos:200,0
+@hide xizhonghe
+@char xiaozhang
+Headmaster Heshig Baatar opens the letter at his desk. As he reads the suggestions in the anonymous letter, his expression gradually grows serious.
+@char xiaozhang.angry
+The headmaster feels angry and confused. Seeing this as a challenge to the school rules, he decides to question the class in person.
+@char heyuan.normal
+Before long, Kawahara Misako is also summoned to the office by the headmaster and arranges a special class meeting, preparing to question the students publicly to find out who wrote the letter.
+@char heyuan.yihuo
+@spawn ShakeCharacter params:heyuan,3,,,,,true,false
+Preparing to question the students publicly to find out who wrote the letter.
+@hideChars
+@back CG/classroom id:stage3
+The headmaster enters the classroom in anger. The whole class immediately falls silent, sensing the tension.
+@back CG/anonymous_letter id:stage3 clear:true time:0.35 hold:1.2 zoom:0
+xiaozhang: Can anyone tell me who wrote this anonymous letter?
+xiaozhang: And you want teachers to lead the group and be on standby at all times? Do you have any respect for school rules and discipline?!
+xiaozhang: This is a school, not a playground!
+The headmaster takes out the letter and waves it before the students. They exchange glances, but no one dares speak.
+@back CG/classroom id:stage3 clear:true time:0.35
+@char xizhonghe.ynormal tint:white look:Right
+@char zhaqi.ynormal tint:white look:Left
+Xi Zhonghe and Jagchid Sechin secretly exchange a glance
+;交换眼神
+@char zhaqi.ybeishang tint:white
+@char xizhonghe.yhappy2 tint:white
+Jagchid Sechin looks a little surprised, while Xi Zhonghe tries to hide his smile.
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+@spawn ShakeCharacter params:xizhonghe,3,,,,,false,true
+xizhonghe: Hehe~
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: …
+Jagchid Sechin sees what Xi Zhonghe is thinking and realizes he may be responsible. He tries to signal him with a look to keep quiet.
+@hideChars
+@char xiaozhang
+xiaozhang: Xi Zhonghe, do you know anything about this?
+But the headmaster suddenly fixes his gaze on Xi Zhonghe, who has not yet managed to suppress his smile, and asks
+@hideChars
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,2,,,,,false,true
+xizhonghe: Headmaster, I…
+Xi Zhonghe takes a deep breath and speaks, trying his best to sound innocent
+@char xizhonghe tint:grey
+@char xiaozhang.angry tint:white
+xiaozhang: I knew it was you again! This isn't the first time you've broken school rules!
+xiaozhang: Do you remember what your father said last time? He said that if you caused trouble again, he would voluntarily apply to withdraw you from the school.
+@char xizhonghe.yhaipa tint:white
+@char xiaozhang tint:grey
+xizhonghe: No, I…
+Cold sweat beads on Xi Zhonghe's forehead, and his hands tremble slightly behind his back. The headmaster watches him like a hawk, and the classroom is deathly silent.
+@choice "Speak up in Xi Zhonghe's defense" goto:.帮辩
+@choice "Stay silent and observe the situation" goto:.沉默
+@choice "Discreetly prompt Jagchid Sechin" goto:.提示
+@stop
+
+# 帮辩
+@set SarenRole="front"
+萨仁: Headmaster, please allow me to say something.
+I gather my courage and rise from my seat. Everyone in the classroom suddenly turns to look at me.
+萨仁: The activities mentioned in that letter wouldn't actually harm anyone's studies. Xi Zhonghe may have been a little rash, but he meant well.
+@char xiaozhang.angry tint:white
+xiaozhang: Oh? Quite bold for a new pupil. It's not your place to judge this matter.
+The headmaster gives me a cold glance, then turns back to Xi Zhonghe.
+萨仁: …
+I lower my head, feeling some remorse, but I don't regret speaking up.
+@hidechars
+@char zhaqi.yangry tint:white
+zhaqi: Headmaster, actually, I made Xi Zhonghe do it.
+
+@goto .分支1汇合
+
+# 沉默
+@set SarenRole="observer"
+I grip the corner of my textbook, torn inside. Should I stand up? But I've only just arrived. I'm afraid speaking up rashly won't help and will only get more people into trouble.
+萨仁: (…No, I can't act on impulse. I'll see how things unfold first.)
+The headmaster's reprimands grow harsher. Xi Zhonghe's face flushes bright red, and his lips tremble slightly.
+Just as I can no longer hold back and am about to speak—
+@hidechars
+@char zhaqi.yangry tint:white
+zhaqi: Headmaster, actually, I made Xi Zhonghe do it.
+
+@goto .分支1汇合
+
+# 提示
+@set SarenRole="behind"
+Without a word, I quietly reach under the desk and gently touch Jagchid Sechin's arm beside me.
+Jagchid Sechin turns his head slightly and meets my eyes for a moment. At first, he looks a little puzzled, then seems to understand something and gives a slight nod.
+萨仁: (Please…)
+Jagchid Sechin takes a deep breath and suddenly stands up.
+@hidechars
+@char zhaqi.yangry tint:white
+zhaqi: Headmaster, actually, I made Xi Zhonghe do it.
+
+@goto .分支1汇合
+
+# 分支1汇合
+; 说道啥的感觉得改一下
+Jagchid Sechin suddenly steps forward and speaks.
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: ?!
+@hideChars
+@char xiaozhang.angry tint:white
+xiaozhang: Jagchid Sechin, was this your idea?
+The headmaster turns to Jagchid Sechin, his brow deeply furrowed, and demands an answer.
+@hide xiaozhang
+@char zhaqi.ybeishang tint:white
+zhaqi: Yes.
+@hide zhaqi
+@char xiaozhang
+xiaozhang: Jagchid Sechin, your father, Lobsang Choyjur, has always been a meticulous, disciplined man.
+xiaozhang: How did he raise a child like you? You're challenging our school rules and discipline, do you understand?
+The headmaster looks sternly at Jagchid Sechin, his tone full of suspicion and displeasure.
+@hide xiaozhang
+@char zhaqi
+zhaqi: Headmaster, I only wanted these activities to help everyone learn better. I didn't mean to challenge the school rules. I know this seems absurd…
+Jagchid Sechin remains calm.
+@hide zhaqi
+@char xiaozhang
+xiaozhang: Enough. Both of you, outside the classroom! You'll stand there for two hours as punishment!
+@hideChars
+@bgm 友情羁绊 fade:1.5
+@back CG/zoulang id:stage3
+@char xizhonghe.yhappy tint:white
+xizhonghe: …Hey, thanks. I really didn't expect you to take the blame for me.
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: Don't get the wrong idea. I just didn't want to see anyone get spanked in front of everyone.
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: I only meant it as a joke. I didn't think it would get this serious. Sorry.
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: I was afraid you'd get spanked again and keep going "ow, ow" all through class. Listening to that gives me a headache.
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: Just admit it. Life wouldn't be as much fun without me, would it?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: I do like a quiet classroom. One without you.
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: Who would've thought, bookworm? You're really loyal when it counts.
+@char xizhonghe tint:grey
+@char zhaqi.yhappy tint:white
+zhaqi: That's what friends are for.
+Jagchid Sechin raises his head and sighs softly.
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+@spawn ShakeCharacter params:xizhonghe,1,,,,,false,true
+xizhonghe.yangry: Friends? Bookw…you're admitting we're friends?!
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi.yangry: Don't get carried away.
+Jagchid Sechin glances at him with mild exasperation.
+@tipUpdate 003 content:"Jagchid Sechin|Character|A student at Chongzheng Academy and the son of Lobsang Choyjur. His gaze is steady, and he always has a book in hand. When he agrees to form 'the Chongzheng Duo' with Xi Zhonghe, his words are cool but his heart is soft. When Xi Zhonghe gets into trouble and the headmaster calls him to account, he steps forward to take the blame, and they are both punished with two hours of standing. He says he 'just doesn't want to see someone get spanked in public,' yet in the corridor he admits, 'It's what friends do.' This bookworm is far more loyal to his friends than he appears."
+@tipUpdate 004 content:"Xi Zhonghe|Character|Chongzheng Academy's mischief-maker. He throws mud pellets at Saren when they first meet, and later takes the initiative to suggest forming 'the Chongzheng Duo' with Jagchid Sechin. He secretly writes to the headmaster to propose a 'Ghost Adventure' activity, causing an uproar that nearly gets him punished in public. At the crucial moment, Jagchid Sechin takes the blame for him. While the two stand in the corridor as punishment, he hears Jagchid Sechin call him a 'friend' for the first time."
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe.yhappy: Oh, so does that mean I've passed your “friendship test”?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi.ynormal: Maybe. But next time, you'd better not cause such a big commotion.
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe.yhappy2: Don't worry, I promise the next one will be even bigger. Anyway, now that we've been through this whole “uproar,” why don't we form an “adventure team” just to try some exciting things?
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: An adventure team? What are you planning now?
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: I hear there's something buried in that clearing behind the woodshed. Students from earlier years called it forbidden ground… Want to take a look?
+xizhonghe: And see if there's any treasure or something while we're there!
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: Can't you come up with a sensible idea for once?
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe.yangry: Being sensible? That's my fatal weakness.
+xizhonghe.yhappy2: But don't forget, bookworm, we just saved the whole class. Now it's time to enjoy the fruits of victory.
+Xi Zhonghe spreads his hands and shrugs.
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: You're the one who caused all this trouble, yet you make everyone else take the blame for you.
+@char xizhonghe.yhappy2 tint:white
+@char zhaqi tint:grey
+xizhonghe: Aw, don't say that, my friend. Hehe~
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: …
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: Think it over?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Just this once.
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey
+xizhonghe: Yay!
+@hidechars
+@char du tint:black
+神秘学生甲: “Haunted woodshed”? “Adventure team”? Heh, those two really know how to get themselves into trouble. Hey, get ready tonight. We'll follow them—let's see just how much trouble these two newcomers can stir up.
+@char yang tint:black
+神秘学生乙: O… okay.
+@hideAll
+@back CG/stage2 id:stage2
+After school
+@back CG/chaifang id:stage3
+@sfx 风草原 volume:0.4
+Evening, in the school's "haunted woodshed." The last sunlight spills through the windows onto the floor, casting dappled shadows of trees. Nothing can be heard but the rustle of leaves and the occasional birdcall.
+@char xizhonghe.ynormal tint:white
+@back CG/chaifang_inside id:stage3 time:0.6 sfx:木门嘎吱 volume:0.7
+Xi Zhonghe pushes open the woodshed door and carefully steps inside. Jagchid Sechin follows him, looking around and cautiously inspecting every corner.
+xizhonghe.yhaipa: Bookworm, why does this place feel kind of creepy?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi.yangry: Scared now?
+Jagchid Sechin nods, a hint of tension in his voice
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe.yangry: Ha, scared? No way…
+@char xizhonghe tint:grey
+
+
+
+
+
+
+
+;吱吖～ 播放一个音效
+; audio
+A sound comes from somewhere.
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,2,,,,,false,true
+xizhonghe: Waaah!!
+@char xizhonghe tint:grey
+@char zhaqi.yyihuo tint:white
+zhaqi: …No way you're scared?
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: I was worried you'd get scared. Pro… I'm protecting you.
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: Let's hope so. I hope you find your treasure, explorer, and not a pile of junk.
+Jagchid Sechin glances at him
+@hideChars
+@bgm 荒城の月 fade:1.5
+@back CG/chufang id:stage3
+@char xizhonghe.ynormal tint:white
+xizhonghe: Look, there seems to be a door over there. That's where that sound came from just now.
+As the two carefully make their way through the woodshed, Xi Zhonghe suddenly stops and points to a corner
+@hide xizhonghe
+@char zhaqi.ynormal pos:38,0 look:Right tint:white
+@back CG/chaifang_passage id:stage3 time:0.6 wait:false sfx:木门嘎吱 volume:0.48
+
+Jagchid Sechin walks over and gently pushes the door open
+Behind the door is a narrow passage, and something seems to be glowing faintly at the far end.
+@back CG/hidden_door id:stage3 clear:true time:0.35 hold:1.2 zoom:0
+@hide xizhonghe
+@hide zhaqi
+xizhonghe: Come on, bookworm. Let's take a look.
+Xi Zhonghe's eyes sparkle with excitement
+@back CG/chaifang_passage id:stage3 clear:true time:0.35
+@hide xizhonghe
+@char zhaqi.ybeishang tint:white
+Jagchid Sechin hesitates for a moment, but follows Xi Zhonghe anyway.
+@char zhaqi pos:122,0
+@hideAll
+@back CG/stage2 id:stage2
+They follow the passage to its end and discover a hidden secret chamber containing some ancient books and objects.
+@back CG/mishi id:stage3
+
+
+
+
+; audio 播放悉悉索索的声音
+
+
+
+
+
+As they focus on the secret chamber, a barely perceptible sound comes from behind them.
+@char xizhonghe.yyihuo tint:white
+xizhonghe: What's this?
+He asks, pointing to a painting on the wall.
+@hideChars
+@back CG/wall_poem id:stage3 clear:true time:0.35 hold:1.45 zoom:0
+zhaqi: A phoenix fights a desperate battle in the clouds; its blood becomes a precious gem and falls upon a deserted village. A hidden merchant, encountered once in a thousand years; a chance acquisition one day shakes heaven and earth.
+zhaqi: Precious jade lies within the heart, concealing a red glow; skillful carving reveals the artisan's care. Connoisseurs far and wide are invited to appraise it; high mountains and flowing waters, a melody leaving no trace.
+@ach ACH_POEM_FOUND
+@unlock Tips/048
+@char xizhonghe.yhappy tint:white returnTo:CG/mishi
+@char zhaqi.ynormal tint:grey
+xizhonghe: What are you muttering about, bookworm?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Didn't you ask?
+He points to a poem inscribed in a corner of the painting.
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe:  What does it mean?
+;有一张画要插入然后点击
+
+
+
+
+
+
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: It's a poem, but it also seems to be hinting at something.
+Jagchid Sechin reads it through carefully and speaks thoughtfully.
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: Hinting at what?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Each line might point to a clue or an object.
+zhaqi: These two lines, “A phoenix fights a desperate battle in the clouds; its blood becomes a precious gem and falls upon a deserted village. A hidden merchant, encountered once in a thousand years; a chance acquisition one day shakes heaven and earth,” seem to describe the phoenix's blood turning into a gem after a battle, and a hidden merchant, encountered once in a thousand years, acquiring the treasure one day.
+Jagchid Sechin pauses to consider, then explains.
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: You mean it's hinting that we should find this gem?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: It looks that way.
+@hideChars
+@char xizhonghe.ynormal tint:white
+Xi Zhonghe lifts the painting to look for clues behind it and discovers a recess in the wall.
+A red wooden box sits in the recess. The box won't open, and its wolf-totem lock is missing two eyes.
+xizhonghe.yyihuo: Why won't it open?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Looks like we need to solve the riddle in this poem to find these two eye keys.
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe.yyihuo: You mean we have to find those two eye keys before we can open the box?
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: Very likely. Let's look around the woodshed first.
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: What kind of treasure takes this much effort?
+@hideChars
+“A phoenix fights a desperate battle in the clouds; its blood becomes a precious gem and falls upon a deserted village. A hidden merchant, encountered once in a thousand years; a chance acquisition one day shakes heaven and earth.”
+@choice "Inspect the wooden box in the woodshed" goto:.木箱
+@choice "Inspect the walls of the woodshed" goto:.墙壁
+@choice "Search the floor of the woodshed" goto:.地板
+@stop
+# 木箱
+@char xizhonghe.yhappy tint:white
+Xi Zhonghe finds an intricately carved red wooden box on the left side of the woodshed and excitedly picks it up.
+xizhonghe: Jagchid Sechin, look! Is this it?!
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: It's red, but it's not the key we're looking for.
+Jagchid Sechin opens the wooden box and finds it completely empty.
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: Aw, I thought we'd found treasure. Let's try somewhere else.
+@hideChars
+“A phoenix fights a desperate battle in the clouds; its blood becomes a precious gem and falls upon a deserted village. A hidden merchant, encountered once in a thousand years; a chance acquisition one day shakes heaven and earth.”
+@choice "Inspect the walls of the woodshed" goto:.墙壁
+@choice "Search the floor of the woodshed" goto:.地板2
+@stop
+# 地板
+@char xizhonghe.yhappy tint:white
+Xi Zhonghe finds a loose floorboard in one corner, with a wooden box hidden beneath it. He opens the box and finds a red silk garment inside.
+xizhonghe: Jagchid Sechin, look! There's a red garment here!
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: This garment looks expensive, but it doesn't seem to have anything to do with the merchant or the key. I wonder if there's really a brain on top of that neck of yours. It's obviously not the key we're looking for.
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: Hmm, my neck's so itchy. Feels like I'm about to grow a brain.
+@hideChars
+“A phoenix fights a desperate battle in the clouds; its blood becomes a precious gem and falls upon a deserted village. A hidden merchant, encountered once in a thousand years; a chance acquisition one day shakes heaven and earth.”
+@choice "Inspect the wooden box in the woodshed" goto:.木箱2
+@choice "Inspect the walls of the woodshed" goto:.墙壁
+@stop
+; TODO: 地板2和地板1内容重复，需要差异化对话
+# 地板2
+@char xizhonghe.yhappy  tint:white
+Xi Zhonghe finds a loose floorboard in one corner, with a wooden box hidden beneath it. He opens the box and finds a red silk garment inside.
+xizhonghe: Jagchid Sechin, look, there's a red garment here!
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: This garment looks expensive, but it doesn't seem to have anything to do with the merchant or the key. I wonder if that's even a brain on top of your neck. It's obviously not the key we're looking for.
+@char xizhonghe.yyihuo tint:white
+@char zhaqi tint:grey
+xizhonghe: Hmm, my neck's so itchy. Feels like it's about to sprout a brain.
+@hideChars
+“A phoenix fights a desperate battle in the clouds; its blood becomes a precious gem and falls upon a deserted village. A hidden merchant, encountered once in a thousand years; a chance acquisition one day shakes heaven and earth.”
+@choice "Inspect the woodshed walls" goto:.墙壁
+@stop
+; TODO: 木箱2和木箱1内容重复，需要差异化对话
+# 木箱2
+@char xizhonghe.yhappy tint:white
+Xi Zhonghe finds an intricately carved red wooden box on the left side of the woodshed and excitedly picks it up.
+xizhonghe: Jagchid Sechin, look, is this it?!
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: It's red, but it's not the key we're looking for.
+Jagchid Sechin opens the wooden box and finds it completely empty
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: Ah, I thought we'd found the treasure. Let's try somewhere else.
+@hideChars
+“A phoenix fights a desperate battle in the clouds; its blood becomes a precious gem and falls upon a deserted village. A hidden merchant, encountered once in a thousand years; a chance acquisition one day shakes heaven and earth.”
+@choice "Inspect the woodshed walls" goto:.墙壁
+@stop
+# 墙壁
+@char zhaqi.yyihuo tint:white
+Jagchid Sechin carefully examines the walls and finds a painting. Lifting it reveals a recess in the wall containing a merchant's ledger.
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: Jagchid Sechin, there's a ledger here!
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+Jagchid Sechin opens the ledger and finds a recess someone has hollowed out inside it, containing a gem that gives off a faint green glow.
+@char zhaqi tint:grey
+@char xizhonghe.yyihuo tint:white
+xizhonghe: This gem-looking thing is actually the key?!
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: Yes, that's right. And now you're thinking of selling it for a good price, preferably a pile of gold, aren't you?
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: I bet it won't be long before we excel in our studies and make a name for ourselves throughout Chifeng. From then on, 'the Chongzheng Duo' will be at the top of our game. Just thinking about it gets me a little excited!
+Xi Zhonghe holds the gem in his hands, his eyes shining
+@char zhaqi.ybeishang tint:white
+@char xizhonghe tint:grey
+zhaqi: You really are a dreamer. So next we need to find a secluded merchant to help us sell the treasure for a good price?
+@char zhaqi tint:grey
+@char xizhonghe.ynormal tint:white
+xizhonghe: Nothing gets past you.
+@hideChars
+“Precious jade lies within the heart, concealing a red glow; skillful carving reveals the artisan's care. Connoisseurs far and wide are invited to appraise it; high mountains and flowing waters, a melody leaving no trace.”
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe: We're still missing one key.
+Xi Zhonghe and Jagchid Sechin study the poem carefully, considering what each line might mean.
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: “Precious jade lies within the heart, concealing a red glow; skillful carving reveals the artisan's care. Connoisseurs far and wide are invited to appraise it; high mountains and flowing waters, a melody leaving no trace.” These lines might be hinting at what we need to do next.
+@char xizhonghe.yangry tint:white
+@char zhaqi tint:grey
+xizhonghe: Come on, bookworm. Hurry up and tell us what's next.
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: Hmm…
+Just then, a rustling sound comes from behind them, giving Xi Zhonghe quite a fright. Jagchid Sechin looks tense too.
+@hideChars
+xizhonghe.yhaipa: Ah!!!
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+@hide xizhonghe
+@char du tint:black
+@spawn ShakeCharacter params:du,3,,0.5,,,true,true
+黑影甲: Aaah!!!
+
+@hide du
+@char xizhonghe.yhaipa tint:white
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+xizhonghe: Aaaah!!!
+@hide xizhonghe
+@char yang tint:black
+@spawn ShakeCharacter params:yang,3,,0.5,,,true,true
+黑影乙: Aaaaaaah!!!
+I follow behind Duduobo, and seeing them so frightened, I can't help covering my mouth to hide a giggle. These two cowards are both so scared they're jumping at every little thing.
+I gently tug Duduobo's sleeve, signaling him to stop pretending to be a ghost before he really scares them too badly.
+@hide yang
+@char du.ynormal tint:white
+@spawn ShakeCharacter params:du,1,,0.5,,,true,true
+@hide xizhonghe
+@char zhaqi.yangry tint:white
+zhaqi: Watch out!
+Jagchid Sechin takes a closer look. The two seem familiar.
+zhaqi.ynormal: Wait, I think they're our classmates.
+@char du.yangry tint:white
+黑影甲: You don't even recognize this prince?
+@hide zhaqi
+@char du tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: What are you talking about?
+@char du.ynormal tint:white
+@char xizhonghe tint:grey
+黑影甲: Nothing. This prince is Duduobo, son of Gungsangnorbu.
+黑影乙: I… I'm Yang Dexin…
+@char du tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: You scared me to death! I thought there were ghosts. Anyway, what are you doing here?
+@char xizhonghe tint:grey
+萨仁: I pulled Duduobo aside to ask him about it.
+萨仁: While you two were standing as punishment, he was muttering about coming here to explore this evening, so he let me come along too, to keep you two from getting into any real trouble.
+
+du: If Saren hadn't insisted on dragging this prince along, I wouldn't have come to a dump like this.
+@hideChars
+@hidePrinter
+@back CG/classroom.CircleReveal id:stage3 time:2 
+@char yang.ypa tint:white pos:75,0 look:Right
+@char du tint:grey  look:Right
+萨仁: Did they just say they were going to the haunted woodshed? There aren't really ghosts there... are there?
+Sitting by the window, I overhear Xi Zhonghe and Jagchid Sechin's conversation and hear what the two in the front row seem to be saying
+@char yang tint:grey
+@char du.yaojiao tint:white
+高傲的男孩: Hmph. This prince thinks they must have discovered some secret. If they're going exploring, why don't we tag along and join the fun?
+萨仁: What, you two actually believe in ghosts? If you're that scared, you might as well stay behind.
+高傲的男孩: Who—this prince, scared? You're pretty brave yourself.
+The arrogant boy rolls his eyes and retorts
+萨仁: Would I dare come with you if I weren't brave? Besides, if there really is something good there, do you want those two to keep it all for themselves?
+I shrug with a slightly challenging smile
+@char yang.ypa tint:white
+@char du tint:grey
+胆小的男孩: B... but... what if we're spotted?
+The timid boy hesitates a little
+@char yang tint:grey
+@char du.yangry tint:white
+高傲的男孩: What are you afraid of? With this prince here, they won't dare do anything to us.
+萨仁: Then it's settled.
+@hideChars
+@hidePrinter
+@back CG/mishi.Pixelate id:stage3 time:2 wait:false
+yang: Th... that's what happened.
+@char yang.ypa tint:white
+yang: Th... that's what happened.
+yang: So... did you find something? We were standing a little too far away to hear clearly…
+@hide yang
+@char du.yaojiao tint:white
+du: Ahem.
+@hide du
+@char yang.ypa tint:white
+@spawn ShakeCharacter params:yang,2,,0.5,,,true,true
+yang: Mm.
+
+@hide yang
+@char xizhonghe.yhappy tint:white
+xizhonghe: Weren't you all full of yourself just now? Why so quiet now?
+@char xizhonghe tint:grey
+@char du.yangry tint:white
+du: Quit talking nonsense.
+@hideChars
+@char zhaqi.ynormal tint:white
+zhaqi: We've just found one key—a green wolf eye. But this box needs two keys to open.
+zhaqi: Looks like we still need to work out what the last two lines of the poem mean.
+@hide zhaqi
+@char du.ynormal tint:white
+du: Oh? So you haven't found the second key yet?
+@char du tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: You say that like you know.
+@hide zhaqi
+@char du.yaojiao tint:white
+du: Let's hear it.
+@char du tint:grey
+@char xizhonghe.ynormal tint:white
+xizhonghe: Here, it's written right there: “Precious jade lies within the heart, concealing a red glow; skillful carving reveals the artisan's care. Connoisseurs far and wide are invited to appraise it; high mountains and flowing waters, a melody leaving no trace.”
+@char du.yyihuo tint:white
+du: Precious jade lies within the heart, concealing a red glow… This clue is way too abstract.
+@hideChars
+@char yang.yyihuo tint:white
+yang: Um… Could “high mountains and flowing waters” have something to do with somewhere in this room?
+@char yang tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: That makes sense.
+@char zhaqi tint:grey
+萨仁: I think this line might not just refer to the furnishings in the room, but hint at a sound…
+萨仁: “High mountains and flowing waters”—maybe it has something to do with an instrument or a melody?
+@hideChars
+@char xizhonghe.yhappy tint:white
+@char du tint:grey
+xizhonghe: Didn't expect a little girl like you to have such good ideas!
+Xi Zhonghe gives Saren a surprised look, raising an eyebrow as he speaks with a smile.
+@char xizhonghe tint:grey
+萨仁: If it's about a melody, why don't we try looking for things in this room that make sounds? Maybe the key is hidden inside one of them.
+I continue, unhurried.
+@hidechars
+@char zhaqi.ynormal tint:white
+zhaqi: Saren has a point.
+@char zhaqi tint:grey
+@char yang.ynormal tint:white
+yang: Then let's look together and see if there's anything connected to sound.
+
+@hideChars
+Find clues related to “high mountains and flowing waters” in the woodshed.
+@choice "Inspect the woodshed ceiling" goto:.天花板
+@choice "Inspect the woodshed window" goto:.窗户
+@choice "Inspect the corners of the woodshed" goto:.角落
+@stop
+#天花板
+;@camera offset:4,-6 rotation:0 zoom:0.5 time:2
+@char xizhonghe.yangry tint:white
+Xi Zhonghe tilts his head back and looks at the ceiling. It's covered in cobwebs and dust, with nothing particularly remarkable about it.
+xizhonghe: There's nothing here but a bunch of cobwebs.
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: Looks like it's not here. Let's look somewhere else.
+@hideChars
+@char yang.ypa tint:white
+yang: What a relief. There's nothing scary here.
+@char yang tint:grey
+@char du.yaojiao tint:white
+du: All you ever do is get scared.
+@hideChars
+Find clues related to ‘high mountains and flowing waters’ in the woodshed.
+@choice "Inspect the woodshed window" goto:.窗户2
+@choice "Inspect the corners of the woodshed" goto:.角落
+@stop
+#窗户
+@char yang.yyihuo tint:white
+Yang Dexin walks over to the window and carefully wipes the dust-covered glass. Outside, woods and distant mountains come into view.
+yang: There are high mountains right outside this window. Could they have something to do with the key we're looking for?
+@char yang.ynormal tint:grey
+@char du.ynormal tint:white
+du: We've got the high mountains, but we're still missing the flowing waters.
+@hide du
+@char xizhonghe.yhappy tint:white
+@char yang tint:grey
+xizhonghe: The way I see it, there's no room to put anything here, though a ghost could suddenly pop up outside the window. Unless…
+@char xizhonghe tint:grey
+@char yang.yyihuo tint:white
+yang: Unless?
+@hide du
+@char xizhonghe.yhaipa tint:white
+@char yang tint:grey
+xizhonghe: Unless… Boo!
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+@char xizhonghe tint:grey
+@char yang.ypa tint:white
+@spawn ShakeCharacter params:yang,3,,0.5,,,true,true
+yang: Aaaah!!!
+@hideChars
+@char du.yangry tint:white
+du: Keep it down. If someone hears us, we'll all be in trouble.
+@char du tint:grey
+@char yang.ypa tint:white
+yang: Um… s… sorry.
+@hideChars
+@char zhaqi.yangry tint:white
+zhaqi: The view outside the window might just be a coincidence. Let's keep looking inside.
+@hide zhaqi
+@char du.ynormal tint:white
+du: Let's hurry up and find the second key. I don't want to waste too much time here.
+@hideChars
+Find clues related to ‘high mountains and flowing waters’ in the woodshed.
+@choice "Examine the woodshed ceiling" goto:.天花板2
+@choice "Examine the corners of the woodshed" goto:.角落
+@stop
+#窗户2
+@char yang.yyihuo tint:white
+Yang Dexin walks over to the window and carefully wipes the dusty glass. The view outside comes into sight: woods and distant mountains.
+yang: There are high mountains right outside this window. Could they have something to do with the key we're looking for?
+@char yang.ynormal tint:grey
+@char du.ynormal tint:white
+du: We've got the high mountains, but we're still missing the flowing waters.
+@hide du
+@char xizhonghe.yhappy tint:white
+@char yang tint:grey
+xizhonghe: The way I see it, there's no room for anything here, except a ghost suddenly popping up outside the window. Unless…
+@char xizhonghe tint:grey
+@char yang.yyihuo tint:white
+yang: Unless?
+@hide du
+@char xizhonghe.yhaipa tint:white
+@char yang tint:grey
+xizhonghe: Unless… Boo!
+@spawn ShakeCharacter params:xizhonghe,3,,0.5,,,true,true
+@char xizhonghe tint:grey
+@char yang.ypa tint:white
+@spawn ShakeCharacter params:yang,3,,0.5,,,true,true
+yang: Aaaah!!!
+@hideChars
+@char du.yangry tint:white
+du: Keep it down. If someone hears us, we'll all be in trouble.
+@char du tint:grey
+@char yang.ypa tint:white
+yang: Um… s… sorry.
+@hideChars
+@char zhaqi.yangry tint:white
+zhaqi: The view outside the window might just be a coincidence. Let's keep looking inside.
+@hide zhaqi
+@char du.ynormal tint:white
+du: Let's hurry up and find the second key. I don't want to waste too much time here.
+@hideChars
+Find clues related to ‘high mountains and flowing waters’ in the woodshed.
+@choice "Examine the corners of the woodshed" goto:.角落
+@stop
+#天花板2
+@char xizhonghe.yangry tint:white
+xizhonghe: There's nothing here but a bunch of cobwebs.
+Xi Zhonghe tilts his head back and looks at the ceiling. It is covered in cobwebs and dust, with nothing that looks out of the ordinary.
+@char xizhonghe tint:grey
+@char zhaqi.ybeishang tint:white
+zhaqi: Looks like it's not here. Let's look somewhere else.
+@hideChars
+@char yang.ypa tint:white
+yang: That's a relief. There's nothing scary here.
+@char yang tint:grey
+@char du.yaojiao tint:white
+du: All you ever do is get scared.
+@hideChars
+Find clues related to ‘high mountains and flowing waters’ in the woodshed.
+@choice "Inspect the corner of the woodshed" goto:.角落
+@stop
+#角落
+@char zhaqi.yangry tint:white
+Jagchid Sechin walks over to a corner of the woodshed and finds some old objects and broken furniture piled there.
+He examines them carefully and finds a slab in the corner with patterns engraved on it.
+zhaqi: Look, there's a slab here. It just looks a little strange.
+@char xizhonghe.ynormal tint:white
+@char zhaqi tint:grey
+xizhonghe: What are you thinking about now, bookworm?
+@hide zhaqi
+@char xizhonghe tint:grey
+@char du.yangry tint:white
+du: Can't you see this isn't even a complete picture?
+@char xizhonghe.yyihuo tint:white
+@char du tint:grey
+xizhonghe: Hmm… now that you mention it, I guess you're right
+@hideChars
+;@LoadMiniGame SceneName:PuzzleGame
+
+;小游戏
+
+
+;小游戏拼图 TODO
+;小游戏
+
+@char zhaqi.ynormal tint:white
+;#PuzzleEscape
+Jagchid Sechin prises up the slab with force, revealing a small box hidden beneath it. Inside the box is an amber-colored wolf-eye-shaped stone.
+zhaqi: Looks like this is it.
+@char zhaqi tint:grey
+@char du.yhappy tint:white
+du: Hmph, finally found it.
+@hidePrinter
+@back CG/wolf_box id:stage3 clear:true time:0.35 hold:1.5
+; 两枚狼眼归位，红宝石显露。
+Xi Zhonghe uses the two eye keys to open the red wooden box. With a click, the two eyes seem to merge into the totem, and the box springs open on its own, revealing an exquisitely carved ruby inside.
+The gem is deep red, with faint blood-colored markings visible within, as though fresh blood has congealed inside it. It gives off a strange radiance.
+@char zhaqi.yyihuo tint:white returnTo:CG/mishi
+zhaqi: This stone... I've never seen it before.
+Jagchid Sechin carefully picks up the gem and examines it closely
+@char zhaqi tint:grey
+萨仁: This is...?!
+@char zhaqi.yyihuo tint:white
+zhaqi: What's wrong?
+@char zhaqi tint:grey
+萨仁: N...nothing.
+My gaze is drawn to the gem, and a strange flutter suddenly stirs in my heart. This stone… why does it feel so inexplicably familiar?
+The brooch beneath my clothes grows slightly warm, as though it's trying to remind me of something.
+
+; 胸针系统第一层：主动调查 vs 被动观察（Phase B 纯剧本版）
+@choice "Quietly unpin the brooch to compare them" goto:.主动对比
+@choice "Hold the brooch still and observe first" goto:.被动观察
+@stop
+
+# 主动对比
+@set BroochInspected=BroochInspected+1
+@set BroochKnowledge=BroochKnowledge+1
+@set BroochLastContext="stage3_mishi"
+Without thinking, I unpin the brooch and place it beside the ruby in my palm.
+;少个cg
+; @bgm 胸针主题 fade:1.5
+@back CG/xiongzhen id:stage1
+@sfx 胸针铃 volume:0.9
+; xiongzhen.png 实际只有胸针特写（红宝石对比待外包补完）— 见 CG需求_全篇汇总.md
+zhaqi: The patterns, the color, the quality of light… almost identical.
+萨仁: (A string inside me has been plucked—this is no coincidence.)
+
+; 主动对比后才解锁的原有"公开/隐瞒"二选一
+@choice "Tell everyone about the connection between the brooch and the gem" goto:.公开
+@choice "Put the brooch away and say nothing for now" goto:.隐瞒
+@stop
+
+# 公开
+@set BroochRevealed=true
+@ach ACH_BROOCH_GEM
+萨仁: Wait… look at this.
+I hesitate for a moment, but unpin the brooch from my clothes anyway, lay it in my palm, and hold it out for everyone to see.
+@char zhaqi.yyihuo tint:white
+zhaqi: This is…
+Jagchid Sechin takes the brooch and places it beside the ruby to compare them, a rare look of astonishment appearing on his face.
+zhaqi: The patterns, the color, the quality of light… almost identical. Saren, where did you get this brooch?
+萨仁: I've kept it with me since I was little. It's my only keepsake. Where exactly it came from… I can't really say myself.
+@char zhaqi tint:grey
+@char xizhonghe.yyihuo tint:white
+xizhonghe: So, maybe these two stones are a pair? Saren, could you have some connection to these ruins?
+@char xizhonghe tint:grey
+萨仁: I don't know… maybe it's a coincidence.
+
+@goto .分支2汇合
+
+# 隐瞒
+@set BroochRevealed=false
+Without thinking, I press my palm over the brooch, keeping it firmly hidden.
+萨仁: (No… I can't tell them yet. Until I find out where this brooch came from, I don't want any complications.)
+I quietly adjust the brooch farther inside my clothes, making sure nothing gives it away from the outside.
+萨仁: (Once I get back, I'll look into exactly what kind of stone this is.)
+I take a deep breath and let my expression return to normal.
+
+@goto .分支2汇合
+
+# 被动观察
+@set BroochRevealed=false
+萨仁: (What if I'm just imagining it? Don't act on impulse.)
+I press the brooch on my chest flat against the fabric, keeping anyone from noticing it.
+萨仁: (This warmth… maybe my heart is just beating too fast. I'll take my time looking into it when I get back.)
+I take a deep breath and force myself to turn my attention away from the ruby.
+
+@goto .分支2汇合
+
+# 分支2汇合
+
+;闪一下
+@char xizhonghe.yhappy tint:white
+xizhonghe: What are you spacing out for? Are you mesmerized by this gem too?
+@char xizhonghe tint:grey
+萨仁: No, it's just… this stone seems a little familiar, that's all.
+Slightly startled, I gather my thoughts and offer an evasive reply
+@char zhaqi.ynormal tint:grey
+@char xizhonghe.yyihuo tint:white
+xizhonghe: That red really does look like blood. Could this be the legendary philosopher's stone?
+Xi Zhonghe leans in for a closer look, his eyes sparkling with excitement
+@char zhaqi.ybeishang tint:white
+@char xizhonghe tint:grey
+zhaqi: So next you'll use it for alchemy and make it to the top?
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: That's my partner—we even think alike about this.
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: Oh...
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: I don't want to end up like the old man at the teahouse, cooped up there my whole life. How boring.
+@hideAll
+@back CG/chaguan.Pixelate id:stage2 time:1
+@char laoban.dapenti tint:white
+@spawn ShakeCharacter params:laoban,,,,,,true,false
+laoban: That's odd. Who's bad-mouthing this old man now?
+@char laoban.laoban tint:white
+Meanwhile, the old man at the teahouse sneezes again as he reads his account book.
+@hide laoban
+@back CG/mishi.Pixelate id:stage3 time:1
+@hide laoban
+@char yang.ypa tint:white
+yang: We... won't we get into trouble if we take it away like this?
+@char yang tint:grey
+@char du.yangry tint:white
+du: Look at you, scared stiff. Don't you know that those who achieve great things don't fuss over trifles?
+Duduobo folds his arms across his chest and gives a derisive snort.
+@hideChars
+@char xizhonghe.yhappy tint:white
+@char zhaqi tint:grey 
+xizhonghe: I think this gem should belong to us, “the Chongzheng Duo”... no, no, “the Chongzheng Quintet”!
+@char xizhonghe tint:grey
+萨仁: I... I'm not joining any “Quintet.”
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: Why not? We're good friends who've fought side by side!
+Xi Zhonghe raises his eyebrows and steps closer, putting on a hurt expression.
+@char xizhonghe tint:grey
+萨仁: Friends, sure, but a name like “Quintet”... just sounds weird.
+@hideChars
+@char du.ynormal tint:white
+du: Hmph. This prince thinks “the Chongzheng Four Dogs” sounds fine. Anyway, whoever can get the gem out of here is the one with real skill.
+@unlock Tips/033
+Duduobo rolls his eyes off to one side, glancing back and forth between Saren and the gem a few times.
+@hide du
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: Actually... in Han Chinese culture, calling someone “a dog” isn't exactly a compliment.
+Jagchid Sechin looks down at the gem and thoughtfully chimes in.
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: Exactly! “Lapdog,” “mad dog”—do either of those sound good?
+@hideChars
+@char du.ynormal tint:white
+du: But for us Mongols, “dog” means a lot more than that. Have you heard of “Genghis Khan’s Four Hounds”?
+du: Jelme, Qubilai, Jebe, Subutai—they were his four fiercest generals, each unmatched in loyalty and courage.
+du: We Mongols call our toughest warriors “dogs.” It's a source of pride.
+@hide du
+@char zhaqi.ynormal tint:white
+@char xizhonghe tint:grey
+zhaqi: Then we'd be better off calling ourselves the “Four Steeds.” The Four Steeds were Muqali, Bo'orchu, Boroqul, and Chilaun, who were also the four most outstanding generals under Genghis Khan.
+zhaqi: A “fine steed” is a way of praising someone's excellence in both Han Chinese and Mongol culture. That way, no one can find fault with it.
+@unlock Tips/034
+@char xizhonghe tint:grey
+萨仁: I'm not a dog, and I'm no “fine steed” either. Call yourselves whatever you like. I'm staying out of it.
+@char xizhonghe.yhappy2 tint:white
+xizhonghe: Oh, you're pretty stubborn. Are you afraid being tied to us would be embarrassing?
+@char xizhonghe tint:grey
+萨仁: What do you think?
+@char zhaqi.ynormal tint:white
+zhaqi: Then let's call ourselves “the Chongzheng Four Steeds.” One fewer member just makes us look more elite.
+@unlock Tips/035
+@hideChars
+@char du.yhappy tint:white
+du: Then I'm the leader of the “Four Steeds.”
+@char du tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: Says who? Your name isn't even Chongzheng. At best, you're a “Four Steeds” reserve member in name only.
+@char xizhonghe tint:grey
+@char du.ynormal tint:white
+du.yaojiao: This prince won't stoop to your level.
+@char xizhonghe.yhappy tint:white
+@char du tint:grey
+xizhonghe: Once we figure out this gem's secret, we might even be remembered for generations. Who would believe a bunch of students pulled it off?
+@char xizhonghe tint:grey
+@char du.yhappy tint:white
+du: You know, this thing really does look unusual… Maybe it really is a treasure.
+@char du tint:grey
+萨仁: But this place looks like it was deliberately hidden away. If we take it without permission—isn't that a little too…?
+@char du tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe.yhappy2: Oh, come on, it's not like we're stealing it to take home. We'll study it a bit, then put it back. It might just be a worthless chunk of ore.
+@hide du
+@char xizhonghe tint:grey
+@char zhaqi.ynormal tint:white
+zhaqi: We need to think this through. If we're found out, the consequences will be serious.
+@hideChars
+@char yang.ypa tint:white
+yang: If the headmaster finds out… could we be expelled?
+@char yang tint:grey
+@char du.yangry tint:white
+du: Coward. As long as you don't tell and I don't tell, who's going to know?
+@hideChars
+@char zhaqi tint:grey
+@char xizhonghe.yangry tint:white
+xizhonghe: Exactly. Don't forget what you came here for. Isn't life about finding a little excitement?
+@char xizhonghe tint:grey
+@char zhaqi.yangry tint:white
+zhaqi: All right, since everyone agrees, let's take the stone for now. But once we've figured out its secret, we must quietly put it back exactly where it was.
+zhaqi: And one more thing—this is a secret between the four of us.
+@char zhaqi tint:grey
+@char xizhonghe.yhappy tint:white
+xizhonghe: I, Xi Zhonghe, am about to reach the high point of my life!
+@hideChars
+@char yang.ypa tint:white
+@char du tint:grey
+yang: All right… As long as we're not found out, I don't mind.
+@char yang tint:grey
+@char du.yhappy tint:white
+du: Don't worry. This prince's lips are sealed tighter than a stone slab.
+@hideChars
+@char xizhonghe.yhappy  tint:white
+@char zhaqi.yhappy tint:white
+@print "   "
+@hideChars
+@char du.yhappy tint:white
+@char yang.yhappy tint:white
+The four exchange smiles, as if they have formed some sort of impromptu sacred pact between boys. Then they quietly and carefully wrap up the stone glowing red and slip out of the woodshed.
+@hideChars
+But in a corner we fail to notice, at one corner of the gap in the stone slab, a corner of an old slip of paper peeks out, bearing words written in an archaic hand:
+“One stone answers one lifetime, red blood stains azalea blossoms. A thousand flames manifest ten thousand years; Chifeng weeps in remembrance and steadfast attachment.”
+@ach ACH_CH3_CLEAR
+@save
+Thank you for playing the Mongolian Wind: Chongzheng Academy demo (Chapters 1–2). The full game is available on Steam, App Store, and Google Play.
+@stop
+@stop
+
+
+
+
