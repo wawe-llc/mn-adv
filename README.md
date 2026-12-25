@@ -1,5 +1,7 @@
 # mn-adv
 
+**English** | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [Монгол / ᠮᠣᠩᠭᠣᠯ](README.mn.md)
+
 **A Mongolian-born cross-platform Visual Novel / ADV engine written in Rust & Bevy 0.18.**
 
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE-MIT)
@@ -10,11 +12,23 @@ Mongolian** shaping (top-to-bottom, left-to-right columns via HarfRust + tiny-sk
 **zero-SDK 2D mesh avatars** (`bevy_mesh_avatar`), full **gamepad / handheld support**,
 and **data-driven `.mnadv` scripts** — all in a single Rust + Bevy workspace.
 
-> **中文简介**：源自蒙古题材商业作品的 Rust + Bevy 0.18 跨平台视觉小说 / ADV 引擎。原生支持标准 Unicode 传统竖排蒙文排版、无 Live2D SDK 授权费的 2D 网格动态立绘（`bevy_mesh_avatar`）、完整手柄支持，以及 Web/Android/iOS/macOS 打包模板。引擎代码采用 `MIT OR Apache-2.0` 双许可；内置《蒙古之风》第 1–2 话试玩版素材版权归 WAWE LLC 所有（详见 [`ASSETS_LICENSE.md`](examples/mongolian-wind-demo/ASSETS_LICENSE.md)）。
->
 > **日本語概要**：Rust & Bevy 0.18 製のクロスプラットフォーム対応ビジュアルノベル／ADV エンジンです。標準 Unicode 縦書きモンゴル文字組版、Live2D SDK 不要の 2D メッシュアバター (`bevy_mesh_avatar`)、ゲームパッド対応、Web/Android/iOS/macOS テンプレートを備えています。エンジンは `MIT OR Apache-2.0`、同梱の体験版アセット（第1〜2話）は WAWE LLC が著作権を留保します。
 >
+> **中文简介**：源自蒙古题材商业作品的 Rust + Bevy 0.18 跨平台视觉小说 / ADV 引擎。原生支持标准 Unicode 传统竖排蒙文排版、无 Live2D SDK 授权费的 2D 网格动态立绘（`bevy_mesh_avatar`）、完整手柄支持，以及 Web/Android/iOS/macOS 打包模板。引擎代码采用 `MIT OR Apache-2.0` 双许可；内置《蒙古之风》第 1–2 话试玩版素材版权归 WAWE LLC 所有（详见 [`ASSETS_LICENSE.md`](examples/mongolian-wind-demo/ASSETS_LICENSE.md)）。
+>
 > **ᠮᠣᠩᠭᠣᠯ ᠲᠣᠪᠴᠢ ᠲᠠᠨᠢᠯᠴᠠᠭᠤᠯᠭ᠎ᠠ**：Rust ᠪᠠ Bevy 0.18 ᠳᠡᠭᠡᠷ᠎ᠡ ᠪᠦᠲᠦᠭᠡᠭᠰᠡᠨ ᠣᠯᠠᠨ ᠲᠠᠪᠴᠠᠩᠲᠤ ᠬᠠᠷᠠᠭᠠᠨ ᠤ ᠲᠤᠭᠤᠵᠢ / ADV ᠬᠥᠳᠡᠯᠭᠡᠭᠦᠷ᠃
+
+---
+
+## Screenshots
+
+| | |
+| :---: | :---: |
+| ![Title Screen — English UI & Steppe Calligraphy](examples/mongolian-wind-demo/screenshots/title-en.jpg)<br><sub>Title Screen (English UI & Steppe Calligraphy)</sub> | ![English Gameplay & Dialogue UI](examples/mongolian-wind-demo/screenshots/dialogue-en.jpg)<br><sub>English Gameplay & Achievement Toast</sub> |
+| ![Japanese Localization — Chongzheng Academy](examples/mongolian-wind-demo/screenshots/dialogue-ja.jpg)<br><sub>Japanese Localization (Chongzheng Academy)</sub> | ![Chinese Branching Choices & ADV Toolbar](examples/mongolian-wind-demo/screenshots/choices-zh.jpg)<br><sub>Chinese Branching Choices & ADV Toolbar</sub> |
+| ![Traditional Vertical Unicode Mongolian](examples/mongolian-wind-demo/screenshots/dialogue-mn-mong.jpg)<br><sub>Traditional Vertical Unicode Mongolian (`mn-Mong`)</sub> | ![Built-in Historical Glossary / Tips](examples/mongolian-wind-demo/screenshots/tips-en.jpg)<br><sub>Built-in Historical Glossary / Tips</sub> |
+
+<sub>Captured live from the bundled *Mongolian Wind: Chongzheng Academy* Chapters 1–2 demo ([`examples/mongolian-wind-demo/`](examples/mongolian-wind-demo/), see [`ASSETS_LICENSE.md`](examples/mongolian-wind-demo/ASSETS_LICENSE.md)).</sub>
 
 ---
 
@@ -24,7 +38,7 @@ and **data-driven `.mnadv` scripts** — all in a single Rust + Bevy workspace.
 - **Native Traditional Mongolian vertical typography**: Uses `harfrust`, `ttf-parser`, and `tiny-skia` to shape and wrap Unicode Mongolian (`U+1800–U+18AF`) vertically with zero legacy PUA font hacks.
 - **Native 2D mesh avatars (`bevy_mesh_avatar`)**: Bone deformation, physics sway, blinking, and kana lip-sync directly in Bevy 0.18 — no proprietary SDK or WebView required.
 - **Declarative `.mnadv` scripts (`mn-adv-script`)**: Simple plain-text syntax with labels, commands, choices, variables, expressions, and multi-locale overrides.
-- **7-language UI & localization**: Simplified Chinese, Traditional Chinese, Japanese, English, Russian, Traditional Mongolian, and Cyrillic Mongolian.
+- **7-language UI & localization**: English, Japanese, Simplified Chinese, Traditional Chinese, Russian, Traditional Mongolian, and Cyrillic Mongolian.
 - **Full game-feel toolkit**: Auto-play, skip mode (read-only or all), backlog with rollback, manual + quick save slots, CG/music galleries, glossary (Tips), achievements, and controller navigation.
 - **Optional encrypted asset container (`mn-adv-asset-pack`)**: AES-256-GCM + zlib indexed archive reader.
 - **Console C++20 core & 14 pure-C retro ports (`ports/`)**: Platform-neutral C++20 core (`console-core/`) for integrating custom console hosts, plus open-SDK pure-C runtimes and offline packers for **Dreamcast, Saturn, GBA, GameCube, Wii, N64, NDS, 3DS, PC-FX, PS1, PS2, PSP, PS Vita, and Sharp X68000**.
