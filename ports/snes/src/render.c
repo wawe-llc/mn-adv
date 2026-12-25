@@ -179,9 +179,11 @@ void render_draw(SnesUiState *ui, const SnesNode *node) {
         }
         draw_rule(26);
     } else if (ui->mode == SCREEN_INFO) {
+        clear_text_rows(0, 14);
+        render_load_bg(SNES_QR_BG_ID);
         draw_rule(16);
-        consoleDrawText(4, 18, "END OF FREE DEMO (CH.1-2)");
-        consoleDrawText(4, 20, "Full Version & Updates:");
+        consoleDrawText(4, 18, "SCAN QR FOR FULL VERSION");
+        consoleDrawText(4, 20, "Free demo (Ch.1-2) complete");
         consoleDrawText(4, 22, "https://mc2.wawe.jp/");
         consoleDrawText(4, 24, "Press A / B to return");
         draw_rule(26);

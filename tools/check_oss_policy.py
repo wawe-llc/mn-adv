@@ -42,6 +42,7 @@ FORBIDDEN_BINARY_EXTENSIONS = {
     ".3dsx", ".cia", ".vpk", ".self", ".velf", ".sfb", ".cue", ".a", ".smdh",
     ".nro", ".nacp", ".rpx", ".wuhb", ".xbe", ".sfc", ".smc", ".nes", ".pce",
     ".gen", ".obj", ".sym", ".pic",
+    ".exe", ".com", ".img", ".tap", ".t88", ".prg", ".crt", ".d64", ".dsk",
 }
 FORBIDDEN_PORT_PREFIXES = (
     "ports/switch/",

@@ -1,3 +1,4 @@
+#define MNADV_PCE_QR_IMPL
 #include "render.h"
 #include <conio.h>
 
@@ -162,13 +163,25 @@ void render_draw(PceUiState *ui, const PceNode *node) {
         }
         draw_rule(20);
     } else if (ui->mode == SCREEN_INFO) {
+        unsigned char r, c, bit;
+        unsigned int bi;
         set_bg_mood(0);
-        draw_rule(4);
-        gotoxy(5, 6);  cputs("END OF FREE DEMO (CH.1-2)");
-        gotoxy(5, 9);  cputs("Full Version & Updates:");
-        gotoxy(5, 11); cputs("https://mc2.wawe.jp/");
-        gotoxy(5, 15); cputs("Press I / II to return");
-        draw_rule(18);
+        /* Crisp black-on-white QR code using conio reverse-video cells */
+        for (r = 0; r < PCE_QR_SIZE + 2u; r++) {
+            gotoxy(4, r);
+            for (c = 0; c < PCE_QR_SIZE + 2u; c++) {
+                bit = 0;
+                if (r > 0 && r <= PCE_QR_SIZE && c > 0 && c <= PCE_QR_SIZE) {
+                    bi = (unsigned int)(r - 1u) * PCE_QR_SIZE + (unsigned int)(c - 1u);
+                    bit = (unsigned char)((g_pce_qr_bits[bi >> 3] >> (7u - (bi & 7u))) & 1u);
+                }
+                revers(bit ? 0 : 1);
+                cputc(' ');
+            }
+        }
+        revers(0);
+        gotoxy(2, 27);
+        cputs("https://mc2.wawe.jp/ (I/II:Back)");
     }
 
     if (ui->toast_timer > 0 && ui->toast_msg) {

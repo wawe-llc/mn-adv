@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[3]
 PROJECT_ROOT = Path(os.environ.get("MN_ADV_PROJECT_DIR", str(ROOT / "examples" / "mongolian-wind-demo")))
 EXPORT_JSON = ROOT / "build" / "retro" / "free-demo.json"
 OUT_DIR = ROOT / "build" / "snes"
+PROJECT_URL = os.environ.get("MN_ADV_PROJECT_URL", "https://mc2.wawe.jp/")
 
 FONT_FALLBACK = PROJECT_ROOT / "assets" / "fonts" / "LiberationSans.ttf"
 TITLE_BG_SRC = PROJECT_ROOT / "assets" / "ui" / "title-psd" / "background.jpg"
@@ -178,6 +179,30 @@ def build_title_bg() -> Image.Image:
     return bg.convert("RGB")
 
 
+def build_qr_bg() -> Image.Image:
+    import qrcode
+    qr = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT_L, box_size=1, border=0)
+    qr.add_data(PROJECT_URL)
+    qr.make(fit=True)
+    m = qr.get_matrix()
+    ms = len(m)
+    scale = max(1, min(4, 108 // ms))
+    qp = ms * scale
+    card = 116
+    canvas = Image.new("RGB", (BG_W, BG_H), (22, 42, 72))
+    cx0 = (BG_W - card) // 2
+    cy0 = (BG_H - card) // 2
+    dr = ImageDraw.Draw(canvas)
+    dr.rectangle((cx0, cy0, cx0 + card - 1, cy0 + card - 1), fill=(255, 255, 255))
+    ox = (BG_W - qp) // 2
+    oy = (BG_H - qp) // 2
+    for r, row in enumerate(m):
+        for c, bit in enumerate(row):
+            if bit:
+                dr.rectangle((ox + c * scale, oy + r * scale, ox + (c + 1) * scale - 1, oy + (r + 1) * scale - 1), fill=(0, 0, 0))
+    return canvas
+
+
 def render_chapter_title(chapter_num: int) -> Image.Image:
     canvas = Image.new("RGB", (BG_W, BG_H), (14, 14, 16))
     if CHAPTER_INK_SRC.is_file():
@@ -304,6 +329,8 @@ def main() -> None:
             bg_imgs.append(Image.new("RGB", (BG_W, BG_H), (14, 14, 16)))
     title_bg_id = len(bg_imgs)
     bg_imgs.append(build_title_bg())
+    qr_bg_id = len(bg_imgs)
+    bg_imgs.append(build_qr_bg())
 
     bg_sizes: list[int] = []
     bg_asm: list[str] = []
@@ -377,6 +404,7 @@ def main() -> None:
 
 #define SNES_BG_COUNT           {len(bg_imgs)}
 #define SNES_TITLE_BG_ID        {title_bg_id}
+#define SNES_QR_BG_ID           {qr_bg_id}
 #define SNES_NODE_COUNT         {len(nodes_src)}
 #define SNES_NODES_PER_CHUNK    {NODES_PER_CHUNK}
 #define SNES_STR_COUNT          {len(raw_strs)}

@@ -35,7 +35,7 @@ cmake --build build/console-core-test
 
 ---
 
-## 2. Pure-C Console & Retro Ports (22 Platforms)
+## 2. Pure-C Console & Retro Computer Ports (26 Platforms)
 
 Export the compact two-chapter demo graph (`Stage1` + `stage3`, `ja` + `zh-Hans` + `en`)
 once from Rust:
@@ -47,7 +47,8 @@ cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 Every `pack_<platform>.py` script reads `build/retro/free-demo.json` plus
 `MN_ADV_PROJECT_DIR` (defaults to `examples/mongolian-wind-demo`), uses the
 pinned SIL OFL fonts (`NotoSansSC-Regular.otf`, `LiberationSans.ttf`) and the
-CC0 UI SFX in `ports/shared/sfx/`, and outputs target-ready packed data under
+CC0 UI SFX in `ports/shared/sfx/`, includes a scannable demo-end graphical QR
+code on all 26 platforms, and outputs target-ready packed data under
 `build/<platform>/`. Override the QR card URL with `MN_ADV_PROJECT_URL`
 (default: `https://mc2.wawe.jp/`).
 
@@ -74,6 +75,10 @@ CC0 UI SFX in `ports/shared/sfx/`, and outputs target-ready packed data under
 | PlayStation Portable | `ports/psp/` | PSPSDK | `python3 ports/psp/tools/pack_psp.py` |
 | PlayStation Vita | `ports/vita/` | VitaSDK (960×544 framebuffer + touch + `sceAudioOut`) | `python3 ports/vita/tools/pack_vita.py` |
 | Original Xbox | `ports/xbox/` | `nxdk` (`XVideo` + `XAudio` + `SDL_GameController`) | `python3 ports/xbox/tools/pack_xbox.py` |
+| IBM PC / MS-DOS | `ports/dos/` | DJGPP (`i586-pc-msdosdjgpp-gcc`, VGA Mode 13h + OPL2) | `python3 ports/dos/tools/pack_dos.py` |
+| NEC PC-9801 / PC-9821 | `ports/pc98/` | Open Watcom V2 (`wcc`/`wlink` 16-bit, 640×400 + OPN) | `python3 ports/pc98/tools/pack_pc98.py` |
+| Commodore Amiga | `ports/amiga/` | `m68k-amigaos-gcc` (OCS/ECS 320×256 32-color) | `python3 ports/amiga/tools/pack_amiga.py` |
+| MSX / MSX2 | `ports/msx/` | `z88dk` (`+msx -subtype=msxdos`, AY-3-8910 + VDP QR) | `python3 ports/msx/tools/pack_msx.py` |
 | Sharp X68000 | `ports/x68000/` | `elf2x68k` (`m68k-xelf-gcc`) + `mk_hdf.py` | `python3 ports/x68000/tools/pack_x68000.py` |
 
 ### Shared Assets

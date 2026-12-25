@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 EXPORT_JSON = ROOT / "build" / "retro" / "free-demo.json"
 OUT_DIR = ROOT / "build" / "pce"
+PROJECT_URL = os.environ.get("MN_ADV_PROJECT_URL", "https://mc2.wawe.jp/")
 
 BANK_SIZE = 8192
 NODE_BANK_BASE = 4
@@ -204,6 +205,20 @@ def main() -> None:
 
     (OUT_DIR / "banks.s").write_text("\n".join(asm_lines) + "\n", encoding="utf-8")
 
+    import qrcode
+    qr = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT_L, box_size=1, border=0)
+    qr.add_data(PROJECT_URL)
+    qr.make(fit=True)
+    m = qr.get_matrix()
+    qr_sz = len(m)
+    qr_bits = bytearray((qr_sz * qr_sz + 7) // 8)
+    for r, row in enumerate(m):
+        for c, bit in enumerate(row):
+            if bit:
+                bi = r * qr_sz + c
+                qr_bits[bi >> 3] |= 1 << (7 - (bi & 7))
+    qr_c = ", ".join(f"0x{b:02X}" for b in qr_bits)
+
     meta_h = f"""#ifndef MNADV_PCE_META_H
 #define MNADV_PCE_META_H
 
@@ -218,6 +233,14 @@ def main() -> None:
 #define PCE_SCENE_COUNT        {len(bgs)}u
 #define PCE_SCENE_STRIDE       {SCENE_STRIDE}u
 #define PCE_CHOICE_ENTRY_COUNT {len(choice_entries)}u
+#define PCE_QR_SIZE            {qr_sz}u
+#define PCE_QR_BYTES           {len(qr_bits)}u
+
+#ifdef MNADV_PCE_QR_IMPL
+static const unsigned char g_pce_qr_bits[PCE_QR_BYTES] = {{
+    {qr_c}
+}};
+#endif
 
 #endif
 """

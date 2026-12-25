@@ -1,3 +1,4 @@
+#define MNADV_NES_QR_IMPL
 #include <conio.h>
 #include "render.h"
 
@@ -143,12 +144,23 @@ void render_draw(NesUiState *ui, const NesNode *node) {
         }
         draw_rule(21);
     } else if (ui->mode == SCREEN_INFO) {
-        draw_rule(4);
-        gotoxy(3, 7);  cputs("END OF FREE DEMO (1-2)");
-        gotoxy(3, 10); cputs("Full Version & Info:");
-        gotoxy(3, 12); cputs("https://mc2.wawe.jp/");
-        gotoxy(3, 16); cputs("Press A / B to return");
-        draw_rule(20);
+        unsigned char r, c, bit;
+        unsigned int bi;
+        for (r = 0; r < NES_QR_SIZE + 2u; r++) {
+            gotoxy(2, r);
+            for (c = 0; c < NES_QR_SIZE + 2u; c++) {
+                bit = 0;
+                if (r > 0 && r <= NES_QR_SIZE && c > 0 && c <= NES_QR_SIZE) {
+                    bi = (unsigned int)(r - 1u) * NES_QR_SIZE + (unsigned int)(c - 1u);
+                    bit = (unsigned char)((g_nes_qr_bits[bi >> 3] >> (7u - (bi & 7u))) & 1u);
+                }
+                revers(bit ? 0 : 1);
+                cputc(' ');
+            }
+        }
+        revers(0);
+        gotoxy(5, 27);
+        cputs("https://mc2.wawe.jp/");
     }
 
     if (ui->toast_timer > 0 && ui->toast_msg) {
