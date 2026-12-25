@@ -33,7 +33,7 @@
 - **7 хэлний UI ба орчуулга**: Англи, Япон, Хялбаршуулсан хятад, Уламжлалт хятад, Орос, Уламжлалт монгол бичиг, Кирилл монгол хэл.
 - **Визуал новеллийн иж бүрэн хэрэгсэл**: Автомат унших, алгасах горим, буцаан үзэх боломжтой ярианы түүх, гар ба түргэн хадгалалт, CG/хөгжмийн галерей, тайлбар толь (Tips), амжилт, геймпад удирдлага.
 - **Шифрлэгдсэн нөөцийн сав (`mn-adv-asset-pack`, сонголттой)**: AES-256-GCM + zlib индексжүүлсэн архив уншигч.
-- **C++20 консол цөм ба 14 цэвэр C ретро порт (`ports/`)**: Тавцангаас үл хамаарах C++20 цөм (`console-core/`) болон **Dreamcast, Saturn, GBA, GameCube, Wii, N64, NDS, 3DS, PC-FX, PS1, PS2, PSP, PS Vita, Sharp X68000** консолуудад зориулсан нээлттэй SDK C хувилбар, офлайн баглагчид.
+- **C++20 консол цөм ба 18 цэвэр C консол/ретро порт (`ports/`)**: Тавцангаас үл хамаарах C++20 цөм (`console-core/`) болон **Dreamcast, Saturn, GBA, GameCube, Wii, Wii U, Switch (libnx), N64, NDS, 3DS, PC-FX, PS1, PS2, PS3 (PSL1GHT), PSP, PS Vita, Original Xbox (nxdk), Sharp X68000** консолуудад зориулсан нээлттэй SDK C хувилбар, офлайн баглагчид.
 
 ---
 
@@ -56,8 +56,8 @@ mn-adv/
 │   └── macos/              # XcodeGen macOS + StoreKit 2 + GameController гүүр
 ├── ports/
 │   ├── console-core/       # Тавцангаас үл хамаарах C++20 цөм ба PCM холигч (CMake)
-│   ├── dreamcast/ saturn/ gba/ gc/ wii/ n64/ nds/ 3ds/
-│   ├── pcfx/ ps1/ ps2/ psp/ vita/ x68000/
+│   ├── dreamcast/ saturn/ gba/ gc/ wii/ wiiu/ switch-homebrew/ n64/ nds/ 3ds/
+│   ├── pcfx/ ps1/ ps2/ ps3/ psp/ vita/ xbox/ x68000/
 │   └── shared/sfx/         # Ретро баглагчдын ашиглах CC0 дууны эффект
 └── tools/
     ├── generate_oss_ui_icons.py
@@ -92,7 +92,7 @@ cmake -S ports/console-core -B build/console-core-test
 cmake --build build/console-core-test
 ./build/console-core-test/mn_adv_console_tests build/console-bundle/mn_adv_bundle.json
 
-# Ретро туршилтын өгөгдөл экспортлох (14 портын дэлгэрэнгүй: ports/README.md)
+# Ретро туршилтын өгөгдөл экспортлох (18 портын дэлгэрэнгүй: ports/README.md)
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 

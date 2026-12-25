@@ -4,9 +4,9 @@ All files in `ports/` are dual-licensed under **`MIT OR Apache-2.0`** (except
 the CC0 1.0 Kenney UI click SFX under `ports/shared/sfx/`).
 
 > **NDA-free policy:** This repository intentionally excludes proprietary
-> commercial console SDK adapters (e.g., Nintendo Switch, PlayStation 5, and
-> Xbox GDK shells). Only the platform-neutral C++20 core (`console-core/`) and
-> homebrew open-SDK pure-C retro ports are included here.
+> commercial console SDK adapters (e.g., proprietary Nintendo Switch SDK,
+> PlayStation 5, and Xbox GDK shells). Only the platform-neutral C++20 core
+> (`console-core/`) and open-SDK pure-C console/retro ports are included here.
 
 ---
 
@@ -35,7 +35,7 @@ cmake --build build/console-core-test
 
 ---
 
-## 2. Pure-C Retro Console Ports (14 Platforms)
+## 2. Pure-C Console & Retro Ports (18 Platforms)
 
 Export the compact two-chapter demo graph (`Stage1` + `stage3`, `ja` + `zh-Hans`)
 once from Rust:
@@ -61,17 +61,21 @@ CC0 UI SFX in `ports/shared/sfx/`, and outputs target-ready packed data under
 | Nintendo 64 | `ports/n64/` | libdragon (`mksprite`, `audioconv64`) | `python3 ports/n64/tools/pack_n64.py` |
 | Nintendo DS | `ports/nds/` | devkitARM / libnds | `python3 ports/nds/tools/pack_nds.py` |
 | Nintendo 3DS | `ports/3ds/` | devkitARM / libctru (dual-screen + touch + NDSP) | `python3 ports/3ds/tools/pack_3ds.py` |
+| Nintendo Wii U | `ports/wiiu/` | devkitPPC / `wut` (`OSScreen` + `VPAD` + `sndcore2`) | `python3 ports/wiiu/tools/pack_wiiu.py` |
+| Nintendo Switch (homebrew) | `ports/switch-homebrew/` | devkitA64 / `libnx` (1280×720 linear FB + `audout`) | `python3 ports/switch-homebrew/tools/pack_switch.py` |
 | NEC PC-FX | `ports/pcfx/` | V810 GCC + open IPL (`tools/open_ipl/`) | `python3 ports/pcfx/tools/pack_pcfx.py` |
 | PlayStation 1 | `ports/ps1/` | PSn00bSDK + CMake + `mkpsxiso` | `python3 ports/ps1/tools/pack_ps1.py` |
 | PlayStation 2 | `ports/ps2/` | PS2SDK + gsKit | `python3 ports/ps2/tools/pack_ps2.py` |
+| PlayStation 3 | `ports/ps3/` | PSL1GHT (`rsx` + `io/pad` + `audio`) | `python3 ports/ps3/tools/pack_ps3.py` |
 | PlayStation Portable | `ports/psp/` | PSPSDK | `python3 ports/psp/tools/pack_psp.py` |
 | PlayStation Vita | `ports/vita/` | VitaSDK (960×544 framebuffer + touch + `sceAudioOut`) | `python3 ports/vita/tools/pack_vita.py` |
+| Original Xbox | `ports/xbox/` | `nxdk` (`XVideo` + `XAudio` + `SDL_GameController`) | `python3 ports/xbox/tools/pack_xbox.py` |
 | Sharp X68000 | `ports/x68000/` | `elf2x68k` (`m68k-xelf-gcc`) + `mk_hdf.py` | `python3 ports/x68000/tools/pack_x68000.py` |
 
 ### Shared Assets
 
 - `ports/shared/sfx/`: Kenney UI SFX (`click1.ogg`, `mouseclick1.ogg`, CC0 1.0).
-- Procedural icons (`MIT OR Apache-2.0`): `ports/nds/icon.gif` (32×32), `ports/wii/icon.png` (128×48), `ports/3ds/icon.png` (48×48), `ports/vita/sce_sys/icon0.png` (128×128).
+- Procedural icons (`MIT OR Apache-2.0`): `ports/nds/icon.gif` (32×32), `ports/wii/icon.png` (128×48), `ports/wiiu/icon.png` (128×128), `ports/3ds/icon.png` (48×48), `ports/switch-homebrew/icon.jpg` (256×256), `ports/ps3/ICON0.PNG` (320×176), `ports/vita/sce_sys/icon0.png` (128×128).
 
 ### Python Packer Requirements
 

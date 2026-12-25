@@ -41,7 +41,7 @@ and **data-driven `.mnadv` scripts** — all in a single Rust + Bevy workspace.
 - **7-language UI & localization**: English, Japanese, Simplified Chinese, Traditional Chinese, Russian, Traditional Mongolian, and Cyrillic Mongolian.
 - **Full game-feel toolkit**: Auto-play, skip mode (read-only or all), backlog with rollback, manual + quick save slots, CG/music galleries, glossary (Tips), achievements, and controller navigation.
 - **Optional encrypted asset container (`mn-adv-asset-pack`)**: AES-256-GCM + zlib indexed archive reader.
-- **Console C++20 core & 14 pure-C retro ports (`ports/`)**: Platform-neutral C++20 core (`console-core/`) for integrating custom console hosts, plus open-SDK pure-C runtimes and offline packers for **Dreamcast, Saturn, GBA, GameCube, Wii, N64, NDS, 3DS, PC-FX, PS1, PS2, PSP, PS Vita, and Sharp X68000**.
+- **Console C++20 core & 18 pure-C console/retro ports (`ports/`)**: Platform-neutral C++20 core (`console-core/`) for integrating custom console hosts, plus open-SDK pure-C runtimes and offline packers for **Dreamcast, Saturn, GBA, GameCube, Wii, Wii U, Switch (libnx), N64, NDS, 3DS, PC-FX, PS1, PS2, PS3 (PSL1GHT), PSP, PS Vita, Original Xbox (nxdk), and Sharp X68000**.
 
 ---
 
@@ -64,8 +64,8 @@ mn-adv/
 │   └── macos/              # XcodeGen macOS + StoreKit 2 + GameController bridge
 ├── ports/
 │   ├── console-core/       # Platform-neutral C++20 runtime & PCM mixer (CMake)
-│   ├── dreamcast/ saturn/ gba/ gc/ wii/ n64/ nds/ 3ds/
-│   ├── pcfx/ ps1/ ps2/ psp/ vita/ x68000/
+│   ├── dreamcast/ saturn/ gba/ gc/ wii/ wiiu/ switch-homebrew/ n64/ nds/ 3ds/
+│   ├── pcfx/ ps1/ ps2/ ps3/ psp/ vita/ xbox/ x68000/
 │   └── shared/sfx/         # CC0 UI click SFX used by retro packers
 └── tools/
     ├── generate_oss_ui_icons.py
@@ -100,7 +100,7 @@ cmake -S ports/console-core -B build/console-core-test
 cmake --build build/console-core-test
 ./build/console-core-test/mn_adv_console_tests build/console-bundle/mn_adv_bundle.json
 
-# Export the compact retro demo graph (see ports/README.md for all 14 pure-C ports)
+# Export the compact retro demo graph (see ports/README.md for all 18 pure-C ports)
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 
