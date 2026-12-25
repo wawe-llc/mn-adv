@@ -94,6 +94,14 @@ cmake --build build/console-core-test
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 
+### 安装预编译试玩版（macOS / Linux）
+
+```sh
+brew install wawe-llc/tap/mn-adv
+```
+
+Flatpak、AUR（`PKGBUILD`）与 Nixpkgs（`mn-adv.nix`）的 Linux 打包元数据位于 [`packaging/linux/`](packaging/linux/)。
+
 ### 指向你自己的游戏工程
 
 通过环境变量 `MN_ADV_PROJECT` 指定任意 `game.toml`：

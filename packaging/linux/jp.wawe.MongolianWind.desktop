@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Mongolian Wind
+GenericName=Visual Novel
+Comment=Mongolian Wind: Chongzheng Academy Chapters 1-2 Demo (mn-adv engine)
+Exec=mn-adv
+Icon=jp.wawe.MongolianWind
+Terminal=false
+Categories=Game;AdventureGame;
+Keywords=visual-novel;adv;mongolian;rust;bevy;

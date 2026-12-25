@@ -13,6 +13,12 @@ Copyright © 2026 WAWE LLC. All rights reserved.
 You may download, compile, run, and inspect these Chapters 1–2 demo files
 **solely** to evaluate, test, debug, and learn the **mn-adv** engine.
 
+- **Verbatim Distribution:** Open-source software catalogs and package
+  repositories (including Flathub, Homebrew, Nixpkgs, AUR, and Rustyard) may
+  package and redistribute the **unmodified Chapters 1–2 demo bundle as a
+  whole** free of charge, provided copyright notices and this
+  `ASSETS_LICENSE.md` file remain intact.
+
 ## Restrictions
 
 - These story scripts, localized translations, character illustrations,

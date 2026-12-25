@@ -96,6 +96,14 @@ cmake --build build/console-core-test
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 
+### Бэлэн туршилтын хувилбар суулгах (macOS / Linux)
+
+```sh
+brew install wawe-llc/tap/mn-adv
+```
+
+Flatpak, AUR (`PKGBUILD`), Nixpkgs (`mn-adv.nix`)-ийн Linux багцлалтын файлууд [`packaging/linux/`](packaging/linux/) хавтсанд байрлана.
+
 ### Өөрийн төслийг зааж өгөх
 
 `MN_ADV_PROJECT` орчны хувьсагчид өөрийн `game.toml` файлын замыг заана:

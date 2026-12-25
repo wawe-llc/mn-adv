@@ -104,6 +104,14 @@ cmake --build build/console-core-test
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 
+### Install Prebuilt Demo (macOS / Linux)
+
+```sh
+brew install wawe-llc/tap/mn-adv
+```
+
+Linux packaging metadata for Flatpak, AUR (`PKGBUILD`), and Nixpkgs (`mn-adv.nix`) lives under [`packaging/linux/`](packaging/linux/).
+
 ### Point the Engine at Your Own Project
 
 Set `MN_ADV_PROJECT` to any `game.toml`:

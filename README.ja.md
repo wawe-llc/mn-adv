@@ -94,6 +94,14 @@ cmake --build build/console-core-test
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 
+### ビルド済み体験版のインストール（macOS / Linux）
+
+```sh
+brew install wawe-llc/tap/mn-adv
+```
+
+Flatpak / AUR（`PKGBUILD`）/ Nixpkgs（`mn-adv.nix`）用の Linux パッケージ定義は [`packaging/linux/`](packaging/linux/) にあります。
+
 ### 独自プロジェクトを読み込む
 
 環境変数 `MN_ADV_PROJECT` に任意の `game.toml` を指定します：

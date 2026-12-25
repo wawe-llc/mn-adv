@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>jp.wawe.MongolianWind</id>
+  <name>Mongolian Wind</name>
+  <summary>Multilingual historical visual novel demo powered by the Rust/Bevy mn-adv engine</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT AND Apache-2.0 AND LicenseRef-proprietary</project_license>
+  <developer id="jp.wawe">
+    <name>WAWE LLC</name>
+  </developer>
+  <launchable type="desktop-id">jp.wawe.MongolianWind.desktop</launchable>
+  <description>
+    <p>
+      Mongolian Wind: Chongzheng Academy (Chapters 1–2 Demo) is a multilingual
+      historical visual novel powered by mn-adv, an open-source Rust and Bevy 0.18
+      Visual Novel / ADV engine built by WAWE LLC.
+    </p>
+    <p>
+      Highlights include native Standard Unicode vertical Traditional Mongolian
+      typography (top-to-bottom, left-to-right columns), 7-language UI and
+      localization, branching choices, backlog with rollback, CG/BGM galleries,
+      a built-in historical glossary (Tips), and full gamepad support.
+    </p>
+    <p>
+      The mn-adv engine source code is dual-licensed under MIT OR Apache-2.0.
+      The bundled Chapters 1–2 demo story, artwork, and audio are copyright
+      WAWE LLC and may be redistributed verbatim as part of the unmodified demo
+      bundle (see ASSETS_LICENSE.md).
+    </p>
+  </description>
+  <url type="homepage">https://github.com/wawe-llc/mn-adv</url>
+  <url type="bugtracker">https://github.com/wawe-llc/mn-adv/issues</url>
+  <url type="vcs-browser">https://github.com/wawe-llc/mn-adv</url>
+  <content_rating type="oars-1.1" />
+  <categories>
+    <category>Game</category>
+    <category>AdventureGame</category>
+  </categories>
+  <keywords>
+    <keyword>visual-novel</keyword>
+    <keyword>adv</keyword>
+    <keyword>mongolian</keyword>
+    <keyword>rust</keyword>
+    <keyword>bevy</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Title Screen (English UI and Steppe Calligraphy)</caption>
+      <image>https://raw.githubusercontent.com/wawe-llc/mn-adv/main/examples/mongolian-wind-demo/screenshots/title-en.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>English Gameplay and Achievement Toast</caption>
+      <image>https://raw.githubusercontent.com/wawe-llc/mn-adv/main/examples/mongolian-wind-demo/screenshots/dialogue-en.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Japanese Localization (Chongzheng Academy)</caption>
+      <image>https://raw.githubusercontent.com/wawe-llc/mn-adv/main/examples/mongolian-wind-demo/screenshots/dialogue-ja.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Traditional Vertical Unicode Mongolian</caption>
+      <image>https://raw.githubusercontent.com/wawe-llc/mn-adv/main/examples/mongolian-wind-demo/screenshots/dialogue-mn-mong.jpg</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.1.0" date="2026-12-26">
+      <description>
+        <p>Initial open-source release with the playable Chapters 1–2 demo.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,43 @@
+# Maintainer: WAWE LLC <info@wawe.jp>
+pkgname=mn-adv-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Mongolian Wind Chapters 1-2 Demo powered by the Rust/Bevy mn-adv ADV engine"
+arch=('x86_64')
+url="https://github.com/wawe-llc/mn-adv"
+license=('MIT' 'Apache-2.0' 'LicenseRef-proprietary')
+depends=('alsa-lib' 'gcc-libs' 'glibc' 'libx11' 'libxcursor' 'libxi' 'libxkbcommon' 'libxrandr' 'systemd-libs' 'wayland')
+provides=('mn-adv')
+conflicts=('mn-adv')
+source=(
+  "mn-adv-v${pkgver}-linux-x86_64.tar.gz::https://github.com/wawe-llc/mn-adv/releases/download/v${pkgver}/mn-adv-v${pkgver}-linux-x86_64.tar.gz"
+  "jp.wawe.MongolianWind.desktop::https://raw.githubusercontent.com/wawe-llc/mn-adv/main/packaging/linux/jp.wawe.MongolianWind.desktop"
+  "jp.wawe.MongolianWind.metainfo.xml::https://raw.githubusercontent.com/wawe-llc/mn-adv/main/packaging/linux/jp.wawe.MongolianWind.metainfo.xml"
+  "icon.png::https://raw.githubusercontent.com/wawe-llc/mn-adv/main/examples/mongolian-wind-demo/icon.png"
+)
+sha256sums=(
+  '0355116d5fb033ac51d34052d776d77a17855f48fb8674c5c6454d00a34bac20'
+  'SKIP'
+  'SKIP'
+  'SKIP'
+)
+
+package() {
+  install -dm755 "${pkgdir}/usr/lib/mn-adv" "${pkgdir}/usr/bin"
+  install -Dm755 "${srcdir}/mn-adv" "${pkgdir}/usr/lib/mn-adv/mn-adv"
+  install -Dm644 "${srcdir}/game.toml" "${pkgdir}/usr/lib/mn-adv/game.toml"
+  cp -a "${srcdir}/assets" "${pkgdir}/usr/lib/mn-adv/assets"
+  ln -s /usr/lib/mn-adv/mn-adv "${pkgdir}/usr/bin/mn-adv"
+
+  install -Dm644 "${srcdir}/jp.wawe.MongolianWind.desktop" \
+    "${pkgdir}/usr/share/applications/jp.wawe.MongolianWind.desktop"
+  install -Dm644 "${srcdir}/jp.wawe.MongolianWind.metainfo.xml" \
+    "${pkgdir}/usr/share/metainfo/jp.wawe.MongolianWind.metainfo.xml"
+  install -Dm644 "${srcdir}/icon.png" \
+    "${pkgdir}/usr/share/icons/hicolor/512x512/apps/jp.wawe.MongolianWind.png"
+
+  install -Dm644 "${srcdir}/LICENSE-MIT" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE-MIT"
+  install -Dm644 "${srcdir}/LICENSE-APACHE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE-APACHE"
+  install -Dm644 "${srcdir}/ASSETS_LICENSE.md" "${pkgdir}/usr/share/licenses/${pkgname}/ASSETS_LICENSE.md"
+  install -Dm644 "${srcdir}/THIRD_PARTY_LICENSES.md" "${pkgdir}/usr/share/licenses/${pkgname}/THIRD_PARTY_LICENSES.md"
+}
