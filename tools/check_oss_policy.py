@@ -41,6 +41,7 @@ FORBIDDEN_BINARY_EXTENSIONS = {
     ".pyc", ".cdi", ".iso", ".gba", ".nds",
     ".3dsx", ".cia", ".vpk", ".self", ".velf", ".sfb", ".cue", ".a", ".smdh",
     ".nro", ".nacp", ".rpx", ".wuhb", ".xbe", ".sfc", ".smc", ".nes", ".pce",
+    ".gen", ".obj", ".sym", ".pic",
 }
 FORBIDDEN_PORT_PREFIXES = (
     "ports/switch/",

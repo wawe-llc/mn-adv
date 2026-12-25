@@ -576,6 +576,12 @@ pub fn export_retro_demo_to_path(path: &std::path::Path) -> Result<(usize, usize
         "萨拉",
         "免费体验版（第1–2章）到此结束。\n按确认键查看完整版二维码指引。",
     )?;
+    let (_en_count, en) = export_retro_locale(
+        &lib,
+        Locale::English,
+        "Sara",
+        "End of the free demo (Chapters 1-2).\nPress confirm to view full version info.",
+    )?;
 
     let result = serde_json::json!({
         "format": 1,
@@ -583,6 +589,7 @@ pub fn export_retro_demo_to_path(path: &std::path::Path) -> Result<(usize, usize
         "locales": {
             "ja": ja,
             "zh-Hans": zh,
+            "en": en,
         },
         "sfx": lib.sfx,
     });

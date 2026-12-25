@@ -35,9 +35,9 @@ cmake --build build/console-core-test
 
 ---
 
-## 2. Pure-C Console & Retro Ports (18 Platforms)
+## 2. Pure-C Console & Retro Ports (22 Platforms)
 
-Export the compact two-chapter demo graph (`Stage1` + `stage3`, `ja` + `zh-Hans`)
+Export the compact two-chapter demo graph (`Stage1` + `stage3`, `ja` + `zh-Hans` + `en`)
 once from Rust:
 
 ```sh
@@ -54,7 +54,10 @@ CC0 UI SFX in `ports/shared/sfx/`, and outputs target-ready packed data under
 | Platform | Directory | Homebrew SDK / Toolchain | Asset Packer |
 | :--- | :--- | :--- | :--- |
 | Sega Dreamcast | `ports/dreamcast/` | KallistiOS (`kos.h`), SH-4 GCC, `mkdcdisc` | `python3 ports/dreamcast/tools/pack_dreamcast.py` |
+| Sega Mega Drive / Genesis | `ports/megadrive/` | SGDK (`m68k-elf-gcc`, 2 MB cap + SRAM) | `python3 ports/megadrive/tools/pack_megadrive.py` |
 | Sega Saturn | `ports/saturn/` | libyaul (`sh2eb-elf-gcc`, pass `MAKE_ISO_XORRISOFS=/usr/bin/xorrisofs`) | `python3 ports/saturn/tools/pack_saturn.py` |
+| Famicom / NES | `ports/nes/` | cc65 (`-t nes`, MMC3 256 KB PRG + 8 KB CHR + SRAM) | `python3 ports/nes/tools/pack_nes.py` |
+| Super Famicom / SNES | `ports/snes/` | PVSnesLib (`816-tcc` + `wla-65816`, 1 MB LoROM + SRAM) | `python3 ports/snes/tools/pack_snes.py` |
 | Game Boy Advance | `ports/gba/` | `arm-none-eabi-gcc` + bare-metal `crt0.s` + `gbafix.py` | `python3 ports/gba/tools/pack_gba.py` |
 | Nintendo GameCube | `ports/gc/` | devkitPPC / libogc + `build_gc_iso.py` | `python3 ports/gc/tools/pack_gc.py` |
 | Nintendo Wii | `ports/wii/` | devkitPPC / libogc (`wiiuse` + `fat` + `gx` + `asnd`) | `python3 ports/wii/tools/pack_wii.py` |
@@ -63,6 +66,7 @@ CC0 UI SFX in `ports/shared/sfx/`, and outputs target-ready packed data under
 | Nintendo 3DS | `ports/3ds/` | devkitARM / libctru (dual-screen + touch + NDSP) | `python3 ports/3ds/tools/pack_3ds.py` |
 | Nintendo Wii U | `ports/wiiu/` | devkitPPC / `wut` (`OSScreen` + `VPAD` + `sndcore2`) | `python3 ports/wiiu/tools/pack_wiiu.py` |
 | Nintendo Switch (homebrew) | `ports/switch-homebrew/` | devkitA64 / `libnx` (1280×720 linear FB + `audout`) | `python3 ports/switch-homebrew/tools/pack_switch.py` |
+| NEC PC Engine / TG-16 | `ports/pce/` | cc65 (`-t pce`, HuC6280 256 KB banked HuCard) | `python3 ports/pce/tools/pack_pce.py` |
 | NEC PC-FX | `ports/pcfx/` | V810 GCC + open IPL (`tools/open_ipl/`) | `python3 ports/pcfx/tools/pack_pcfx.py` |
 | PlayStation 1 | `ports/ps1/` | PSn00bSDK + CMake + `mkpsxiso` | `python3 ports/ps1/tools/pack_ps1.py` |
 | PlayStation 2 | `ports/ps2/` | PS2SDK + gsKit | `python3 ports/ps2/tools/pack_ps2.py` |

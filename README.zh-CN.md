@@ -31,7 +31,7 @@
 - **7 语言 UI 与本地化**：英语、日语、简体中文、繁体中文、俄语、传统蒙文与西里尔蒙文。
 - **完整视觉小说功能**：自动播放、跳过模式（仅已读 / 全部）、带回溯的对话记录、手动与快速存档槽位、CG / 音乐画廊、词条（Tips）、成就系统与手柄导航。
 - **可选加密资源包 (`mn-adv-asset-pack`)**：AES-256-GCM + zlib 索引式归档读取器。
-- **C++20 主机核心与 18 款纯 C 家用机/复古主机移植 (`ports/`)**：平台无关的 C++20 核心（`console-core/`），以及基于开源 SDK 的 **Dreamcast、Saturn、GBA、GameCube、Wii、Wii U、Switch (libnx)、N64、NDS、3DS、PC-FX、PS1、PS2、PS3 (PSL1GHT)、PSP、PS Vita、Original Xbox (nxdk)、Sharp X68000** 纯 C 运行时与离线打包器。
+- **C++20 主机核心与 22 款纯 C 家用机/复古主机移植 (`ports/`)**：平台无关的 C++20 核心（`console-core/`），以及基于开源 SDK 的 **NES、SNES、Mega Drive、PC Engine、Dreamcast、Saturn、GBA、GameCube、Wii、Wii U、Switch (libnx)、N64、NDS、3DS、PC-FX、PS1、PS2、PS3 (PSL1GHT)、PSP、PS Vita、Original Xbox (nxdk)、Sharp X68000** 纯 C 运行时与离线打包器。
 
 ---
 
@@ -54,8 +54,9 @@ mn-adv/
 │   └── macos/              # XcodeGen macOS + StoreKit 2 + GameController 桥接
 ├── ports/
 │   ├── console-core/       # 平台无关 C++20 运行时与 PCM 混音器（CMake）
-│   ├── dreamcast/ saturn/ gba/ gc/ wii/ wiiu/ switch-homebrew/ n64/ nds/ 3ds/
-│   ├── pcfx/ ps1/ ps2/ ps3/ psp/ vita/ xbox/ x68000/
+│   ├── nes/ snes/ megadrive/ pce/ dreamcast/ saturn/ gba/ gc/
+│   ├── wii/ wiiu/ switch-homebrew/ n64/ nds/ 3ds/ pcfx/
+│   ├── ps1/ ps2/ ps3/ psp/ vita/ xbox/ x68000/
 │   └── shared/sfx/         # 复古打包器共用的 CC0 点击音效
 └── tools/
     ├── generate_oss_ui_icons.py
@@ -90,7 +91,7 @@ cmake -S ports/console-core -B build/console-core-test
 cmake --build build/console-core-test
 ./build/console-core-test/mn_adv_console_tests build/console-bundle/mn_adv_bundle.json
 
-# 导出紧凑型复古演示图（18 个纯 C 端口详情见 ports/README.md）
+# 导出紧凑型复古演示图（22 个纯 C 端口详情见 ports/README.md）
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 
