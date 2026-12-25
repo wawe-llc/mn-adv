@@ -323,11 +323,15 @@ fn asset_root() -> String {
         if let Ok(path) = std::env::var("MN_ADV_ASSET_ROOT") {
             return path;
         }
-        if let Ok(exe) = std::env::current_exe()
-            && let Some(dir) = exe.parent()
-            && let Some(resolved) = resolve_asset_root_from_exe_dir(dir)
-        {
-            return resolved.to_string_lossy().into_owned();
+        if let Ok(exe) = std::env::current_exe() {
+            if let Some(resolved) = exe.parent().and_then(resolve_asset_root_from_exe_dir) {
+                return resolved.to_string_lossy().into_owned();
+            }
+            if let Ok(real_exe) = exe.canonicalize()
+                && let Some(resolved) = real_exe.parent().and_then(resolve_asset_root_from_exe_dir)
+            {
+                return resolved.to_string_lossy().into_owned();
+            }
         }
         let dev = std::path::Path::new(model::project_root_dev());
         if dev.is_dir() {
