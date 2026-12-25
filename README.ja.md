@@ -31,7 +31,7 @@
 - **7 言語 UI・ローカライズ**：英語、日本語、簡体字中国語、繁体字中国語、ロシア語、伝統モンゴル文字、キリル文字モンゴル語。
 - **ADV 標準機能一式**：オート再生、スキップ（既読／全て）、ロールバック付きバックログ、手動／クイックセーブ、CG／音楽ギャラリー、用語集（Tips）、実績、コントローラー操作。
 - **暗号化アセットコンテナ（任意、`mn-adv-asset-pack`）**：AES-256-GCM + zlib インデックス付きアーカイブリーダー。
-- **C++20 コンソールコア＆26 種の純 C コンソール・レトロ PC 移植 (`ports/`)**：独自コンソール統合向け C++20 コア（`console-core/`）に加え、**NES / SNES / Mega Drive / PC Engine / Dreamcast / Saturn / GBA / GameCube / Wii / Wii U / Switch (libnx) / N64 / NDS / 3DS / PC-FX / PS1 / PS2 / PS3 (PSL1GHT) / PSP / PS Vita / Original Xbox (nxdk) / MS-DOS / PC-9801 / Amiga / MSX2 / Sharp X68000** 向けオープン SDK 純 C ランタイムおよびオフラインパッカーを収録（全機種体験版末尾 QR コード対応）。
+- **C++20 コンソールコア＆30 種の純 C コンソール・レトロ PC 移植 (`ports/`)**：独自コンソール統合向け C++20 コア（`console-core/`）に加え、**NES / SNES / Mega Drive / PC Engine / Dreamcast / Saturn / GBA / GameCube / Wii / Wii U / Switch (libnx) / N64 / NDS / 3DS / PC-FX / PS1 / PS2 / PS3 (PSL1GHT) / PSP / PS Vita / Original Xbox (nxdk) / MS-DOS / PC-9801 / PC-8801 / Amiga / C64 / MSX2 / ZX Spectrum / Apple IIe / Sharp X68000** 向けオープン SDK 純 C ランタイムおよびオフラインパッカーを収録（全 30 機種体験版末尾グラフィカル QR コード対応）。
 
 ---
 
@@ -57,7 +57,7 @@ mn-adv/
 │   ├── nes/ snes/ megadrive/ pce/ dreamcast/ saturn/ gba/ gc/
 │   ├── wii/ wiiu/ switch-homebrew/ n64/ nds/ 3ds/ pcfx/
 │   ├── ps1/ ps2/ ps3/ psp/ vita/ xbox/
-│   ├── dos/ pc98/ amiga/ msx/ x68000/
+│   ├── dos/ pc98/ pc88/ amiga/ c64/ msx/ zxspectrum/ apple2/ x68000/
 │   └── shared/sfx/         # レトロパッカー用 CC0 UI クリック効果音
 └── tools/
     ├── generate_oss_ui_icons.py
@@ -92,7 +92,7 @@ cmake -S ports/console-core -B build/console-core-test
 cmake --build build/console-core-test
 ./build/console-core-test/mn_adv_console_tests build/console-bundle/mn_adv_bundle.json
 
-# レトロ移植向けデモデータのエクスポート（26 機種詳細は ports/README.md 参照）
+# レトロ移植向けデモデータのエクスポート（30 機種詳細は ports/README.md 参照）
 cargo run -p mn-adv-engine --example export_retro -- build/retro/free-demo.json
 ```
 

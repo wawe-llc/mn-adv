@@ -35,7 +35,7 @@ cmake --build build/console-core-test
 
 ---
 
-## 2. Pure-C Console & Retro Computer Ports (26 Platforms)
+## 2. Pure-C Console & Retro Computer Ports (30 Platforms)
 
 Export the compact two-chapter demo graph (`Stage1` + `stage3`, `ja` + `zh-Hans` + `en`)
 once from Rust:
@@ -48,9 +48,9 @@ Every `pack_<platform>.py` script reads `build/retro/free-demo.json` plus
 `MN_ADV_PROJECT_DIR` (defaults to `examples/mongolian-wind-demo`), uses the
 pinned SIL OFL fonts (`NotoSansSC-Regular.otf`, `LiberationSans.ttf`) and the
 CC0 UI SFX in `ports/shared/sfx/`, includes a scannable demo-end graphical QR
-code on all 26 platforms, and outputs target-ready packed data under
-`build/<platform>/`. Override the QR card URL with `MN_ADV_PROJECT_URL`
-(default: `https://mc2.wawe.jp/`).
+code on all 30 platforms (21 consoles + 9 retro computers), and outputs
+target-ready packed data under `build/<platform>/`. Override the QR card URL
+with `MN_ADV_PROJECT_URL` (default: `https://mc2.wawe.jp/`).
 
 | Platform | Directory | Homebrew SDK / Toolchain | Asset Packer |
 | :--- | :--- | :--- | :--- |
@@ -77,8 +77,12 @@ code on all 26 platforms, and outputs target-ready packed data under
 | Original Xbox | `ports/xbox/` | `nxdk` (`XVideo` + `XAudio` + `SDL_GameController`) | `python3 ports/xbox/tools/pack_xbox.py` |
 | IBM PC / MS-DOS | `ports/dos/` | DJGPP (`i586-pc-msdosdjgpp-gcc`, VGA Mode 13h + OPL2) | `python3 ports/dos/tools/pack_dos.py` |
 | NEC PC-9801 / PC-9821 | `ports/pc98/` | Open Watcom V2 (`wcc`/`wlink` 16-bit, 640×400 + OPN) | `python3 ports/pc98/tools/pack_pc98.py` |
+| NEC PC-8801 | `ports/pc88/` | `z88dk` (`+pc88`, YM2203 OPN + 640×200 QR) | `python3 ports/pc88/tools/pack_pc88.py` |
 | Commodore Amiga | `ports/amiga/` | `m68k-amigaos-gcc` (OCS/ECS 320×256 32-color) | `python3 ports/amiga/tools/pack_amiga.py` |
+| Commodore 64 | `ports/c64/` | cc65 (`-t c64`, Magic Desk `.crt` + SID + PETSCII QR) | `python3 ports/c64/tools/pack_c64.py` |
 | MSX / MSX2 | `ports/msx/` | `z88dk` (`+msx -subtype=msxdos`, AY-3-8910 + VDP QR) | `python3 ports/msx/tools/pack_msx.py` |
+| ZX Spectrum 48K/128K | `ports/zxspectrum/` | `z88dk` (`+zx`, Beeper/AY-3-8912 + VRAM QR) | `python3 ports/zxspectrum/tools/pack_zx.py` |
+| Apple IIe | `ports/apple2/` | cc65 (`-t apple2enh`, ProDOS + HGR QR) | `python3 ports/apple2/tools/pack_apple2.py` |
 | Sharp X68000 | `ports/x68000/` | `elf2x68k` (`m68k-xelf-gcc`) + `mk_hdf.py` | `python3 ports/x68000/tools/pack_x68000.py` |
 
 ### Shared Assets
