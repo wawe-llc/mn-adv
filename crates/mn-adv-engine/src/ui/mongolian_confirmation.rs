@@ -124,7 +124,7 @@ mod tests {
     }
     #[test]
     fn original_questions_and_options_fit_without_cutting_their_glyphs() {
-        for action in [ConfirmationAction::ToTitle, ConfirmationAction::OverwriteSave { slot: 99, page: 10 }] {
+        for action in [ConfirmationAction::ToTitle, ConfirmationAction::OverwriteSave { slot: 99, page: 10 }, ConfirmationAction::OpenStoreUrl] {
             let source = confirmation_message(Locale::Mongolian, action);
             let (columns, size) = label_columns(source, 26., Vec2::new(304., 176.));
             assert!(size >= 24.);

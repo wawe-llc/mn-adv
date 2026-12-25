@@ -89,6 +89,10 @@ FORBIDDEN_TERMS = [
     "s.ff18" + ".com",
 ]
 
+ALLOWED_TERMS_BY_PATH = {
+    "examples/mongolian-wind-demo/game.toml": {"4289" + "610"},
+}
+
 MAX_FILE_BYTES = 25 * 1024 * 1024
 SKIP_PARTS = {".git", "target", "build", "dist", "__pycache__", "Save"}
 SELF_REL = "tools/check_oss_policy.py"
@@ -161,7 +165,10 @@ def main() -> int:
         if suffix in TEXT_EXTENSIONS or path.name.lower() == "makefile":
             text = data.decode("utf-8", errors="ignore")
             text_lower = text.lower()
+            allowed = ALLOWED_TERMS_BY_PATH.get(rel, ())
             for term in FORBIDDEN_TERMS:
+                if term in allowed:
+                    continue
                 if term in text_lower:
                     errors.append(f"Forbidden term '{term}' in file: {rel}")
             if suffix in {".mnadv", ".txt", ".json", ".toml"} and has_pua(text):

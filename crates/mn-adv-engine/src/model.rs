@@ -13,6 +13,7 @@ pub const fn project_save_dir() -> &'static str { generated::raw::SAVE_DIR }
 pub const fn project_start_script() -> &'static str { generated::raw::START_SCRIPT }
 pub const fn project_demo_mode() -> bool { generated::raw::PROJECT_DEMO_MODE }
 pub const fn project_iap_product_id() -> &'static str { generated::raw::IAP_PRODUCT_ID }
+pub const fn project_store_url() -> &'static str { generated::raw::PROJECT_STORE_URL }
 pub const fn project_root_dev() -> &'static str { generated::raw::PROJECT_ROOT_DEV }
 pub fn default_project_locale() -> Locale { Locale::from_tag(generated::raw::DEFAULT_LOCALE_TAG) }
 

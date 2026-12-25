@@ -42,6 +42,8 @@ struct ProjectConfig {
     demo_mode: bool,
     #[serde(default = "default_iap_product")]
     iap_product_id: String,
+    #[serde(default)]
+    store_url: String,
 }
 
 #[derive(Deserialize)]
@@ -162,6 +164,10 @@ fn main() {
     out.push_str(&format!(
         "pub const IAP_PRODUCT_ID: &str = {:?};\n",
         manifest.project.iap_product_id
+    ));
+    out.push_str(&format!(
+        "pub const PROJECT_STORE_URL: &str = {:?};\n",
+        manifest.project.store_url.trim()
     ));
     out.push_str(&format!(
         "pub const FONT_CJK_PATH: &str = {:?};\n",

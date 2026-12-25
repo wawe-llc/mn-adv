@@ -8,6 +8,7 @@ scripts = ["Stage1", "stage3"]
 locales = ["zh-Hans", "ja", "en", "ru", "mn-Mong", "mn-Cyrl"]
 default_locale = "zh-Hans"
 demo_mode = true
+store_url = "https://store.steampowered.com/app/4289610/"
 iap_product_id = "full_unlock"
 
 [fonts]

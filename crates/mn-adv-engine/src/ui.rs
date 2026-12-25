@@ -1556,12 +1556,14 @@ enum UiAction {
 enum ConfirmationAction {
     ToTitle,
     OverwriteSave { slot: usize, page: usize },
+    OpenStoreUrl,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum ConfirmationReturn {
     Gameplay,
     SavePage(usize),
+    Title,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -5475,6 +5477,19 @@ fn handle_actions(
                 if session.finished && settings_ui.modal.is_empty() {
                     if session.script_name.eq_ignore_ascii_case("stage3") && !crate::build_mode::is_demo() {
                         next.set(AppState::Credits);
+                    } else if should_prompt_demo_store(
+                        crate::build_mode::is_demo(),
+                        crate::build_mode::external_store_url_enabled(),
+                        crate::build_mode::project_store_url(),
+                    ) {
+                        session.paused = true;
+                        spawn_confirmation(
+                            &mut commands,
+                            &assets,
+                            session.locale,
+                            ConfirmationAction::OpenStoreUrl,
+                            ConfirmationReturn::Title,
+                        );
                     } else {
                         next.set(AppState::Title);
                     }
@@ -5726,6 +5741,13 @@ fn handle_actions(
                         session.paused = false;
                         next.set(AppState::Title);
                     }
+                    ConfirmationAction::OpenStoreUrl => {
+                        let _ = crate::build_mode::open_external_url(
+                            crate::build_mode::project_store_url(),
+                        );
+                        session.paused = false;
+                        next.set(AppState::Title);
+                    }
                     ConfirmationAction::OverwriteSave { slot, page } => {
                         let paused = session.paused;
                         session.paused = false;
@@ -5753,6 +5775,10 @@ fn handle_actions(
                 }
                 match return_to {
                     ConfirmationReturn::Gameplay => session.paused = false,
+                    ConfirmationReturn::Title => {
+                        session.paused = false;
+                        next.set(AppState::Title);
+                    }
                     ConfirmationReturn::SavePage(page) => spawn_slots(
                         &mut commands,
                         &assets,
@@ -8912,6 +8938,10 @@ fn spawn_test_menu(
     );
 }
 
+fn should_prompt_demo_store(is_demo: bool, external_store_enabled: bool, store_url: &str) -> bool {
+    is_demo && external_store_enabled && crate::build_mode::is_valid_external_url(store_url)
+}
+
 fn confirmation_message(locale: Locale, action: ConfirmationAction) -> &'static str {
     match action {
         ConfirmationAction::ToTitle => ui(
@@ -8926,6 +8956,15 @@ fn confirmation_message(locale: Locale, action: ConfirmationAction) -> &'static 
             "このセーブデータを上書きしますか？",
             "ᠡᠨᠡ ᠬᠠᠳᠠᠭᠠᠯᠠᠯᠲᠠ ᠶᠢ ᠳᠠᠷᠤᠵᠤ ᠪᠢᠴᠢᠬᠦ ᠤᠤ?",
         ),
+        ConfirmationAction::OpenStoreUrl => match locale {
+            Locale::Chinese => "试玩版已结束。\n是否前往商店页面查看完整版？",
+            Locale::TraditionalChinese => "試玩版已結束。\n是否前往商店頁面查看完整版？",
+            Locale::Japanese => "体験版はここまでです。\nストアページで製品版をご覧になりますか？",
+            Locale::English => "The demo has ended.\nOpen the store page for the full version?",
+            Locale::Russian => "Демоверсия завершена.\nОткрыть страницу полной версии в магазине?",
+            Locale::Mongolian => "ᠪᠦᠷᠢᠨ ᠬᠤᠪᠢᠯᠪᠠᠷᠢ ᠶᠢ ᠦᠵᠡᠬᠦ ᠤᠤ?",
+            Locale::MongolianCyrillic => "Туршилтын хувилбар дууслаа.\nДэлгүүрийн хуудсыг нээх үү?",
+        },
     }
 }
 
@@ -16452,6 +16491,37 @@ mod tests {
     }
 
     #[test]
+    fn demo_store_prompt_gate_and_localized_copy() {
+        assert!(should_prompt_demo_store(true, true, "https://example.com/app/1/"));
+        assert!(!should_prompt_demo_store(false, true, "https://example.com/app/1/"));
+        assert!(!should_prompt_demo_store(true, false, "https://example.com/app/1/"));
+        assert!(!should_prompt_demo_store(true, true, ""));
+        assert!(!should_prompt_demo_store(true, true, "javascript:alert(1)"));
+
+        let face = ttf_parser::Face::parse(CYRILLIC_FONT_BYTES(), 0).unwrap();
+        for locale in [
+            Locale::Chinese,
+            Locale::TraditionalChinese,
+            Locale::Japanese,
+            Locale::English,
+            Locale::Russian,
+            Locale::Mongolian,
+            Locale::MongolianCyrillic,
+        ] {
+            let msg = confirmation_message(locale, ConfirmationAction::OpenStoreUrl);
+            assert!(!msg.trim().is_empty(), "empty OpenStoreUrl message for {locale:?}");
+            if matches!(locale, Locale::Russian | Locale::MongolianCyrillic) {
+                for ch in msg.chars().filter(|ch| !ch.is_whitespace()) {
+                    assert!(
+                        face.glyph_index(ch).is_some(),
+                        "missing LiberationSans glyph {ch:?} in {locale:?}: {msg}"
+                    );
+                }
+            }
+        }
+    }
+
+    #[test]
     fn backlog_matches_unity_viewport_and_capacity() {
         assert_eq!(BACKLOG_CAPACITY, 100);
         assert_eq!(BACKLOG_SIDE_MARGIN * UNITY_UI_SCALE, 100.0);
@@ -16497,6 +16567,7 @@ mod tests {
             (ConfirmationAction::ToTitle, ConfirmationReturn::Gameplay),
             (ConfirmationAction::OverwriteSave { slot: 10, page: 1 },
                 ConfirmationReturn::SavePage(1)),
+            (ConfirmationAction::OpenStoreUrl, ConfirmationReturn::Title),
         ] {
             let mut app = App::new();
             app.add_plugins((MinimalPlugins, bevy::asset::AssetPlugin::default()))
@@ -16534,6 +16605,7 @@ mod tests {
                 (ConfirmationAction::ToTitle, ConfirmationReturn::Gameplay),
                 (ConfirmationAction::OverwriteSave { slot: 10, page: 1 },
                     ConfirmationReturn::SavePage(1)),
+                (ConfirmationAction::OpenStoreUrl, ConfirmationReturn::Title),
             ] {
                 let mut app = App::new();
                 app.add_plugins((MinimalPlugins, bevy::asset::AssetPlugin::default()))
@@ -16899,6 +16971,7 @@ mod tests {
         let mut labels = vec![
             confirmation_message(locale, ConfirmationAction::ToTitle),
             confirmation_message(locale, ConfirmationAction::OverwriteSave { slot: 1, page: 0 }),
+            confirmation_message(locale, ConfirmationAction::OpenStoreUrl),
         ];
         for source in ["快速保存完成", "快速保存失败", "快速读取完成", "读取完成",
             "读取失败", "没有可读取的快速存档", "文字速度（字/秒）",
