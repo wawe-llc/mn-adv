@@ -31,18 +31,6 @@ jobs:
             bin: mn-adv
             archive_ext: tar.gz
             smoke_exec: true
-          - os: macos-15
-            target: aarch64-apple-darwin
-            platform: macos-aarch64
-            bin: mn-adv
-            archive_ext: tar.gz
-            smoke_exec: true
-          - os: macos-15
-            target: x86_64-apple-darwin
-            platform: macos-x86_64
-            bin: mn-adv
-            archive_ext: tar.gz
-            smoke_exec: false
 
     steps:
       - uses: actions/checkout@v4
@@ -133,9 +121,67 @@ jobs:
           path: dist/${{ steps.pack.outputs.archive }}
           if-no-files-found: error
 
+  build-macos:
+    name: Build (macos-universal-archives)
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - name: Build and pack macOS targets
+        env:
+          MACOSX_DEPLOYMENT_TARGET: "13.0"
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="${GITHUB_REF_NAME}"
+          rm -rf dist
+          mkdir -p dist
+          for entry in "aarch64-apple-darwin:macos-aarch64:true" "x86_64-apple-darwin:macos-x86_64:false"; do
+            IFS=':' read -r TARGET PLAT SMOKE <<< "$entry"
+            ARCHIVE="mn-adv-${TAG}-${PLAT}.tar.gz"
+            cargo build --release -p mn-adv-engine --bin mn-adv --target "${TARGET}"
+            rm -rf stage
+            mkdir -p stage
+            cp "target/${TARGET}/release/mn-adv" "stage/mn-adv"
+            chmod +x "stage/mn-adv"
+            cp examples/mongolian-wind-demo/game.toml stage/
+            cp -R examples/mongolian-wind-demo/assets stage/assets
+            cp examples/mongolian-wind-demo/ASSETS_LICENSE.md stage/
+            cp LICENSE-MIT LICENSE-APACHE THIRD_PARTY_LICENSES.md README.md stage/
+            if [[ "${SMOKE}" == "true" ]]; then
+              ./stage/mn-adv --version
+              ./stage/mn-adv --help
+            fi
+            tar -czf "dist/${ARCHIVE}" -C stage .
+            ls -lh "dist/${ARCHIVE}"
+          done
+
+      - name: Attest build provenance (macos-aarch64)
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: dist/mn-adv-${{ github.ref_name }}-macos-aarch64.tar.gz
+
+      - name: Attest build provenance (macos-x86_64)
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: dist/mn-adv-${{ github.ref_name }}-macos-x86_64.tar.gz
+
+      - name: Upload release artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-macos
+          path: dist/mn-adv-*.tar.gz
+          if-no-files-found: error
+
   publish:
     name: Publish GitHub Release
-    needs: build
+    needs: [build, build-macos]
     runs-on: ubuntu-latest
     steps:
       - name: Download all artifacts
