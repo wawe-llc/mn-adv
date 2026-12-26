@@ -62,6 +62,11 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.2.0" date="2026-12-26">
+      <description>
+        <p>Expanded open-SDK pure-C retro ports to 30 console and retro computer platforms (all with demo-end graphical QR codes), added Steam store handoff, and added Linux/Homebrew packaging metadata.</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-12-26">
       <description>
         <p>Initial open-source release with the playable Chapters 1–2 demo.</p>

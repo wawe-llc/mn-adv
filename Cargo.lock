@@ -1088,7 +1088,7 @@ dependencies = [
 
 [[package]]
 name = "bevy_mesh_avatar"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "bevy",
  "image",
@@ -3471,7 +3471,7 @@ dependencies = [
 
 [[package]]
 name = "mn-adv-asset-pack"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "aes-gcm",
  "flate2",
@@ -3481,7 +3481,7 @@ dependencies = [
 
 [[package]]
 name = "mn-adv-engine"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "base64",
  "bevy",
@@ -3507,7 +3507,7 @@ dependencies = [
 
 [[package]]
 name = "mn-adv-script"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "serde",
 ]

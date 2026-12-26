@@ -2,7 +2,7 @@
 <app version="1">
   <name>mn-adv Demo</name>
   <coder>WAWE LLC</coder>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <release_date>20261224000000</release_date>
   <short_description>Cross-platform Visual Novel Engine Demo</short_description>
   <long_description>mn-adv open-source visual novel engine running the Mongolian Wind Chapters 1-2 Demo on Nintendo Wii via devkitPPC and libogc. Supports Wii Remote, Classic Controller, and GameCube Controller.</long_description>
