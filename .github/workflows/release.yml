@@ -123,7 +123,7 @@ jobs:
 
   build-macos:
     name: Build (macos-universal-archives)
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -142,7 +142,7 @@ jobs:
           TAG="${GITHUB_REF_NAME}"
           rm -rf dist
           mkdir -p dist
-          for entry in "aarch64-apple-darwin:macos-aarch64:true" "x86_64-apple-darwin:macos-x86_64:false"; do
+          for entry in "x86_64-apple-darwin:macos-x86_64:true" "aarch64-apple-darwin:macos-aarch64:false"; do
             IFS=':' read -r TARGET PLAT SMOKE <<< "$entry"
             ARCHIVE="mn-adv-${TAG}-${PLAT}.tar.gz"
             cargo build --release -p mn-adv-engine --bin mn-adv --target "${TARGET}"
@@ -150,6 +150,7 @@ jobs:
             mkdir -p stage
             cp "target/${TARGET}/release/mn-adv" "stage/mn-adv"
             chmod +x "stage/mn-adv"
+            file "stage/mn-adv"
             cp examples/mongolian-wind-demo/game.toml stage/
             cp -R examples/mongolian-wind-demo/assets stage/assets
             cp examples/mongolian-wind-demo/ASSETS_LICENSE.md stage/
