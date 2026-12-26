@@ -1,6 +1,6 @@
 # Maintainer: WAWE LLC <info@wawe.jp>
 pkgname=mn-adv-bin
-pkgver=0.1.0
+pkgver=0.2.0
 pkgrel=1
 pkgdesc="Mongolian Wind Chapters 1-2 Demo powered by the Rust/Bevy mn-adv ADV engine"
 arch=('x86_64')
@@ -16,7 +16,7 @@ source=(
   "icon.png::https://raw.githubusercontent.com/wawe-llc/mn-adv/main/examples/mongolian-wind-demo/icon.png"
 )
 sha256sums=(
-  '0355116d5fb033ac51d34052d776d77a17855f48fb8674c5c6454d00a34bac20'
+  'c092f9ccf03e89dfb474e4f769d74b354a24371c1e404b9a0777677d636d8d36'
   'SKIP'
   'SKIP'
   'SKIP'
